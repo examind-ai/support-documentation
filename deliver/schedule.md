@@ -5,7 +5,7 @@ description: This article shows you how to schedule an assessment.
 
 # Schedule
 
-Set when an assessment is available to students, along with time limits, attempts, and individual extensions.
+Set when an assessment is available to students, along with its time limit, attempts, and extensions.
 
 ## Accessing Schedule
 
@@ -13,14 +13,21 @@ Set when an assessment is available to students, along with time limits, attempt
 2. Click the desired assessment
 3. Click **Schedule** in the left menu
 
-## Configure Options
+The page has three tabs: **Availability**, **Attempts**, and **Extensions**. Changes save as you make them.
 
-* **Time Limit:** Set a time limit for the assessment.
-* **Number of Attempts:** Set a maximum number of attempts for the assessment.
+## Availability
+
+Availability is set in three tables. Pick a **Release Date** and **Due Date** on any row to save it.
+
+* **Default:** The availability for every student who doesn't have a section or individual availability. This row also holds the assessment's **Time Limit**; leave it blank for unlimited time.
+* **Sections:** One row per section. Tick several sections to give them the same dates at once.
+* **Individual Students:** Click **Add Row**, then search for students or paste their email addresses.
 
 {% hint style="info" %}
-Leaving the number of attempts blank will allow unlimited attempts for the assessment.
+The most specific availability applies: a student's own availability comes first, then their section's, then the default. For example, if the default is January 1 from 1:00-2:00 pm and one student has their own availability from 3:00-5:00 pm, that student can take the assessment only from 3:00-5:00 pm.
 {% endhint %}
+
+To reuse the section and student availabilities from another assessment, click **Copy Availabilities from Another Assessment**. You can copy them with empty dates, or move them to a new date while keeping their times.
 
 {% hint style="info" %}
 **[File Upload](../build/assessments/file-upload-assessments.md) assessments have no time limit** — because the work is done outside EXAMIND, they're governed by the availability window instead, and the time limit option doesn't appear for them.
@@ -28,29 +35,13 @@ Leaving the number of attempts blank will allow unlimited attempts for the asses
 For any **untimed** assessment, students see the **due date** (for example, "Due: Sep 3, 23:59") rather than a countdown, until the last hour before it closes.
 {% endhint %}
 
-* **Score to Keep:** Determines which score is recorded when a student attempts the assessment multiple times. This is also the score that gets sent to the LMS when posting grades.
-  * **Last:** The score from the student's most recent attempt is kept.
-  * **Highest:** The highest score across all of the student's attempts is kept.
+## Attempts
 
-## Availability
+* **Default:** The number of attempts every student gets, or **Unlimited**.
+* **Override Attempts Allowed:** Click **Add Row** to give specific students a different number of attempts.
 
-Click **ADD AVAILABILITY** to add an availability window. Availability windows can be set for the following:
-
-* **Everyone:** Set the availability window for every student in the Roster.
-* **Section:** Set the availability window for a specific section.
-* **Student:** Set the availability window for a specific student.
-
-{% hint style="info" %}
-The most specific rule applies. For example, if you set an availability window for everyone to be January 1 from 1:00-2:00 pm, and another availability window for a specific student from 3:00-5:00 pm, then that specific student would only have an availability window from 3:00-5:00 pm.
-{% endhint %}
+Which attempt's score is kept is set by **Score to Keep** in the assessment's **Settings**: **Last** keeps the most recent attempt's score, and **Highest** keeps the highest. This is also the score sent to the LMS when posting grades.
 
 ## Extensions
 
-Click **ADD EXTENSION** to add an extension for a specific student.
-
-* **Time Limit:** Sets a new time limit for the specified student.
-* **Number of Attempts:** Sets a new number of attempts for the specified student.
-
-{% hint style="info" %}
-Extensions are automatically applied if they have been configured in your LMS or in the Roster menu in EXAMIND. They will display as "extended by #x" or "extended by X minutes".
-{% endhint %}
+**Course Extensions** give students more time on every assessment in the course. Click **Add Row**, choose **Multiply time by** or **Extend time by** (minutes), and pick the students. Because an extension scales with each assessment's time limit, you set it once for the whole course. The same extensions appear on the [Roster](../get-started/standalone-use/roster-management.md) page, where you can also set them per student.

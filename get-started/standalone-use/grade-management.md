@@ -13,12 +13,15 @@ Download grades from standalone EXAMIND — for example, to import them into you
 3. Click **Results** in the left menu
 4. Click **Download** for a CSV file of a single assessment results
 
-## Download Gradebook
+## Download Canvas Gradebook
 
-1. Click **Back to Assessments** in the left menu
-2. Click **Settings** in the left menu
-3. Click the **Integration** tab
-4. Click **Export Gradebook CSV**
+If your students came from a [Canvas Upload](roster-management.md), you can download one gradebook file for Canvas to import:
+
+1. Click **Roster** in the left menu
+2. Click **Canvas Gradebook** above the roster
+3. Click **Download Gradebook CSV**
+
+The file holds grades for every closed assessment. To send an assessment's grades to a specific Canvas assignment, link them first: click **Settings** in the left menu, open the **Canvas Assignments** tab, and choose the Canvas assignment for each assessment.
 
 ## Import Grades to LMS
 

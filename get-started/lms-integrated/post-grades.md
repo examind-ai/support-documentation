@@ -37,7 +37,7 @@ When sending essay and simulation results to Canvas, the system automatically up
 {% endhint %}
 
 {% hint style="info" %}
-The score posted to the LMS is determined by the **Score to Keep** setting on the assessment. See [Schedule](../../deliver/schedule.md).
+The score posted to the LMS is determined by the **Score to Keep** setting in the assessment's **Settings**. See [Attempts](../../deliver/schedule.md#attempts).
 {% endhint %}
 
 {% hint style="info" %}

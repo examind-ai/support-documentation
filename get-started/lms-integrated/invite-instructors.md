@@ -13,9 +13,11 @@ Click **Roster** in the left menu.&#x20;
 
 ### Invite New Instructor
 
-Click **Invite Instructor** at the bottom of the roster page and input the instructor's email address and click **Send Invitation**.&#x20;
+1. Click **Add Users**
+2. On the **Single Entry** tab, choose **Instructor**
+3. Input the instructor's email address and click **Send Invitation**
 
 {% hint style="info" %}
-Instructors will be added once they accept your invitation.
+Instructors will be added once they accept your invitation. The dialog's **View pending invitations** link lists the invitations not yet accepted.
 {% endhint %}
 

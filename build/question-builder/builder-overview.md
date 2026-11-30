@@ -17,7 +17,7 @@ To create a multi-step question, simply add additional answer blocks with the **
 
 ### Explanations
 
-Answer explanations are completed in the text field below the question editor.
+Answer explanations are written on the question's **Explanation Editor** page, listed below **Question Editor** in the left menu.
 
 ### Dynamic Questions
 
