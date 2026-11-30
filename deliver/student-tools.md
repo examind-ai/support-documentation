@@ -40,9 +40,9 @@ Proctored exams usually require students to keep any calculator on screen. The E
 
 Every student can adjust the assessment room for themselves, on any assessment type and any screen size. There's nothing for you to enable.
 
-Students open the accessibility button in the bottom-right corner of the room and choose:
+Students open the accessibility icon in the top bar of the room, beside **Submit** (or in the left menu of their course pages, under **Accessibility**), and choose:
 
-* **Color Blind Mode** — adjusts the interface for deuteranopia, protanopia, tritanopia, or achromatopsia.
-* **Dyslexic Font** — renders the assessment in a typeface designed for readers with dyslexia.
+* **Color blind mode** — adjusts the interface for deuteranopia, protanopia, tritanopia, or achromatopsia.
+* **Dyslexia-friendly font** — renders the assessment in a typeface designed for readers with dyslexia.
 
 A student's choices follow them, so they only have to set them once.

@@ -12,6 +12,8 @@ The Assessment Builder is where you create an assessment and choose its type.
 2. Click **+ Add Assessment**.
 3. Enter the details and click **Create Assessment**.
 
+The **Release Date** and **Due Date** are optional. An assessment created without them stays unavailable to students until you set its dates on [Schedule](../../deliver/schedule.md).
+
 ## Assessment types
 
 EXAMIND supports six assessment types. Exams, quizzes, and practice are built the same way — from your question bank — while essays, simulations, and file uploads are each a single, specialized question.

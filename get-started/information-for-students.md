@@ -23,11 +23,9 @@ A computer is recommended for taking your assessment. We do not recommend using 
 
 ## Tools in the Assessment
 
-Look for the buttons in the bottom-right corner of the assessment screen.
+**Accessibility settings** are always there: the accessibility icon in the top bar of the assessment, beside **Submit**, or **Accessibility** in the left menu of your course pages. Open them to turn on color blind mode — with a setting for deuteranopia, protanopia, tritanopia, or achromatopsia — or a font designed for readers with dyslexia. Your choices are saved to your account, so you only set them once.
 
-**Accessibility settings** are always there. Open them to turn on Color Blind Mode — with a setting for deuteranopia, protanopia, tritanopia, or achromatopsia — or a font designed for readers with dyslexia. Your choices are saved to your account, so you only set them once.
-
-**A calculator** appears when your instructor has enabled one for that assessment. It opens in a panel you can drag wherever you like on the screen, and closing it keeps what you had entered, so you can put it away mid-calculation and come back to it.
+**A calculator** appears in the bottom-right corner of the assessment when your instructor has enabled one for that assessment. It opens in a panel you can drag wherever you like on the screen, and closing it keeps what you had entered, so you can put it away mid-calculation and come back to it.
 
 ## Assessment Guidelines
 
