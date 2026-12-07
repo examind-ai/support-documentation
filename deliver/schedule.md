@@ -45,12 +45,3 @@ Which attempt's score is kept is set by **Score to Keep** in the assessment's **
 ## Extensions
 
 **Course Extensions** give students more time on every assessment in the course. Click **Add Row**, choose **Multiply time by** or **Extend time by** (minutes), and pick the students. Because an extension scales with each assessment's time limit, you set it once for the whole course. The same extensions appear on the [Roster](../get-started/standalone-use/roster-management.md) page, where you can also set them per student.
-
-## Try an Assessment Yourself
-
-The schedule and attempt limits apply to students only. Anyone on the course roster as an instructor can take any of its assessments at any time until the course ends, with unlimited attempts, so you can try one out before your students do. The time limit still applies.
-
-* **From your LMS:** Open the linked assessment and click **Preview**.
-* **Standalone:** Sign in to the student site ([student.examind.io](https://student.examind.io/), or [student-ca.examind.io](https://student-ca.examind.io/) in Canada) with your instructor email. The course is listed there even before its start date.
-
-Your attempts appear under **By Instructor** on the assessment's [Results](../grade/results.md) page.

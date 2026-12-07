@@ -60,6 +60,7 @@
     * [Share Assessments](build/assessments/share-assessments.md)
     * [Copying Between Courses](build/assessments/copying-between-courses.md)
 * [Deliver](deliver/README.md)
+  * [Try an Assessment](deliver/try-an-assessment.md)
   * [Schedule](deliver/schedule.md)
   * [Live View](deliver/live-view.md)
   * [Offline Behavior](deliver/offline-behavior.md)
