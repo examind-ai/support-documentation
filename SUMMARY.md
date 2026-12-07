@@ -107,6 +107,7 @@
   * [Blackboard](it-administration/lms-integrations/blackboard.md)
   * [Brightspace](it-administration/lms-integrations/brightspace.md)
   * [Canvas](it-administration/lms-integrations/canvas.md)
+    * [Update Custom Fields](it-administration/lms-integrations/canvas-custom-fields.md)
   * [Moodle](it-administration/lms-integrations/moodle.md)
   * [Feedback Machines: Canvas Setup](it-administration/feedback-machines-canvas-setup.md)
 * [Proctoring Integrations](it-administration/proctoring-integrations/README.md)
