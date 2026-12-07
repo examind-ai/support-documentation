@@ -19,7 +19,7 @@ There are four ways to review assessment results:
 
 1. **Score Distribution**: Histogram with basic descriptive statistics.
 2. **By Student**:  Review a student's individual assessment.&#x20;
-3. **By Instructor**: Review an instructor's individual assessment.&#x20;
+3. **By Instructor**: Review the attempts instructors made when they [tried the assessment](../deliver/try-an-assessment.md).
 4. **By Question**: Review student responses by question.
 
 {% hint style="info" %}
