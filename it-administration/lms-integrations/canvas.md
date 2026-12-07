@@ -92,3 +92,9 @@ From the **Admin** / **Developer Keys** page, click **+ Developer Key**, then se
 Click **Save**. Unlike Dynamic Registration, a key created this way is **OFF** by default — switch its **State** to **ON**.
 
 Then continue from [**Step 2: Copy the Client ID**](#step-2-copy-the-client-id) above.
+
+***
+
+## Updating an existing installation
+
+When EXAMIND adds a custom field, new installations get it automatically, but an existing installation keeps the fields it was installed with. To update them, see [Canvas: Update Custom Fields](canvas-custom-fields.md).
