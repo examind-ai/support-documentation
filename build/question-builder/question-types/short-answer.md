@@ -50,9 +50,7 @@ Short answer autograding is available in closed beta. Contact [**support@examind
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings.
-{% endhint %}
+Open the block's [settings](../builder-overview.md#block-settings).
 
 <figure><img src="../../../.gitbook/assets/5914e348-823a-47fc-a69f-6f4b837d39c1.png" alt=""><figcaption></figcaption></figure>
 

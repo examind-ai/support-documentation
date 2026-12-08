@@ -9,7 +9,19 @@ description: This article describes the framework of the Question Builder.
 
 EXAMIND uses a block-based editor, which allows instructors to place any question type in any combination.
 
-To add an question type answer block, start a new line and click the **+** icon.
+To add a block, hover over a line and click the **+** icon beside it, then choose the block, such as text, an image, a table, or a question type's answer block.
+
+### Block Settings
+
+Each answer block has settings, such as its points and how it's graded. To open them, click the grip (⋮⋮) beside the block and choose **Settings**, or press **Alt+F9**. They open in a panel beside the question, and changes apply as you make them.
+
+### Tables
+
+To insert, move or delete rows and columns, merge cells, or align text, right-click a cell or click its **Cell options** (…) button.
+
+### Keyboard Shortcuts
+
+Press **Ctrl+/** (**⌘/** on a Mac) to see the editor's keyboard shortcuts, such as turning selected text into a blank or moving a block up or down. The list is also under **Keyboard shortcuts** in the grip (⋮⋮) menu beside each block.
 
 ### Multi-Step Questions
 

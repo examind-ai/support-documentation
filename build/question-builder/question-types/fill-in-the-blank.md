@@ -50,10 +50,6 @@ EXAMIND is currently developing a new editor which will greatly enhance the capa
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings.
-{% endhint %}
-
 <figure><img src="../../../.gitbook/assets/Screenshot 2024-12-13 at 10.54.27 AM.png" alt=""><figcaption></figcaption></figure>
 
 **Acceptable Answers (1 per line):** Add correct answers here with each correct answer on a new line.

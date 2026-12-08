@@ -46,7 +46,7 @@ This question type can assess more nuanced understanding than single-answer form
 {% step %}
 #### Add Randomization
 
-Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND , by default, will show the number of correct and incorrect choices listed. To add randomization proceed to Step 5 and update the number of correct and incorrect choices to present to the student.
+Click **Add Choice** to add an answer, mark each one correct (✓) or incorrect (✗) with the toggle beside it, and remove one with its trash icon. By default, EXAMIND shows the number of correct and incorrect choices listed. To add randomization proceed to Step 5 and update the number of correct and incorrect choices to present to the student.
 
 <figure><img src="../../../.gitbook/assets/d22bfe89-7ade-4941-9cc8-7ad5a5000bb5.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -54,9 +54,7 @@ Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND 
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings.
-{% endhint %}
+Open the block's [settings](../builder-overview.md#block-settings).
 
 <figure><img src="../../../.gitbook/assets/87fb8c96-6309-42ad-b13e-3c1ba80fb896.png" alt=""><figcaption></figcaption></figure>
 

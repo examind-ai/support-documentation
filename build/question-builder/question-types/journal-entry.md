@@ -50,7 +50,7 @@ EXAMIND provides full autograding with partial credit on journal entry questions
 {% step %}
 #### Add Line Items
 
-Use the + and x symbols to add or remove correct line items.
+Click **Add Line** to add a correct line item, and remove one with its trash icon.
 
 <figure><img src="../../../.gitbook/assets/38c90294-1a35-4bfd-b096-1fedb5a16907.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -68,9 +68,7 @@ The list of accounts is presented alphabetically in a dropdown menu to students.
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings.
-{% endhint %}
+Open the block's [settings](../builder-overview.md#block-settings).
 
 <figure><img src="../../../.gitbook/assets/d04f72ce-533c-4c82-b317-658b010888dc.png" alt=""><figcaption></figcaption></figure>
 
