@@ -48,7 +48,7 @@ This question type is suitable for quickly gauging students’ factual knowledge
 {% step %}
 #### Add Randomization
 
-Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND will only show one correct choice at a time.
+Click **Add Choice** to add an answer, mark each one correct (✓) or incorrect (✗) with the toggle beside it, and remove one with its trash icon. EXAMIND shows one correct choice at a time.
 
 <figure><img src="../../../.gitbook/assets/b9aeb71f-9142-49d7-8b6d-4b6df6c783ba.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -56,9 +56,7 @@ Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND 
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings.
-{% endhint %}
+Open the block's [settings](../builder-overview.md#block-settings).
 
 <figure><img src="../../../.gitbook/assets/73fb760a-88ea-490e-ae01-910f826d3978.png" alt=""><figcaption></figcaption></figure>
 

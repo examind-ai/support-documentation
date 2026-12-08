@@ -45,7 +45,7 @@ This question type is effective for checking if students can correctly associate
 {% step %}
 #### Add More Matches
 
-Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND will only show one correct choice at a time if the item premise is identical.
+Click **Add Match** to add another pair, and remove one with its trash icon. EXAMIND shows only one correct choice at a time if the item premise is identical.
 
 <figure><img src="../../../.gitbook/assets/3777d356-01b8-4202-927b-91d77bf993af.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -59,9 +59,7 @@ Use the + and x symbols to add more correct and incorrect alternatives. EXAMIND 
 {% step %}
 #### Configure Settings
 
-{% hint style="info" %}
-Remember to click **Update** to save your settings
-{% endhint %}
+Open the block's [settings](../builder-overview.md#block-settings).
 
 <figure><img src="../../../.gitbook/assets/7c6d4e3c-be85-40f4-a839-eaa089bf8528.png" alt=""><figcaption></figcaption></figure>
 
