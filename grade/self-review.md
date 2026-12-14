@@ -40,7 +40,7 @@ Students see each question with their own answer and whether it was correct. Two
 Toggle the settings to preview how students see each question type in their review.
 {% endhint %}
 
-The review shows the total score. Whether the score also appears on the student's list of completed attempts, before they open the review, is set by **Result Visibility** under the assessment's **Settings**; with it off, the list shows **\*\* / \*\*** in place of the score.
+The review shows the total score. Whether the score also appears on the student's list of completed attempts, before they open the review, is set by **Show Score After Submission** under the assessment's **Settings**; with it off, the list shows **\*\* / \*\*** in place of the score.
 
 ### Practice
 

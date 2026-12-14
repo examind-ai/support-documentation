@@ -20,7 +20,7 @@ Send assessment grades from EXAMIND back to the linked assignment in your LMS gr
 2. Choose between `New submissions only` and `All submissions`
 3. Verify grades have been imported into your LMS
 
-## Essays and Simulations
+## Essays, Simulations, and File Uploads
 
 ### Send Results
 
@@ -57,10 +57,10 @@ In order to post grades to Canvas, the following conditions must be met:
 
 By default, EXAMIND keeps grades in EXAMIND until you post them yourself using the steps above, so that any adjustments you make directly in your LMS are never overwritten without your say-so. If you would rather not post grades by hand, you can have EXAMIND keep the LMS gradebook up to date for you.
 
-In the assessment's **Settings**, under **LMS Integration**, turn on **Auto-post grades to LMS**. Once enabled, EXAMIND automatically sends grades for newly submitted attempts to the linked LMS gradebook, so you no longer need to click **Post Grades** after each round of submissions.
+Turn on **Auto-post grades to LMS** on the EXAMIND LTI page, or **Auto-post Grades to LMS** under **Results and Tools** in the assessment's **Settings**. Once enabled, EXAMIND automatically sends grades for newly submitted attempts to the linked LMS gradebook, so you no longer need to click **Post Grades** after each round of submissions.
 
 {% hint style="info" %}
-* **Auto-post grades to LMS** is off until you turn it on, and you can enable it as soon as the assessment is set up. Grades begin posting automatically once the assessment has been opened from your LMS at least once (the launch that links it to its gradebook column); any submissions from before that point are sent automatically as soon as the link is in place.
+* Auto-posting is off until you turn it on, and you can enable it as soon as the assessment is set up. Grades begin posting automatically once the assessment has been opened from your LMS at least once (the launch that links it to its gradebook column); any submissions from before that point are sent automatically as soon as the link is in place.
 * Auto-posting sends **new submissions only**, so grades you have already adjusted in the LMS are preserved.
 * The score sent follows the assessment's **Score to Keep** setting, the same as a manual post.
 {% endhint %}

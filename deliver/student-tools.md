@@ -22,7 +22,7 @@ Turning on the calculator gives students an on-screen calculator inside the asse
 ### Turn it on
 
 1. Open the assessment and go to **Settings**.
-2. Under **Student Tools**, switch on **Enable Calculator**.
+2. Under **Results and Tools**, switch on **On-screen Calculator**.
 
 The setting appears on **exams, quizzes, and practice assessments** — the types where students answer questions with numbers in them. It isn't offered on essay, simulation, or file upload assessments, where the work either isn't quantitative or is done outside the room.
 
@@ -42,6 +42,7 @@ Every student can adjust the assessment room for themselves, on any assessment t
 
 Students open the accessibility icon in the top bar of the room, beside **Submit** (or in the left menu of their course pages, under **Accessibility**), and choose:
 
+* **Override Light/Dark Mode** — shows the room in **Light mode** or **Dark mode** instead of following the device's setting.
 * **Color blind mode** — adjusts the interface for deuteranopia, protanopia, tritanopia, or achromatopsia.
 * **Dyslexia-friendly font** — renders the assessment in a typeface designed for readers with dyslexia.
 
