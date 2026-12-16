@@ -21,6 +21,7 @@
     * [Post Grades](get-started/lms-integrated/post-grades.md)
     * [Invite Instructors](get-started/lms-integrated/invite-instructors.md)
     * [Roster Sync](get-started/lms-integrated/roster-sync.md)
+  * [Light and Dark Mode](get-started/light-and-dark-mode.md)
   * [Information for Students](get-started/information-for-students.md)
 * [Build](build/README.md)
   * [Question Bank](build/question-bank/README.md)
