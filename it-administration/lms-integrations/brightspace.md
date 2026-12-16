@@ -51,34 +51,11 @@ Ensure that the following 3 extensions are enabled:
 
 <figure><img src="../../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
 
-Add the following **Substitution Parameters**:
-
-| Name                                                      | Value                                 |
-| --------------------------------------------------------- | ------------------------------------- |
-| brightspace\_context\_id\_history                         | $Context.id.history                   |
-| brightspace\_course\_offering\_label                      | $CourseOffering.label                 |
-| brightspace\_course\_offering\_sourced\_id                | $CourseOffering.sourcedId             |
-| brightspace\_course\_offering\_title                      | $CourseOffering.title                 |
-| brightspace\_course\_section\_dept                        | $CourseSection.dept                   |
-| brightspace\_course\_section\_label                       | $CourseSection.label                  |
-| brightspace\_course\_section\_sourced\_id                 | $CourseSection.sourcedId              |
-| brightspace\_course\_section\_time\_frame\_begin          | $CourseSection.timeFrame.begin        |
-| brightspace\_course\_section\_time\_frame\_end            | $CourseSection.timeFrame.end          |
-| brightspace\_course\_section\_title                       | $CourseSection.title                  |
-| brightspace\_person\_sourced\_id                          | $Person.sourcedId                     |
-| brightspace\_resource\_link\_available\_end\_date\_time   | $ResourceLink.available.endDateTime   |
-| brightspace\_resource\_link\_available\_start\_date\_time | $ResourceLink.available.startDateTime |
-| brightspace\_resource\_link\_id\_history                  | $ResourceLink.id.history              |
-| brightspace\_resource\_link\_submission\_end\_date\_time  | $ResourceLink.submission.endDateTime  |
-| brightspace\_resource\_link\_title                        | $ResourceLink.title                   |
-| brightspace\_user\_id                                     | $User.id                              |
-| brightspace\_user\_username                               | $User.username                        |
-
-It should look like this:
+The registration fills in EXAMIND's **Substitution Parameters** for you. They look like this:
 
 <figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
 
-**Save** you changes without closing, as we will need to configure deployments next.
+**Save** your changes without closing, as we will need to configure deployments next.
 
 ## Step 3: Add Deployment
 
