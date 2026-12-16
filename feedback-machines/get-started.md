@@ -66,7 +66,7 @@ Feedback Machines can also auto-grade assessments in the EXAMIND Platform. Once 
 
 * [**Essay**](../build/assessments/essay-assessments.md) — the student's written response.
 * [**Simulation**](../build/assessments/simulation-assessments.md) — the student's interaction with the AI.
-* [**File Upload**](../build/assessments/file-upload-assessments.md) — the PDF or Word files the student uploads.
+* [**File Upload**](../build/assessments/file-upload-assessments.md) — the PDF or Word files, or the audio or video recording, the student uploads.
 
 Once the integration is switched on for your institution, you link a machine yourself from the assessment builder (**Link Feedback Machine**) — no need to involve us for each assessment. Each assessment links to its own machine. When feedback is ready, a **See Feedback** button on the review opens it in Feedback Machines — for you, and for students during their [self review](../grade/self-review.md) window; what students see there is [controlled in the machine](what-students-see.md).
 

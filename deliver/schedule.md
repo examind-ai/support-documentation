@@ -17,10 +17,10 @@ The page has three tabs: **Availability**, **Attempts**, and **Extensions**. Cha
 
 ## Availability
 
-Availability is set in three tables. Pick a **Release Date** and **Due Date** on any row to save it.
+Availability is set in up to three tables. Pick a **Release Date** and **Due Date** on any row to save it.
 
 * **Default:** The availability for every student who doesn't have a section or individual availability. This row also holds the assessment's **Time Limit**; leave it blank for unlimited time.
-* **Sections:** One row per section. Tick several sections to give them the same dates at once.
+* **Sections:** One row per section, shown when the course has sections. Tick several sections to give them the same dates at once.
 * **Individual Students:** Click **Add Row**, then search for students or paste their email addresses.
 
 {% hint style="info" %}
@@ -44,4 +44,7 @@ Which attempt's score is kept is set by **Score to Keep** in the assessment's **
 
 ## Extensions
 
-**Course Extensions** give students more time on every assessment in the course. Click **Add Row**, choose **Multiply time by** or **Extend time by** (minutes), and pick the students. Because an extension scales with each assessment's time limit, you set it once for the whole course. The same extensions appear on the [Roster](../get-started/standalone-use/roster-management.md) page, where you can also set them per student.
+**Time Extensions** give students more time. Click **Add Row**, choose the **Extension**, and pick the students:
+
+* **Multiply time by** or **Extend time by** (minutes) applies to every assessment in the course. Because it scales with each assessment's time limit, you set it once for the whole course. The same extensions appear on the [Roster](../get-started/standalone-use/roster-management.md) page, where you can also set them per student.
+* **Unlimited time** removes the time limit for those students on this assessment only. Any course extension they have applies on the course's other assessments.

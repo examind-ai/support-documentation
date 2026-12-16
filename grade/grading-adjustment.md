@@ -37,12 +37,12 @@ Numbers in the Override Score box will automatically adjust the Points Earned bo
 
 ### Adjustments by Question
 
-Inside of a question results page, there are two **BULK ACTIONS** that can be performed:
+Inside of a question results page, click **Bulk Adjust** at the top right. Two adjustments can be made:
 
 1. Omit Question from Assessment
 2. Give Full Credit
 
-Simply toggle on your preferred grading adjustment and click **SAVE CHANGES**.
+Switch on your preferred grading adjustment and click **Save Changes**.
 
 {% hint style="info" %}
 It can take up to 5 minutes for all results to be recalculated after you perform a bulk action.

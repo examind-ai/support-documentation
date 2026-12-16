@@ -55,7 +55,7 @@ The Assignment must be published (so students can access it via the link), but i
    1. Force full screen → Disabled (students must switch tabs)
    2. Close open tabs → Disabled
    3. Restrict new tabs / websites → Set to the most permissive option. The "allow in-exam links only" setting is not sufficient — it blocks the second redirect from the Canvas Assignment to Examind. Students need to be able to navigate freely.
-4. Leave the calculator to EXAMIND: switch on **Enable Calculator** under **Student Tools** in the EXAMIND assessment's Settings (see [Student Tools](../../deliver/student-tools.md)). It opens in the same tab as the exam, so students don't have to leave the assessment to reach it.
+4. Leave the calculator to EXAMIND: switch on **On-screen Calculator** under **Results and Tools** in the EXAMIND assessment's Settings (see [Student Tools](../../deliver/student-tools.md)). It opens in the same tab as the exam, so students don't have to leave the assessment to reach it.
 5. Save settings.
 
 ### Step 5: Add Exam Instructions

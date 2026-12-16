@@ -44,4 +44,4 @@ Question Group titles are shown to students. One tip: combine all questions into
 
 ## Give students a calculator
 
-Exams, quizzes, and practice assessments can offer an on-screen calculator in the assessment room. Switch on **Enable Calculator** under **Student Tools** in the assessment's **Settings**. See [Student Tools](../../deliver/student-tools.md).
+Exams, quizzes, and practice assessments can offer an on-screen calculator in the assessment room. Switch on **On-screen Calculator** under **Results and Tools** in the assessment's **Settings**. See [Student Tools](../../deliver/student-tools.md).
