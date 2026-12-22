@@ -61,7 +61,54 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 ## Handoff log
 
 - **Session 0 complete** — Created the branch and verified 106 unique proposed routes against local files and the live index. No application, publishing or account changes. Next is Session 1.
-- **Session 1–4** — Append date, base main SHA, completed work, commands/results, remaining risks and next action here.
+- **Session 1 complete · 2026-12-22 · base main `51ddf6f`** — The site builds as native Starlight, and the GitBook files are gone from the branch (read them at `51ddf6f`). Nothing published; no PR opened. Next is Session 2.
+- **Sessions 2–4** — Append date, base main SHA, completed work, commands/results, remaining risks and next action here.
+
+### Session 1 detail
+
+**Shape.** A page's path under `src/content/docs/` is its URL, so there are no slugs to maintain. Navigation is in `src/sidebar.ts`. 69 pages are `.md`; the 37 with steps, tabs or cards are `.mdx`. No custom components, Markdown plugins or styles. `starlight-links-validator` fails the build on a broken internal link or anchor. Commands are in README.md.
+
+**Results**, from a clean clone with `npm ci && npm run build`, and from a separate crawl of `dist/`:
+
+- 106 of 106 baseline routes, no extras, each with the wording of its source article. Differences are the deliberate ones below.
+- Same counts as the baseline: 167 asides, 20 step lists with 93 steps, 3 tab groups with 7 tabs, 1 video, 9 captions, 20 card grids plus the compatibility matrix.
+- No broken internal link, anchor or image; no leftover GitBook markup. All 11 GIFs still animate (served as animated WebP).
+- 205 of 260 asset files were referenced. 198 are kept, with page-based names; the logos and cover below account for the other 7.
+- Browser check of 13 pages in Chromium at 1280x900 and 390x844, light theme: images, steps, tabs, asides, code, search, sidebar, heading links and 404 all work, with no console errors or page overflow. It found one defect, a squashed video, now fixed. Dark theme, other browsers and external links were not checked.
+- Sample docs update in a scratch clone: edited a page, added a page and its sidebar entry, built, then broke a link and saw the build fail. `.docs-sync-state.json` is unchanged.
+
+**Deliberate content changes**
+
+- Offline Behavior lost its two remote images, which were already broken on the live site. They are not in Git history, and the Wayback Machine was offline. Going by the text around them, both showed the browser's "Leave site?" warning, which the page's last screenshot also shows. Decide whether to retake them.
+- The Proctorio card had no link; it now opens the Proctorio page. Four LMS setup pages linked to card titles that were never anchors; they now link to the matching Assessment Deeplink page.
+- The compatibility matrix says Yes/No instead of checkboxes. Live View's status icons are in small tables. Assessment Deeplink gained a one-line introduction. Filenames used as alt text were replaced or removed.
+- Excel Integration (Archive) keeps its URL but is not in the sidebar, as on the live site.
+
+**Accepted exceptions**
+
+- 17 of 536 live heading anchors have a different ID, because GitBook writes `&`, `/`, `.` and dashes in headings differently. Old links to them open the right page at the top. Affected: Multiple Choice, Multiple Answer, Dynamic Overview, Essay Assessments, Simulation Assessments, Live View, Feedback Machines (Using Canvas, Build a Feedback Machine, What a Feedback Machine Can See), Understanding Cheating Modes, Blackboard setup and HECVAT.
+- 184 of 201 images have no alt text, nearly all inherited from GitBook.
+- `npm audit` reports 8 advisories, all from `css-what` through Astro's SVG optimizer. It runs only at build time and there is no compatible fix yet.
+
+**For Session 2**
+
+- GitBook showed each page's description under its title; Starlight uses it only for search engines and link previews. Decide whether to show it.
+- Not carried over: LMS and proctoring logos on cards (`LinkCard` has no image), the homepage cover photo, and sidebar icons. Recover files from `51ddf6f:.gitbook/assets/`.
+- Section landing pages are labeled Overview in the sidebar, so previous/next links can both read "Overview" (Dynamic Overview, LMS Compatibility Matrix).
+- Proctoring Integrations is only cards; STYLE.md asks for an introduction.
+- `public/favicon.svg` is the dark grey mark from `examind-v2`; check it on dark browser tabs.
+- Representative pages: `/v1`, Short Answer (steps), Live View (tabs), Logic (Dynamic Engine), Feedback Machines Get Started, Canvas setup, Update Custom Fields (code).
+
+**For Session 3**
+
+- URLs have no trailing slash. `astro preview` returns 404 for `/v1/`; set Workers `html_handling` to `drop-trailing-slash` so those redirect, and replace the HTML redirect at `/` with a real one.
+- `/v1/llms.txt` and the Markdown endpoints do not exist yet. `exa-internal-docs-manager` reads both from the GitBook site: the index, then each page with `.md` appended.
+
+**Before cutover**
+
+- PR #48 (docs sync through 2026-12-21) is open against main. Once merged, port its `essay-assessments.md` edit and take its `.docs-sync-state.json`.
+- The `exa-support-docs-manager` skill in `exa-skills` assumes GitBook. Not edited. It needs: `src/sidebar.ts` in place of `SUMMARY.md`; `src/content/docs/v1/index.mdx` as the homepage in place of `README.md`; `npm ci && npm run build` in place of the hand link sweep; the Workers preview link in place of the GitBook check; and "GitBook" dropped from its description. `exa-internal-docs-manager` and `exa-tech-support` also read the published GitBook site, and `exa-internal-docs-manager`'s description names it.
+- `examind-v2` (site header) and `examind-www` (support page, footer) also link to the help center; recheck them with the consumers listed in the baseline.
 
 ## Reference links
 
