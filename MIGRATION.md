@@ -62,13 +62,14 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 
 - **Session 0 complete** — Created the branch and verified 106 unique proposed routes against local files and the live index. No application, publishing or account changes. Next is Session 1.
 - **Session 1 complete · 2026-12-22 · base main `51ddf6f`** — The site builds as native Starlight, and the GitBook files are gone from the branch (read them at `51ddf6f`). Nothing published; no PR opened. Next is Session 2.
-- **Sessions 2–4** — Append date, base main SHA, completed work, commands/results, remaining risks and next action here.
+- **Session 2 complete · 2026-12-22 · base main `51ddf6f`** — The site has EXAMIND's look, a homepage for instructors and IT, page descriptions, integration logos and screenshot zoom. Nothing published; no PR opened. Next is Session 3, after a visual review of `migration/screenshots/`.
+- **Sessions 3–4** — Append date, base main SHA, completed work, commands/results, remaining risks and next action here.
 
 ### Session 1 detail
 
-**Shape.** A page's path under `src/content/docs/` is its URL, so there are no slugs to maintain. Navigation is in `src/sidebar.ts`. 69 pages are `.md`; the 37 with steps, tabs or cards are `.mdx`. No custom components, Markdown plugins or styles. `starlight-links-validator` fails the build on a broken internal link or anchor. Commands are in README.md.
+**Shape.** A page's path under `src/content/docs/` is its URL, so there are no slugs to maintain. Navigation is in `src/sidebar.ts`. 69 pages are `.md`; the 37 with steps, tabs or cards are `.mdx`. `starlight-links-validator` fails the build on a broken internal link or anchor. Commands are in README.md.
 
-**Results**, from a clean clone with `npm ci && npm run build`, and from `migration/check.py --live`, which crawls `dist/` and compares it with `51ddf6f` (needs Python with `beautifulsoup4`; rerun it in Sessions 2 and 3, delete it at cutover):
+**Results**, from a clean clone with `npm ci && npm run build`, and from `migration/check.py --live`, which crawls `dist/` and compares it with `51ddf6f` (needs Python with `beautifulsoup4`; rerun it in Session 3, delete it and `migration/screenshots/` at cutover):
 
 - 106 of 106 baseline routes, no extras, each with the wording of its source article. Differences are the deliberate ones below.
 - Same counts as the baseline: 167 asides, 20 step lists with 93 steps, 3 tab groups with 7 tabs, 1 video, 9 captions, 20 card grids plus the compatibility matrix.
@@ -91,18 +92,11 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 - 184 of 201 images have no alt text, nearly all inherited from GitBook.
 - `npm audit` reports 8 advisories, all from `css-what` through Astro's SVG optimizer. It runs only at build time and there is no compatible fix yet.
 
-**For Session 2**
-
-- GitBook showed each page's description under its title; Starlight uses it only for search engines and link previews. Decide whether to show it.
-- Not carried over: LMS and proctoring logos on cards (`LinkCard` has no image), the homepage cover photo, and sidebar icons. Recover files from `51ddf6f:.gitbook/assets/`.
-- Section landing pages are labeled Overview in the sidebar, so previous/next links can both read "Overview" (Dynamic Overview, LMS Compatibility Matrix).
-- Proctoring Integrations is only cards; STYLE.md asks for an introduction.
-- `public/favicon.svg` is the dark grey mark from `examind-v2`; check it on dark browser tabs.
-- Representative pages: `/v1`, Short Answer (steps), Live View (tabs), Logic (Dynamic Engine), Feedback Machines Get Started, Canvas setup, Update Custom Fields (code).
-
 **For Session 3**
 
 - URLs have no trailing slash. `astro preview` returns 404 for `/v1/`; set Workers `html_handling` to `drop-trailing-slash` so those redirect, and replace the HTML redirect at `/` with a real one.
+- On mobile the compatibility matrix scrolls sideways but can't be reached by keyboard (axe `scrollable-region-focusable`). Any other table wide enough to scroll has the same gap.
+- Alt text for the 184 screenshots. The zoom plugin also uses it as the caption and in the button's name, so today most buttons just say "Zoom image".
 - `/v1/llms.txt` and the Markdown endpoints do not exist yet. `exa-internal-docs-manager` reads both from the GitBook site: the index, then each page with `.md` appended.
 
 **Before cutover**
@@ -110,6 +104,35 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 - PR #48 (docs sync through 2026-12-21) is open against main. Once merged, port its `essay-assessments.md` edit and take its `.docs-sync-state.json`.
 - The `exa-support-docs-manager` skill in `exa-skills` assumes GitBook. Not edited. It needs: `src/sidebar.ts` in place of `SUMMARY.md`; `src/content/docs/v1/index.mdx` as the homepage in place of `README.md`; `npm ci && npm run build` in place of the hand link sweep; the Workers preview link in place of the GitBook check; and "GitBook" dropped from its description. `exa-internal-docs-manager` and `exa-tech-support` also read the published GitBook site, and `exa-internal-docs-manager`'s description names it.
 - `examind-v2` (site header) and `examind-www` (support page, footer) also link to the help center; recheck them with the consumers listed in the baseline.
+
+### Session 2 detail
+
+**Where the look comes from.** The live product theme, read from GitHub: `AppTheme` in `examind-web` for color (primary `#2449B2`, its dark-mode shades, neutral greys), Roboto and Material icons; its color wordmark, white in dark mode; and the instructor app's favicon. `brand-guidelines` is an unapproved scaffold with no values, and the marketing site is black and white, so neither was used. `examind-v2` on disk is a prototype, not the product.
+
+**Shape.** `src/styles/examind.css` holds nearly everything, as Starlight variables and plain overrides. Three components: `PageTitle` (breadcrumb and description; the homepage band with search), `Footer` (support line) and `PictureCard` (`LinkCard` with a logo or icon). `src/routeData.ts` names the section in previous/next links that read "Overview", and starts the table of contents with the page title. Two dependencies were added: `starlight-image-zoom` and `@fontsource-variable/roboto`, which is self-hosted. Pages are still Markdown, and no URL changed.
+
+**Depends on Starlight's internals; check these when upgrading it**
+
+- Sidebar icons mark the homepage and the four sections only. Starlight takes no icon on a group, so the CSS finds each by a page inside it. If one of those pages moves, the icon disappears.
+- On screens under 50rem, CSS replaces the zoom plugin's fit-to-screen with a near full-size image to pan. The plugin closes only when a transition on the image ends, so keep the fade.
+
+**Content changes**
+
+- The homepage leads with cards for instructors and for IT. The original copy follows under About EXAMIND; the three "Where to start" cards were absorbed. "Examind Platform" is now "EXAMIND Platform", with the same anchor.
+- New descriptions for the homepage, Honorlock and Proctoring Integrations, which also gained an introduction. Grammar fixes in six descriptions and one typo in Live View.
+- Logos are on the four pages that had them in GitBook, on white in both themes.
+
+**Results**
+
+- `npm run build` and `migration/check.py --live`: 106 of 106 routes, 0 problems, component counts as in Session 1, and the same 17 differing anchors. Images rose from 201 to 215 and images without alt text from 184 to 198: the 14 logos are decorative, since each card's title names the integration.
+- axe (WCAG 2.1 A and AA) on 10 pages, light and dark, at 1440x900 and 390x844: one finding, listed for Session 3. No page overflows.
+- A subagent's browser pass over 14 pages, light and dark, at 1440, 768, 390 and 320 wide covered search, keyboard use, tabs, zoom, the mobile menu, theme and print. It found no blockers. The header at 320, print from dark mode, card focus rings, breadcrumb wrapping and icon tiles were fixed and rechecked, except that print was rechecked on screen, not as a PDF.
+- Not checked: Firefox, Safari, real phones and screen readers.
+
+**Open design decisions**
+
+- The homepage has no photo. GitBook's was stock, and STYLE.md section 5 allows only screenshots and integration logos.
+- Many descriptions read "This article shows you how to…", which is weak now that readers see them. Rewriting about 50 is an editorial pass, not done here.
 
 ## Reference links
 

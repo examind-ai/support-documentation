@@ -38,6 +38,14 @@ if (!image && !Icon) throw new Error(`PictureCard "${card.title}": no such logo 
   .picture-card:hover {
     border-color: var(--sl-color-text-accent);
   }
+  /* The whole card is the link, so the focus ring goes around it, not the title. */
+  .picture-card:has(a:focus-visible) {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+  .picture-card :global(a:focus-visible) {
+    outline: none;
+  }
   .has-icon {
     flex-direction: row;
   }
@@ -64,7 +72,7 @@ if (!image && !Icon) throw new Error(`PictureCard "${card.title}": no such logo 
     max-width: 62%;
     max-height: 2.75rem;
   }
-  /* The whole card is the link, so LinkCard's own frame and click area move out to it. */
+  /* LinkCard's own frame and click area move out to this card. */
   .picture-card :global(.sl-link-card) {
     flex: 1;
     position: static;

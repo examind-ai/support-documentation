@@ -16,72 +16,77 @@
   --sl-text-h4: 1.0625rem;
   --sl-text-h5: 1rem;
   --sl-line-height: 1.65;
-
-  /* Dark */
-  --sl-color-white: #fff;
-  --sl-color-gray-1: #eee;
-  --sl-color-gray-2: #dcdcdc;
-  --sl-color-gray-3: #bdbdbd;
-  --sl-color-gray-4: #8c8c8c;
-  --sl-color-gray-5: #3a3a3a;
-  --sl-color-gray-6: #212121;
-  --sl-color-gray-7: #1a1a1a;
-  --sl-color-black: #121212;
-  --sl-color-bg-nav: #000;
-  --sl-color-bg-sidebar: #000;
-  --sl-color-hairline-light: #2a2a2a;
-  --sl-color-hairline-shade: #2a2a2a;
-
-  --sl-color-accent-low: #1b2549;
-  --sl-color-accent: #8c9eff;
-  --sl-color-accent-high: #8c9eff;
-
-  /* Asides and badges: note, tip, caution, danger */
-  --sl-color-blue-low: #1a2036;
-  --sl-color-blue: #8c9eff;
-  --sl-color-blue-high: #b3bfff;
-  --sl-color-purple-low: #10262f;
-  --sl-color-purple: #80d8ff;
-  --sl-color-purple-high: #80d8ff;
-  --sl-color-orange-low: #2e2112;
-  --sl-color-orange: #ffab40;
-  --sl-color-orange-high: #ffab40;
-  --sl-color-red-low: #331a1a;
-  --sl-color-red: #ff8a80;
-  --sl-color-red-high: #ff8a80;
 }
 
-:root[data-theme='light'] {
-  --sl-color-white: #1f1f1f;
-  --sl-color-gray-1: #212121;
-  --sl-color-gray-2: #3a3a3a;
-  --sl-color-gray-3: #616161;
-  --sl-color-gray-4: #757575;
-  --sl-color-gray-5: #dcdcdc;
-  --sl-color-gray-6: #f2f2f2;
-  --sl-color-gray-7: #fafafa;
-  --sl-color-black: #fff;
-  --sl-color-bg-nav: #fff;
-  --sl-color-bg-sidebar: #fafafa;
-  --sl-color-hairline-light: #e0e0e0;
-  --sl-color-hairline-shade: #e6e6e6;
+/* Screen only: in print, Starlight sets its own light colors. */
+@media screen {
+  :root {
+    /* Dark */
+    --sl-color-white: #fff;
+    --sl-color-gray-1: #eee;
+    --sl-color-gray-2: #dcdcdc;
+    --sl-color-gray-3: #bdbdbd;
+    --sl-color-gray-4: #8c8c8c;
+    --sl-color-gray-5: #3a3a3a;
+    --sl-color-gray-6: #212121;
+    --sl-color-gray-7: #1a1a1a;
+    --sl-color-black: #121212;
+    --sl-color-bg-nav: #000;
+    --sl-color-bg-sidebar: #000;
+    --sl-color-hairline-light: #2a2a2a;
+    --sl-color-hairline-shade: #2a2a2a;
 
-  --sl-color-accent-low: #e6e9f6;
-  --sl-color-accent: #2449b2;
-  --sl-color-accent-high: #10389d;
+    --sl-color-accent-low: #1b2549;
+    --sl-color-accent: #8c9eff;
+    --sl-color-accent-high: #8c9eff;
 
-  --sl-color-blue-low: #f1f3fb;
-  --sl-color-blue: #2449b2;
-  --sl-color-blue-high: #10389d;
-  --sl-color-purple-low: #e9f7fd;
-  --sl-color-purple: #0075b8;
-  --sl-color-purple-high: #005596;
-  --sl-color-orange-low: #fff4e5;
-  --sl-color-orange: #b35000;
-  --sl-color-orange-high: #8a3d00;
-  --sl-color-red-low: #fdeded;
-  --sl-color-red: #d32f2f;
-  --sl-color-red-high: #b71c1c;
+    /* Asides and badges: note, tip, caution, danger */
+    --sl-color-blue-low: #1a2036;
+    --sl-color-blue: #8c9eff;
+    --sl-color-blue-high: #b3bfff;
+    --sl-color-purple-low: #10262f;
+    --sl-color-purple: #80d8ff;
+    --sl-color-purple-high: #80d8ff;
+    --sl-color-orange-low: #2e2112;
+    --sl-color-orange: #ffab40;
+    --sl-color-orange-high: #ffab40;
+    --sl-color-red-low: #331a1a;
+    --sl-color-red: #ff8a80;
+    --sl-color-red-high: #ff8a80;
+  }
+
+  :root[data-theme='light'] {
+    --sl-color-white: #1f1f1f;
+    --sl-color-gray-1: #212121;
+    --sl-color-gray-2: #3a3a3a;
+    --sl-color-gray-3: #616161;
+    --sl-color-gray-4: #757575;
+    --sl-color-gray-5: #dcdcdc;
+    --sl-color-gray-6: #f2f2f2;
+    --sl-color-gray-7: #fafafa;
+    --sl-color-black: #fff;
+    --sl-color-bg-nav: #fff;
+    --sl-color-bg-sidebar: #fafafa;
+    --sl-color-hairline-light: #e0e0e0;
+    --sl-color-hairline-shade: #e6e6e6;
+
+    --sl-color-accent-low: #e6e9f6;
+    --sl-color-accent: #2449b2;
+    --sl-color-accent-high: #10389d;
+
+    --sl-color-blue-low: #f1f3fb;
+    --sl-color-blue: #2449b2;
+    --sl-color-blue-high: #10389d;
+    --sl-color-purple-low: #e9f7fd;
+    --sl-color-purple: #0075b8;
+    --sl-color-purple-high: #005596;
+    --sl-color-orange-low: #fff4e5;
+    --sl-color-orange: #b35000;
+    --sl-color-orange-high: #8a3d00;
+    --sl-color-red-low: #fdeded;
+    --sl-color-red: #d32f2f;
+    --sl-color-red-high: #b71c1c;
+  }
 }
 
 @media (min-width: 50rem) {
@@ -104,6 +109,18 @@
 .site-title img {
   height: 1.5rem;
 }
+@media (max-width: 24rem) {
+  .site-title {
+    gap: 0.625rem;
+  }
+  .site-title::after {
+    padding-inline-start: 0.625rem;
+    font-size: var(--sl-text-xs);
+  }
+  .site-title img {
+    height: 1.125rem;
+  }
+}
 
 :focus-visible {
   outline: 2px solid var(--sl-color-text-accent);
@@ -116,6 +133,9 @@
 }
 
 /* The title and the text under it read as one page, not two panels. */
+.content-panel:has(+ .content-panel) {
+  padding-bottom: 0;
+}
 .content-panel + .content-panel {
   border-top: 0;
   padding-top: 0;
@@ -224,6 +244,11 @@
 }
 .sl-markdown-content tbody tr:last-child td:not(:where(.not-content *)) {
   border-bottom: 0;
+}
+
+/* Status icons have a white background. */
+.sl-markdown-content table img {
+  border-radius: 0.375rem;
 }
 
 /* Text beside a status icon lines up with its middle. */

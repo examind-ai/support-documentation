@@ -57,7 +57,7 @@ const trail = breadcrumbs(sidebar);
     font-size: var(--sl-text-sm);
     color: var(--sl-color-gray-3);
   }
-  .breadcrumbs li + li::before {
+  .breadcrumbs li:not(:last-child)::after {
     content: '/' / '';
     margin-inline: 0.5rem;
     color: var(--sl-color-gray-4);
@@ -135,6 +135,9 @@ const trail = breadcrumbs(sidebar);
     }
   }
   @media print {
+    .breadcrumbs {
+      padding-top: 1rem;
+    }
     .welcome button {
       display: none;
     }
