@@ -1,0 +1,359 @@
+/*
+ * EXAMIND's look on top of Starlight. Values come from the product theme:
+ * packages/web/src/components/AppTheme (colors.ts, modePalette.ts) in examind-web.
+ * These rules are outside Starlight's cascade layers, so they win without !important.
+ */
+
+/* ---------- Tokens ---------- */
+
+:root {
+  --examind-blue: #2449b2;
+  --sl-font: 'Roboto Variable';
+
+  --sl-text-h1: 1.875rem;
+  --sl-text-h2: 1.5rem;
+  --sl-text-h3: 1.25rem;
+  --sl-text-h4: 1.0625rem;
+  --sl-text-h5: 1rem;
+  --sl-line-height: 1.65;
+
+  /* Dark */
+  --sl-color-white: #fff;
+  --sl-color-gray-1: #eee;
+  --sl-color-gray-2: #dcdcdc;
+  --sl-color-gray-3: #bdbdbd;
+  --sl-color-gray-4: #8c8c8c;
+  --sl-color-gray-5: #3a3a3a;
+  --sl-color-gray-6: #212121;
+  --sl-color-gray-7: #1a1a1a;
+  --sl-color-black: #121212;
+  --sl-color-bg-nav: #000;
+  --sl-color-bg-sidebar: #000;
+  --sl-color-hairline-light: #2a2a2a;
+  --sl-color-hairline-shade: #2a2a2a;
+
+  --sl-color-accent-low: #1b2549;
+  --sl-color-accent: #8c9eff;
+  --sl-color-accent-high: #8c9eff;
+
+  /* Asides and badges: note, tip, caution, danger */
+  --sl-color-blue-low: #1a2036;
+  --sl-color-blue: #8c9eff;
+  --sl-color-blue-high: #b3bfff;
+  --sl-color-purple-low: #10262f;
+  --sl-color-purple: #80d8ff;
+  --sl-color-purple-high: #80d8ff;
+  --sl-color-orange-low: #2e2112;
+  --sl-color-orange: #ffab40;
+  --sl-color-orange-high: #ffab40;
+  --sl-color-red-low: #331a1a;
+  --sl-color-red: #ff8a80;
+  --sl-color-red-high: #ff8a80;
+}
+
+:root[data-theme='light'] {
+  --sl-color-white: #1f1f1f;
+  --sl-color-gray-1: #212121;
+  --sl-color-gray-2: #3a3a3a;
+  --sl-color-gray-3: #616161;
+  --sl-color-gray-4: #757575;
+  --sl-color-gray-5: #dcdcdc;
+  --sl-color-gray-6: #f2f2f2;
+  --sl-color-gray-7: #fafafa;
+  --sl-color-black: #fff;
+  --sl-color-bg-nav: #fff;
+  --sl-color-bg-sidebar: #fafafa;
+  --sl-color-hairline-light: #e0e0e0;
+  --sl-color-hairline-shade: #e6e6e6;
+
+  --sl-color-accent-low: #e6e9f6;
+  --sl-color-accent: #2449b2;
+  --sl-color-accent-high: #10389d;
+
+  --sl-color-blue-low: #f1f3fb;
+  --sl-color-blue: #2449b2;
+  --sl-color-blue-high: #10389d;
+  --sl-color-purple-low: #e9f7fd;
+  --sl-color-purple: #0075b8;
+  --sl-color-purple-high: #005596;
+  --sl-color-orange-low: #fff4e5;
+  --sl-color-orange: #b35000;
+  --sl-color-orange-high: #8a3d00;
+  --sl-color-red-low: #fdeded;
+  --sl-color-red: #d32f2f;
+  --sl-color-red-high: #b71c1c;
+}
+
+@media (min-width: 50rem) {
+  :root {
+    --sl-text-h1: 2.25rem;
+    --sl-text-h2: 1.625rem;
+  }
+}
+
+/* ---------- Header and page frame ---------- */
+
+.site-title::after {
+  content: 'Help Center' / '';
+  border-inline-start: 1px solid var(--sl-color-gray-5);
+  padding-inline-start: var(--sl-nav-gap);
+  font-size: var(--sl-text-base);
+  font-weight: 500;
+  color: var(--sl-color-gray-3);
+}
+.site-title img {
+  height: 1.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sl-color-text-accent);
+  outline-offset: 2px;
+}
+
+/* Starlight's divider for social links, which this site has none of. */
+.right-group .social-icons {
+  display: none;
+}
+
+/* The title and the text under it read as one page, not two panels. */
+.content-panel + .content-panel {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* The homepage has no table of contents, so its cards can use the room. */
+:root:has(.welcome) {
+  --sl-content-width: 62rem;
+}
+@media (min-width: 72rem) {
+  :root:has(.welcome) .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar-content {
+  font-size: var(--sl-text-sm);
+}
+.sidebar-content .large {
+  font-size: var(--sl-text-sm);
+  font-weight: 500;
+}
+.sidebar-content .top-level > li + li {
+  margin-top: 1rem;
+}
+.sidebar-content .top-level > li > details > summary .large,
+.sidebar-content .top-level > li > a {
+  font-weight: 700;
+}
+.sidebar-content ul ul .large {
+  color: var(--sl-color-gray-2);
+}
+.sidebar-content :is(a, summary) {
+  border-radius: 0.375rem;
+  padding-block: 0.375rem;
+}
+.sidebar-content :is(a:not([aria-current='page']), summary):hover {
+  background: var(--sl-color-gray-6);
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:is(:hover, :focus) {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+}
+.sidebar-content summary .caret {
+  color: var(--sl-color-gray-4);
+}
+
+/* Icons mark the homepage and the four sections. Starlight takes no icon for a
+   group, so each is found by a page inside it. */
+.sidebar-content .top-level > li > a > span,
+.sidebar-content .top-level > li > details > summary .group-label {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+.sidebar-content .top-level > li > a > span::before,
+.sidebar-content .top-level > li > details > summary .group-label::before {
+  content: '';
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: var(--sl-color-text-accent);
+  mask: var(--section-icon) center / contain no-repeat;
+}
+.sidebar-content .top-level > li:has(> a[href='/v1']) {
+  --section-icon: url('../icons/home.svg');
+}
+.sidebar-content .top-level > li:has(a[href='/v1/examind-platform/examind-platform']) {
+  --section-icon: url('../icons/assignment.svg');
+}
+.sidebar-content .top-level > li:has(a[href='/v1/feedback-machines/get-started']) {
+  --section-icon: url('../icons/smart-toy.svg');
+}
+.sidebar-content .top-level > li:has(a[href='/v1/our-approach/our-approach']) {
+  --section-icon: url('../icons/lightbulb.svg');
+}
+.sidebar-content .top-level > li:has(a[href='/v1/it-administration/it-administration']) {
+  --section-icon: url('../icons/settings.svg');
+}
+
+/* ---------- Content ---------- */
+
+.sl-markdown-content * + .sl-heading-wrapper.level-h2 {
+  margin-top: 2.5rem;
+}
+
+.sl-markdown-content code:not(:where(.not-content *)) {
+  border-radius: 0.25rem;
+}
+
+/* Tables look like the product's: a rounded outline and a tinted header. */
+.sl-markdown-content table:not(:where(.not-content *)) {
+  width: max-content;
+  max-width: 100%;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+  padding: 0.625rem 1rem;
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+  background: var(--sl-color-gray-6);
+}
+.sl-markdown-content tbody tr:last-child td:not(:where(.not-content *)) {
+  border-bottom: 0;
+}
+
+/* Text beside a status icon lines up with its middle. */
+.sl-markdown-content tr:has(img) td:not(:where(.not-content *)) {
+  vertical-align: middle;
+}
+
+/* Callouts: a quiet tint. The icon and title carry the color. */
+.starlight-aside {
+  border-inline-start: 0;
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+}
+.starlight-aside__title {
+  font-size: var(--sl-text-base);
+}
+.starlight-aside__title + .starlight-aside__content {
+  margin-top: 0.375rem;
+}
+
+/* Screenshots: an edge, so white ones don't dissolve into the page. */
+.sl-markdown-content img:not(:where(.not-content *, table *)) {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+  background: #fff;
+}
+.sl-markdown-content figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}
+
+/* Zoom is for screenshots, not the status icons inside tables. */
+.sl-markdown-content table starlight-image-zoom-zoomable {
+  pointer-events: none;
+}
+.sl-markdown-content table starlight-image-zoom-zoomable button {
+  display: none;
+}
+:root {
+  --starlight-image-zoom-backdrop-bg: rgb(0 0 0 / 85%);
+}
+
+/* The plugin fits a zoomed image to the screen, which on a phone barely enlarges it.
+   Open it near full size to pan around instead. It closes when a transition on the
+   image ends, so the fade is required. */
+@media (max-width: 50rem) {
+  .starlight-image-zoom-dialog figure {
+    display: flex;
+    overflow: auto;
+  }
+  .starlight-image-zoom-dialog .starlight-image-zoom-image {
+    position: static !important;
+    flex-shrink: 0;
+    width: auto !important;
+    min-width: 100%;
+    max-width: 56rem;
+    height: auto !important;
+    margin: auto;
+    transform: none !important;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .starlight-image-zoom-opened .starlight-image-zoom-image {
+    opacity: 1;
+  }
+  .starlight-image-zoom-dialog figcaption {
+    position: fixed;
+  }
+}
+
+/* Steps */
+.sl-steps > li::before {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+  box-shadow: none;
+  font-weight: 700;
+}
+
+/* Tabs */
+.sl-markdown-content .tab > [role='tab'] {
+  padding: 0.625rem 1rem;
+}
+.sl-markdown-content .tab [role='tab'][aria-selected='true'] {
+  color: var(--sl-color-text-accent);
+}
+
+/* ---------- Cards and previous/next links ---------- */
+
+.sl-link-card,
+.pagination-links a {
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+.sl-link-card:hover,
+.pagination-links a:hover {
+  background: transparent;
+  border-color: var(--sl-color-text-accent);
+}
+.sl-link-card .stack {
+  gap: 0.25rem;
+}
+.sl-link-card .title {
+  font-size: var(--sl-text-base);
+}
+.sl-link-card .description {
+  font-size: var(--sl-text-sm);
+}
+.sl-link-card:hover .icon,
+.pagination-links svg {
+  color: var(--sl-color-text-accent);
+}
+.pagination-links a {
+  font-size: var(--sl-text-sm);
+}
+.pagination-links .link-title {
+  font-size: var(--sl-text-base);
+  font-weight: 600;
+}
+@media (min-width: 50rem) {
+  .card-grid {
+    gap: 1rem;
+  }
+}
+
+/* ---------- Search ---------- */
+
+site-search > button {
+  border-radius: 0.5rem;
+}
+site-search dialog mark {
+  color: var(--sl-color-text-accent);
+}
