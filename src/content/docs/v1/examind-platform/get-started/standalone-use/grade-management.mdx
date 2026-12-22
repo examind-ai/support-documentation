@@ -1,0 +1,52 @@
+---
+title: Grade Management
+description: This article shows you how to export grades from EXAMIND to your LMS
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Download grades from standalone EXAMIND — for example, to import them into your LMS gradebook.
+
+## Accessing Results
+
+1. Click **Assessments** in the left menu
+2. Click the desired assessment
+3. Click **Results** in the left menu
+4. Click **Download** for a CSV file of a single assessment results
+
+## Download Canvas Gradebook
+
+If your students came from a [Canvas Upload](/v1/examind-platform/get-started/standalone-use/roster-management), you can download one gradebook file for Canvas to import:
+
+1. Click **Roster** in the left menu
+2. Click **Canvas Gradebook** above the roster
+3. Click **Download Gradebook CSV**
+
+The file holds grades for every closed assessment. To send an assessment's grades to a specific Canvas assignment, link them first: click **Settings** in the left menu, open the **Canvas Assignments** tab, and choose the Canvas assignment for each assessment.
+
+## Import Grades to LMS
+
+Upload your file according to the instructions of your LMS.
+
+<CardGrid>
+  <LinkCard
+    title="Blackboard"
+    description="Ultra Gradebook"
+    href="https://help.blackboard.com/Learn/Instructor/Ultra/Grade/Navigate_Grading"
+  />
+  <LinkCard
+    title="Brightspace"
+    description="Importing Grades"
+    href="https://community.d2l.com/brightspace/kb/articles/3538-importing-grades"
+  />
+  <LinkCard
+    title="Canvas"
+    description="How do I import grades in the Gradebook?"
+    href="https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-grades-in-the-Gradebook/ta-p/807"
+  />
+  <LinkCard
+    title="Moodle"
+    description="Grade Import"
+    href="https://docs.moodle.org/405/en/Grade_import"
+  />
+</CardGrid>
