@@ -138,7 +138,12 @@ const trail = breadcrumbs(sidebar);
     .breadcrumbs {
       padding-top: 1rem;
     }
-    .welcome button {
+    .welcome {
+      padding: 1rem 0 0;
+      background: none;
+      color: inherit;
+    }
+    .welcome :is(.mark, button) {
       display: none;
     }
   }

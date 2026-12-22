@@ -92,19 +92,6 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 - 184 of 201 images have no alt text, nearly all inherited from GitBook.
 - `npm audit` reports 8 advisories, all from `css-what` through Astro's SVG optimizer. It runs only at build time and there is no compatible fix yet.
 
-**For Session 3**
-
-- URLs have no trailing slash. `astro preview` returns 404 for `/v1/`; set Workers `html_handling` to `drop-trailing-slash` so those redirect, and replace the HTML redirect at `/` with a real one.
-- On mobile the compatibility matrix scrolls sideways but can't be reached by keyboard (axe `scrollable-region-focusable`). Any other table wide enough to scroll has the same gap.
-- Alt text for the 184 screenshots. The zoom plugin also uses it as the caption and in the button's name, so today most buttons just say "Zoom image".
-- `/v1/llms.txt` and the Markdown endpoints do not exist yet. `exa-internal-docs-manager` reads both from the GitBook site: the index, then each page with `.md` appended.
-
-**Before cutover**
-
-- PR #48 (docs sync through 2026-12-21) is open against main. Once merged, port its `essay-assessments.md` edit and take its `.docs-sync-state.json`.
-- The `exa-support-docs-manager` skill in `exa-skills` assumes GitBook. Not edited. It needs: `src/sidebar.ts` in place of `SUMMARY.md`; `src/content/docs/v1/index.mdx` as the homepage in place of `README.md`; `npm ci && npm run build` in place of the hand link sweep; the Workers preview link in place of the GitBook check; and "GitBook" dropped from its description. `exa-internal-docs-manager` and `exa-tech-support` also read the published GitBook site, and `exa-internal-docs-manager`'s description names it.
-- `examind-v2` (site header) and `examind-www` (support page, footer) also link to the help center; recheck them with the consumers listed in the baseline.
-
 ### Session 2 detail
 
 **Where the look comes from.** The live product theme, read from GitHub: `AppTheme` in `examind-web` for color (primary `#2449B2`, its dark-mode shades, neutral greys), Roboto and Material icons; its color wordmark, white in dark mode; and the instructor app's favicon. `brand-guidelines` is an unapproved scaffold with no values, and the marketing site is black and white, so neither was used. `examind-v2` on disk is a prototype, not the product.
@@ -124,15 +111,33 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 
 **Results**
 
-- `npm run build` and `migration/check.py --live`: 106 of 106 routes, 0 problems, component counts as in Session 1, and the same 17 differing anchors. Images rose from 201 to 215 and images without alt text from 184 to 198: the 14 logos are decorative, since each card's title names the integration.
-- axe (WCAG 2.1 A and AA) on 10 pages, light and dark, at 1440x900 and 390x844: one finding, listed for Session 3. No page overflows.
-- A subagent's browser pass over 14 pages, light and dark, at 1440, 768, 390 and 320 wide covered search, keyboard use, tabs, zoom, the mobile menu, theme and print. It found no blockers. The header at 320, print from dark mode, card focus rings, breadcrumb wrapping and icon tiles were fixed and rechecked, except that print was rechecked on screen, not as a PDF.
+- `npm run build` and `migration/check.py --live`: 106 of 106 routes, 0 problems, component counts as in Session 1 except one more card grid on the homepage, and the same 17 differing anchors. Images rose from 201 to 215 and images without alt text from 184 to 198: the 14 logos are decorative, since each card's title names the integration.
+- axe (WCAG 2.1 A and AA) on the homepage, EXAMIND Platform, Short Answer, Live View, Logic, Feedback Machines Get Started, LMS Integrations, Canvas setup, Update Custom Fields and the compatibility matrix, light and dark, at 1440x900 and 390x844: one finding, listed for Session 3. No page overflows.
+- A subagent's browser pass covered those pages except EXAMIND Platform, plus Using Canvas, Proctoring Integrations, Grade Management, Excel installation and the 404 page, light and dark, at 1440x900, 768x1024, 390x844 and 320x640. It tested search, keyboard use, tabs, zoom, the mobile menu, theme and print. It found no blockers. The header at 320, print from dark mode, card focus rings, breadcrumb wrapping and icon tiles were fixed and rechecked, except that print was rechecked on screen, not as a PDF.
+- Compared with GitBook on the homepage, Short Answer and LMS Integrations at 1440x900, and the first two at 390x844: same navigation order, descriptions, breadcrumbs and logos. Different on purpose: no cover photo, icons on sections rather than every page, and no Copy menu.
+- Known limits of the zoom plugin: scrolling the mouse wheel closes a zoomed image, even in a narrow window where it could pan, and a caption shown under a screenshot is not repeated when zoomed.
+- Print was checked on Short Answer and the homepage only.
 - Not checked: Firefox, Safari, real phones and screen readers.
 
 **Open design decisions**
 
 - The homepage has no photo. GitBook's was stock, and STYLE.md section 5 allows only screenshots and integration logos.
-- Many descriptions read "This article shows you how to…", which is weak now that readers see them. Rewriting about 50 is an editorial pass, not done here.
+- Many descriptions read "This article shows you how to…", which is weak now that readers see them. Rewriting the 62 that open with "This article" or "This section" is an editorial pass, not done here.
+
+### Still to do
+
+**For Session 3**
+
+- URLs have no trailing slash. `astro preview` returns 404 for `/v1/`; set Workers `html_handling` to `drop-trailing-slash` so those redirect, and replace the HTML redirect at `/` with a real one.
+- On mobile the compatibility matrix scrolls sideways but can't be reached by keyboard (axe `scrollable-region-focusable`). Any other table wide enough to scroll has the same gap.
+- Alt text for the 184 screenshots. The zoom plugin also uses it as the caption and in the button's name, so today most buttons just say "Zoom image".
+- `/v1/llms.txt` and the Markdown endpoints do not exist yet. `exa-internal-docs-manager` reads both from the GitBook site: the index, then each page with `.md` appended.
+
+**Before cutover**
+
+- PR #48 (docs sync through 2026-12-21) is open against main. Once merged, port its `essay-assessments.md` edit and take its `.docs-sync-state.json`.
+- The `exa-support-docs-manager` skill in `exa-skills` assumes GitBook. Not edited. It needs: `src/sidebar.ts` in place of `SUMMARY.md`; `src/content/docs/v1/index.mdx` as the homepage in place of `README.md`; `npm ci && npm run build` in place of the hand link sweep; the Workers preview link in place of the GitBook check; and "GitBook" dropped from its description. `exa-internal-docs-manager` and `exa-tech-support` also read the published GitBook site, and `exa-internal-docs-manager`'s description names it.
+- `examind-v2` (site header) and `examind-www` (support page, footer) also link to the help center; recheck them with the consumers listed in the baseline.
 
 ## Reference links
 
