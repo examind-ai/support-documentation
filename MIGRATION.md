@@ -68,7 +68,7 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 
 **Shape.** A page's path under `src/content/docs/` is its URL, so there are no slugs to maintain. Navigation is in `src/sidebar.ts`. 69 pages are `.md`; the 37 with steps, tabs or cards are `.mdx`. No custom components, Markdown plugins or styles. `starlight-links-validator` fails the build on a broken internal link or anchor. Commands are in README.md.
 
-**Results**, from a clean clone with `npm ci && npm run build`, and from a separate crawl of `dist/`:
+**Results**, from a clean clone with `npm ci && npm run build`, and from `migration/check.py --live`, which crawls `dist/` and compares it with `51ddf6f` (needs Python with `beautifulsoup4`; rerun it in Sessions 2 and 3, delete it at cutover):
 
 - 106 of 106 baseline routes, no extras, each with the wording of its source article. Differences are the deliberate ones below.
 - Same counts as the baseline: 167 asides, 20 step lists with 93 steps, 3 tab groups with 7 tabs, 1 video, 9 captions, 20 card grids plus the compatibility matrix.
@@ -82,11 +82,12 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 - Offline Behavior lost its two remote images, which were already broken on the live site. They are not in Git history, and the Wayback Machine was offline. Going by the text around them, both showed the browser's "Leave site?" warning, which the page's last screenshot also shows. Decide whether to retake them.
 - The Proctorio card had no link; it now opens the Proctorio page. Four LMS setup pages linked to card titles that were never anchors; they now link to the matching Assessment Deeplink page.
 - The compatibility matrix says Yes/No instead of checkboxes. Live View's status icons are in small tables. Assessment Deeplink gained a one-line introduction. Filenames used as alt text were replaced or removed.
+- Small repairs: literal text in Dynamic Engine Text and Fill-in-the-blank is inline code, "Sorted List" is fixed in Loops, headings lost their redundant bold, the Proctorio checklist uses real checkboxes, and formula images have alt text. Quotes now render curly, Astro's default.
 - Excel Integration (Archive) keeps its URL but is not in the sidebar, as on the live site.
 
 **Accepted exceptions**
 
-- 17 of 536 live heading anchors have a different ID, because GitBook writes `&`, `/`, `.` and dashes in headings differently. Old links to them open the right page at the top. Affected: Multiple Choice, Multiple Answer, Dynamic Overview, Essay Assessments, Simulation Assessments, Live View, Feedback Machines (Using Canvas, Build a Feedback Machine, What a Feedback Machine Can See), Understanding Cheating Modes, Blackboard setup and HECVAT.
+- 17 of 536 live heading anchors have a different ID, because GitBook writes `&`, `/`, `.` and dashes in headings differently. Old links to them open the right page at the top. The Feedback Machines product link has no anchor, so it is unaffected. Affected: Multiple Choice, Multiple Answer, Dynamic Overview, Essay Assessments, Simulation Assessments, Live View, Feedback Machines (Using Canvas, Build a Feedback Machine, What a Feedback Machine Can See), Understanding Cheating Modes, Blackboard setup and HECVAT.
 - 184 of 201 images have no alt text, nearly all inherited from GitBook.
 - `npm audit` reports 8 advisories, all from `css-what` through Astro's SVG optimizer. It runs only at build time and there is no compatible fix yet.
 
