@@ -29,8 +29,7 @@ Having troubles? Check out the [Excel Troubleshooting](/v1/examind-platform/deli
 ## How-to Video
 
 <iframe
-  width="560"
-  height="315"
+  style="width: 100%; aspect-ratio: 16 / 9"
   src="https://www.youtube-nocookie.com/embed/vs3G1M4qRuI"
   title="How to install the EXAMIND Excel add-in"
   allowfullscreen
