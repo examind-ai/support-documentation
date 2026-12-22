@@ -1,6 +1,6 @@
 ---
 title: Blackboard
-description: This article helps instructors learn how to link deeplink assessments in Blackboard.
+description: This article helps instructors learn how to deeplink assessments in Blackboard.
 ---
 
 Add an EXAMIND assessment link inside a Blackboard course — on either Blackboard Ultra or Classic.

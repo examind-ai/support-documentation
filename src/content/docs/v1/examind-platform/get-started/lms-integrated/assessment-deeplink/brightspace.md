@@ -1,6 +1,6 @@
 ---
 title: Brightspace
-description: This article helps instructors learn how to link deeplink assessments in Brightspace.
+description: This article helps instructors learn how to deeplink assessments in Brightspace.
 ---
 
 Select a course from the grid icon, click on Content tab, then add a new module (if one doesn't already exist):

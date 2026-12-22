@@ -1,8 +1,97 @@
 ---
 title: Welcome to EXAMIND
+description: Guides for building, delivering, and grading assessments, for instructors and the IT teams who support them.
+tableOfContents: false
 ---
 
-import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { CardGrid } from '@astrojs/starlight/components';
+import PictureCard from '@components/PictureCard.astro';
+
+## Where to start
+
+### For instructors
+
+<CardGrid>
+  <PictureCard
+    icon="rocket-launch"
+    title="Get Started"
+    description="Set up EXAMIND on its own or connected to your LMS."
+    href="/v1/examind-platform/get-started"
+  />
+  <PictureCard
+    icon="construction"
+    title="Build"
+    description="Create questions and assemble them into assessments."
+    href="/v1/examind-platform/build"
+  />
+  <PictureCard
+    icon="schedule"
+    title="Deliver"
+    description="Schedule, monitor, and protect the integrity of assessments."
+    href="/v1/examind-platform/deliver"
+  />
+  <PictureCard
+    icon="fact-check"
+    title="Grade"
+    description="Review auto-graded results, make adjustments, and release self-review."
+    href="/v1/examind-platform/grade"
+  />
+  <PictureCard
+    icon="smart-toy"
+    title="Feedback Machines"
+    description="Auto-grade and give feedback on qualitative student work."
+    href="/v1/feedback-machines/get-started"
+  />
+  <PictureCard
+    icon="lightbulb"
+    title="Our Approach"
+    description="Why EXAMIND assesses the way it does."
+    href="/v1/our-approach/our-approach"
+  />
+</CardGrid>
+
+### For IT administrators
+
+<CardGrid>
+  <PictureCard
+    icon="hub"
+    title="LMS Integrations"
+    description="Connect EXAMIND to Canvas, Blackboard, Brightspace, or Moodle."
+    href="/v1/it-administration/lms-integrations"
+  />
+  <PictureCard
+    icon="verified-user"
+    title="Proctoring Integrations"
+    description="Set up Honorlock or Proctorio with EXAMIND."
+    href="/v1/it-administration/proctoring-integrations"
+  />
+  <PictureCard
+    icon="table-chart"
+    title="Excel Integration"
+    description="Deploy the EXAMIND Excel add-in across your institution."
+    href="/v1/it-administration/excel-integration"
+  />
+  <PictureCard
+    icon="fact-check"
+    title="LMS Compatibility Matrix"
+    description="Supported LMS platforms and LTI versions."
+    href="/v1/it-administration/lms-compatibility-matrix"
+  />
+  <PictureCard
+    icon="description"
+    title="HECVAT Documentation"
+    description="Security and accessibility documentation for procurement."
+    href="/v1/it-administration/hecvat-documentation"
+  />
+  <PictureCard
+    icon="support-agent"
+    title="IT Support"
+    description="How to reach EXAMIND for technical support."
+    href="/v1/it-administration/it-support"
+  />
+</CardGrid>
+
+## About EXAMIND
 
 EXAMIND helps higher-education instructors **build, deliver, and auto-grade assessments** — both quantitative work (calculations, journal entries, Excel models) and qualitative work (essays, memos, case studies) — with academic integrity built in. This documentation covers everything you need to set up, run, and grade with EXAMIND.
 
@@ -14,7 +103,7 @@ EXAMIND helps higher-education instructors **build, deliver, and auto-grade asse
 
 EXAMIND has two complementary products.
 
-### Examind Platform
+### EXAMIND Platform
 
 The core web platform for building, delivering, and auto-grading assessments:
 
@@ -26,23 +115,3 @@ The core web platform for building, delivering, and auto-grading assessments:
 ### Feedback Machines
 
 A [system that harnesses leading AI models](/v1/feedback-machines/get-started) to auto-grade and provide detailed, criteria-aligned feedback on qualitative student work — essays, memos, case studies, presentations, EXAMIND Simulations and more. Use it for **iterative draft feedback**, for **[bulk grading](/v1/feedback-machines/bulk-grading-assist)** of a whole class, or both — then **[review, adjust and approve](/v1/feedback-machines/review-adjust-and-approve)** the grades your students see.
-
-## Where to start
-
-<CardGrid>
-  <LinkCard
-    title="Get Started"
-    description="Set up EXAMIND on its own or connected to your LMS."
-    href="/v1/examind-platform/get-started/lms-integrated"
-  />
-  <LinkCard
-    title="Feedback Machines"
-    description="Auto-grade and give feedback on qualitative student work."
-    href="/v1/feedback-machines/get-started"
-  />
-  <LinkCard
-    title="Our Approach"
-    description="Why EXAMIND assesses the way it does."
-    href="/v1/our-approach/our-approach"
-  />
-</CardGrid>

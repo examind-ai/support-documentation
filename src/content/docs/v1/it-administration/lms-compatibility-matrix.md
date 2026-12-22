@@ -1,6 +1,6 @@
 ---
 title: LMS Compatibility Matrix
-description: This articles explains the features supported by EXAMIND as an LTI tool.
+description: This article explains the features supported by EXAMIND as an LTI tool.
 ---
 
 ## LTI Version

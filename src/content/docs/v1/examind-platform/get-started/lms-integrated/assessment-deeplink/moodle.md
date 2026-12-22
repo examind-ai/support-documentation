@@ -1,6 +1,6 @@
 ---
 title: Moodle
-description: This article helps instructors learn how to link deeplink assessments in Moodle.
+description: This article helps instructors learn how to deeplink assessments in Moodle.
 ---
 
 Go to a course in Moodle, then click the **Turn editing on** button.

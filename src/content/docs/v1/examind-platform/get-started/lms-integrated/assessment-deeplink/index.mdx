@@ -3,27 +3,32 @@ title: Assessment Deeplink
 description: This section helps instructors learn how to create a deeplink into EXAMIND.
 ---
 
-import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { CardGrid } from '@astrojs/starlight/components';
+import PictureCard from '@components/PictureCard.astro';
 
 Create a deeplink into EXAMIND from your LMS.
 
 <CardGrid>
-  <LinkCard
+  <PictureCard
+    logo="blackboard"
     title="Blackboard"
     description="Link an assignment to Blackboard"
     href="/v1/examind-platform/get-started/lms-integrated/assessment-deeplink/blackboard"
   />
-  <LinkCard
+  <PictureCard
+    logo="brightspace"
     title="Brightspace"
     description="Link an assignment to Brightspace"
     href="/v1/examind-platform/get-started/lms-integrated/assessment-deeplink/brightspace"
   />
-  <LinkCard
+  <PictureCard
+    logo="canvas"
     title="Canvas"
     description="Link an assignment to Canvas"
     href="/v1/examind-platform/get-started/lms-integrated/assessment-deeplink/canvas"
   />
-  <LinkCard
+  <PictureCard
+    logo="moodle"
     title="Moodle"
     description="Link an assignment to Moodle"
     href="/v1/examind-platform/get-started/lms-integrated/assessment-deeplink/moodle"

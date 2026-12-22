@@ -1,6 +1,6 @@
 ---
 title: Canvas
-description: This article helps instructors learn how to link deeplink assessments in Canvas.
+description: This article helps instructors learn how to deeplink assessments in Canvas.
 ---
 
 Create a new assignment in Canvas. Give it an **Assignment name**, then set the number of **Points.**

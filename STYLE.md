@@ -53,14 +53,14 @@ When a capability surfaces in two places (e.g., Feedback Machines is also the en
 A page's path under `src/content/docs/` is its URL. Published URLs are permanent: the product, the marketing site and customers link to them.
 
 - **Add a page** at the path its URL should have, then add it to `src/sidebar.ts` where the reader would look for it. A page with children is that folder's `index.md`.
-- **Name it** with `title` and `description` in the frontmatter. Readers see the description in search results and link previews, not on the page. Add `sidebar.label` when the navigation needs a shorter name.
+- **Name it** with `title` and `description` in the frontmatter. The description appears under the title, as well as in search results and link previews, so write it for the reader: one sentence that says what the page helps them do, without repeating the first paragraph. Add `sidebar.label` when the navigation needs a shorter name.
 - **Link** with the full path and no extension: `[Schedule](/v1/examind-platform/deliver/schedule#attempts)`. The build fails on a broken link or anchor.
 
 ## 7. Markdown and components
 
 Write pages in Markdown (`.md`): prose, lists, tables, code, images and asides all work there. Use MDX (`.mdx`) only for a page that needs one of the components below.
 
-**Images** live in `src/assets/`, named for the page they illustrate. Describe what the image shows in its alt text. Wrap an image in a figure only when it needs a visible caption.
+**Images** live in `src/assets/`, named for the page they illustrate. Readers can click one to enlarge it, so keep screenshots at full resolution. Describe what the image shows in its alt text. Wrap an image in a figure only when it needs a visible caption.
 
 ```md
 ![Schedule with the Time Extensions table open](@assets/schedule-01.png)
@@ -134,4 +134,17 @@ import { CardGrid, LinkCard } from '@astrojs/starlight/components';
     href="/v1/examind-platform/deliver/excel-assignments/installation"
   />
 </CardGrid>
+```
+
+When the cards are integrations a reader knows by sight, show their logos with `PictureCard`. It takes a `logo` (a file in `src/assets/logos/`) or an `icon` (a file in `src/icons/`), and otherwise works like `LinkCard`. Icon cards are for the homepage.
+
+```mdx
+import PictureCard from '@components/PictureCard.astro';
+
+<PictureCard
+  logo="canvas"
+  title="Canvas"
+  description="Set up the LTI integration for Canvas."
+  href="/v1/it-administration/lms-integrations/canvas"
+/>
 ```

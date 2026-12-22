@@ -3,7 +3,8 @@ title: Grade Management
 description: This article shows you how to export grades from EXAMIND to your LMS
 ---
 
-import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { CardGrid } from '@astrojs/starlight/components';
+import PictureCard from '@components/PictureCard.astro';
 
 Download grades from standalone EXAMIND — for example, to import them into your LMS gradebook.
 
@@ -29,22 +30,26 @@ The file holds grades for every closed assessment. To send an assessment's grade
 Upload your file according to the instructions of your LMS.
 
 <CardGrid>
-  <LinkCard
+  <PictureCard
+    logo="blackboard"
     title="Blackboard"
     description="Ultra Gradebook"
     href="https://help.blackboard.com/Learn/Instructor/Ultra/Grade/Navigate_Grading"
   />
-  <LinkCard
+  <PictureCard
+    logo="brightspace"
     title="Brightspace"
     description="Importing Grades"
     href="https://community.d2l.com/brightspace/kb/articles/3538-importing-grades"
   />
-  <LinkCard
+  <PictureCard
+    logo="canvas"
     title="Canvas"
     description="How do I import grades in the Gradebook?"
     href="https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-import-grades-in-the-Gradebook/ta-p/807"
   />
-  <LinkCard
+  <PictureCard
+    logo="moodle"
     title="Moodle"
     description="Grade Import"
     href="https://docs.moodle.org/405/en/Grade_import"

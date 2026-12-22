@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-description: This article helps to solve common troubleshooting issues with excel installation.
+description: This article helps to solve common troubleshooting issues with Excel installation.
 ---
 
 ## I can't find the Office Add-ins Marketplace
