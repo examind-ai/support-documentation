@@ -19,6 +19,7 @@ export default defineConfig({
       customCss: ['@fontsource-variable/roboto/wght.css', './src/styles/examind.css'],
       components: {
         Footer: './src/components/Footer.astro',
+        MarkdownContent: './src/components/MarkdownContent.astro',
         PageTitle: './src/components/PageTitle.astro',
       },
       expressiveCode: { styleOverrides: { borderRadius: '0.5rem' } },
