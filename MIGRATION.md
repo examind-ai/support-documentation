@@ -169,7 +169,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 | Node.js | 24, from `.nvmrc`; `engines` requires 24 or later. Confirm the build image honors `.nvmrc`, or set the version there |
 | Environment variables | None |
 
-The output is static files only, with no Worker script. The build needs no Python and no browser. If the host already runs `npm ci`, the build command is `npm run build`. The lockfile includes the Linux binaries. Nothing for Cloudflare is in the repository yet. It needs:
+The output is static files only, with no Worker script. The build needs no Python and no browser. If the host already runs `npm ci`, the build command is `npm run build`. The lockfile includes the Linux binaries. Cloudflare uses `wrangler.jsonc` and `public/_headers`. Verify these settings after deployment:
 
 - **Trailing slashes.** URLs have none. Set `html_handling` to `drop-trailing-slash` for nested pages.
 - **Root.** Serve the homepage directly at `/`. No redirect is needed.
