@@ -1,7 +1,7 @@
 import type { StarlightUserConfig } from '@astrojs/starlight/types';
 
 // Pages appear in this order. A page left out keeps its URL but has no sidebar entry.
-export const sidebar: StarlightUserConfig['sidebar'] = [
+export const sidebar: NonNullable<StarlightUserConfig['sidebar']> = [
   'v1',
   {
     label: 'EXAMIND Platform',

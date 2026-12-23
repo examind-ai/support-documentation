@@ -2,10 +2,10 @@
 
     npm run build
     pip install beautifulsoup4
-    python migration/check.py          # routes, links, images, components, wording
+    python migration/check.py          # routes, links, images, components, exports, wording
     python migration/check.py --live   # also heading anchors against the live GitBook site
 
-Exits 1 on a missing route, broken link or image, or leftover markup. Wording
+Exits 1 on a missing route or export, broken link or image, or leftover markup. Wording
 differences are only printed: later edits to the pages show up there too.
 """
 import collections
@@ -86,6 +86,29 @@ for path, page in pages.items():
             problems.append(('missing or remote asset', path, url))
     text = content.get_text().replace(MASKED_SCORE, '')
     problems += [('leftover markup', path, mark) for mark in LEFTOVERS if mark in text]
+
+# The sitemap, llms.txt and the Markdown copies each cover every page, and their links work.
+SITE = 'https://instructor-help.examind.io'
+paths = {row['path'] for row in rows}
+sitemap = re.findall(r'<loc>(.*?)</loc>', (DIST / 'sitemap-0.xml').read_text(encoding='utf-8'))
+problems += [('sitemap differs', url) for url in {SITE + path for path in paths} ^ set(sitemap)]
+exports = {'/v1/readme.md' if path == '/v1' else f'{path}.md': path for path in paths}
+index = re.findall(r'\]\((.*?)\)', (DIST / 'v1/llms.txt').read_text(encoding='utf-8'))
+if sorted(index) != sorted(SITE + url for url in exports):
+    problems.append(('llms.txt differs from the routes', len(index)))
+for url, path in exports.items():
+    if not (DIST / url[1:]).exists():
+        problems.append(('missing Markdown', url))
+        continue
+    text = (DIST / url[1:]).read_text(encoding='utf-8')
+    problems += [('leftover markup', url, mark) for mark in ('{%', '@assets', ':::', '](/') if mark in text]
+    for link in re.findall(r'\]\(((?:%s|#)[^)]*)\)' % SITE, text):
+        target, _, fragment = link.removeprefix(SITE).partition('#')
+        if target and target not in exports and not (DIST / target[1:]).is_file():
+            problems.append(('broken Markdown link', url, link))
+        elif fragment and fragment not in ids[exports.get(target, path)]:
+            problems.append(('broken Markdown anchor', url, link))
+counts['Markdown pages'] = len(exports)
 
 print(f'{len(rows)} routes, {len(pages) - 1} pages', dict(counts), sep='\n')
 
