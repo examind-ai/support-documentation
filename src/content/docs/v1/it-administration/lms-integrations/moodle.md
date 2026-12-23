@@ -1,6 +1,6 @@
 ---
 title: Moodle
-description: Register EXAMIND as an LTI tool in Moodle, activate it, and set its launch window, privacy, and grade options.
+description: Register EXAMIND as an LTI tool in Moodle, activate it, and set it to open in a new window with the right privacy and grade options.
 ---
 
 :::note

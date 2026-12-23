@@ -1,6 +1,6 @@
 ---
 title: Financial Statement
-description: Assess how students prepare full statements, with error carry-forward autograding and partial credit (closed beta).
+description: Have students prepare full financial statements, autograded with error carry-forward and partial credit, in a question type now in closed beta.
 ---
 
 ## Overview

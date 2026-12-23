@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-description: Find the Office Add-ins Marketplace, check which account Excel is signed in with, and fix the Excel on the web message.
+description: Find the Office Add-ins Marketplace, check which account Excel is signed in with, and see what to do if you opened the add-in on the web.
 ---
 
 ## I can't find the Office Add-ins Marketplace

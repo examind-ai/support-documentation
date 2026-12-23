@@ -1,6 +1,6 @@
 ---
 title: Canvas
-description: Register EXAMIND as an LTI tool in Canvas, add it as an external app, and send EXAMIND your Client ID for activation.
+description: Register EXAMIND as an LTI tool in Canvas, add it as an external app, and send EXAMIND your Client ID and Canvas URLs for activation.
 ---
 
 :::note

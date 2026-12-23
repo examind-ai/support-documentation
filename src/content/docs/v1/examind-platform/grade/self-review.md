@@ -1,6 +1,6 @@
 ---
 title: Self Review
-description: Set review windows, choose whether to show the answer key and explanations, and see how students get to their review.
+description: Set review windows, choose whether exams and quizzes show the answer key and explanations, and see how students get to their review.
 ---
 
 Let students revisit a submitted attempt. You decide when the review is open; what students see inside it depends on the assessment type.

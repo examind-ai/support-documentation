@@ -133,11 +133,10 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 **Open design decisions**
 
 - The homepage has no photo. GitBook's was stock, and STYLE.md section 5 allows only screenshots and integration logos.
-- Many descriptions read "This article shows you how to…", which is weak now that readers see them. Rewriting the 62 that open with "This article" or "This section" is an editorial pass, not done here.
 
 ### Session 3 detail
 
-**Shape.** Three small additions and no new dependency.
+**Shape.** Two small additions and no new dependency. Starlight 0.43 has a sitemap but no llms.txt or Markdown export, so those are plain Astro endpoints rather than another plugin.
 
 - `src/markdown.ts` turns a page's source into plain Markdown: steps, tabs, cards, figures and asides become lists, bold labels and quotes, and links and images become full production URLs. `src/pages/[...page].md.ts` serves each page at its URL plus `.md` (the homepage at `/v1/readme.md`, as on GitBook), and `src/pages/v1/llms.txt.ts` lists them in sidebar order, with pages left out of the sidebar under Optional. The build fails if a page uses a component `src/markdown.ts` has no rule for.
 - `src/components/ScrollableTables.astro` makes a table a tab stop only while it is wider than its space, so the fix covers every table. Don't override Starlight's `MarkdownContent` for this or anything else: the zoom plugin needs that slot, and zoom silently stops working. `migration/check.py` now catches that.
@@ -145,7 +144,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 
 **Content changes**
 
-- 62 descriptions rewritten and 184 screenshots described, each from the page and the image itself. The zoom plugin would show it as a caption over the enlarged image, hiding part of it, so its captions are turned off. The 14 partner logos keep empty alt text, because the card title beside each names it.
+- 62 descriptions rewritten and 184 screenshots described, each from the page and the image itself. A second reader checked all 62 descriptions against their pages, and 11 were corrected. The zoom plugin shows alt text as a caption over the enlarged image, where it hid the bottom of 16 to 21 tall screenshots, so captions are turned off (`showCaptions` in `astro.config.ts`). The 14 partner logos keep empty alt text, because the card title beside each names it.
 - About 30 typos fixed, plus one wrong figure in Dynamic Overview ($724,000 is $724,200, as its image and formula show). The compatibility matrix's first column is now headed "Feature". No heading or anchor changed.
 
 **Security.** `npm audit` reports 9 advisories (7 moderate, 2 high), in `css-what` and `domutils`, which only `svgo` uses. No safe upgrade exists: every direct dependency is at its latest release, `npm audit fix --force` would downgrade Astro from 7 to 5, and an override would force versions `svgo` doesn't support. Accepted, because Astro loads `svgo` only when a config calls `svgoOptimizer`, which this one doesn't, and nothing from it reaches the published site. Upgrade when `svgo` does.
@@ -156,7 +155,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 - `migration/check.py`: 106 routes, 0 problems, component counts as in Session 2, and no wording changed beyond the fixes above. It now also checks the sitemap, llms.txt and the links, images and anchors in the Markdown pages.
 - 41 external URLs: none broken. Example hostnames don't resolve, three sites refuse scripts, and the LTI addresses answer only a launch.
 - Playwright's Chromium, Firefox and WebKit, final build: all 106 pages load with no script errors, broken images or sideways overflow (Chromium and Firefox at 1280 wide, WebKit at 390). Screenshot zoom opens and closes by mouse and keyboard on four pages, light and dark, at both sizes. The compatibility matrix scrolls by keyboard.
-- A subagent's pass in the same engines, before the zoom fix below, also covered search (opened three ways), tabs, the mobile menu, theme, heading links, the 404 page, the root redirect and previous/next links. All worked. It found that zoom had stopped working, which was this session's own table fix and is now corrected.
+- A subagent's pass in the same engines, on the build before the last fix, also covered search (opened three ways), tabs, the mobile menu, theme, heading links, the 404 page, the root redirect and previous/next links. All worked. It found that zoom had stopped working, which was this session's own table fix and is now corrected.
 - axe (WCAG 2.1 A and AA): no findings on five pages at 390 wide, light and dark, on the final build. The subagent's run on 13 pages found only Starlight's own header search button at desktop width, whose label "Search" leaves out the visible "Ctrl K", and issues inside the YouTube player. Both accepted.
 - Known limit: search can match the alt text of a page's first screenshot, with an excerpt that doesn't show why.
 - Not checked: Safari itself, real phones, screen readers, and print since Session 2.
@@ -167,7 +166,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 | --- | --- |
 | Build command | `npm ci && npm run build` |
 | Output directory | `dist` |
-| Node.js | 24, from `.nvmrc`; `engines` requires 24 or later |
+| Node.js | 24, from `.nvmrc`; `engines` requires 24 or later. Confirm the build image honors `.nvmrc`, or set the version there |
 | Environment variables | None |
 
 The output is static files only, with no Worker script. The build needs no Python and no browser. If the host already runs `npm ci`, the build command is `npm run build`. The lockfile includes the Linux binaries. Nothing for Cloudflare is in the repository yet. It needs:

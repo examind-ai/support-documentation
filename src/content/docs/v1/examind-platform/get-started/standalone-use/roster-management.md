@@ -1,6 +1,6 @@
 ---
 title: Roster Management
-description: Enter students one at a time, paste a list, or upload a Canvas gradebook CSV, then set up sections and time extensions.
+description: Add students and instructors to a course, import a list or Canvas gradebook CSV, and set up sections and time extensions.
 ---
 
 Add students and instructors to your course in standalone EXAMIND.

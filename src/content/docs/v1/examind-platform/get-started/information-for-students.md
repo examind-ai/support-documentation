@@ -1,6 +1,6 @@
 ---
 title: Information for Students
-description: Tell students how to open an assessment, which browser and device to use, what tools they have, and how to review their work.
+description: See how to open an assessment, which browser and device to use, what tools you have, and how to review your work.
 ---
 
 ## What is EXAMIND?
