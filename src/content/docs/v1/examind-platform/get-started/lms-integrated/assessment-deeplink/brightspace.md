@@ -7,7 +7,7 @@ Select a course from the grid icon, click on Content tab, then add a new module 
 
 ![Brightspace course with arrows leading from the grid icon to the Content tab to the Add a module field](@assets/deeplink-brightspace-01.png)
 
-From inside a module, click Existing Add Existing Activities and select the EXAMIND Link was [created by IT Admin](/v1/it-administration/lms-integrations/brightspace):
+From inside a module, click **Add Existing Activities** and select the EXAMIND link [created by IT Admin](/v1/it-administration/lms-integrations/brightspace):
 
 ![Module 1 with the Add Existing Activities menu open and EXAMIND highlighted in the list](@assets/deeplink-brightspace-02.png)
 
@@ -34,7 +34,7 @@ EXAMIND's assessment is now available as an activity in Brightspace.
 ## Special Considerations
 
 :::note
-Students extensions needs to be configured in both Brightspace and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
+Student extensions need to be configured in both Brightspace and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
 :::
 
 :::note

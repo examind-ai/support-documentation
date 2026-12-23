@@ -34,7 +34,7 @@ Dynamic questions are not that complicated. Below is a question based on an intr
 <figcaption>Example of a multiple-choice question</figcaption>
 </figure>
 
-Above is the original question with no dynamic variables. It doesn’t look much different than any other original (normal) question you might on an exam. That’s by design. Dynamic questions don’t look or feel any different to a student on purpose. Now, here is the same question with the dynamic variables highlighted for you:
+Above is the original question with no dynamic variables. It doesn’t look much different than any other original (normal) question you might see on an exam. That’s by design. Dynamic questions don’t look or feel any different to a student on purpose. Now, here is the same question with the dynamic variables highlighted for you:
 
 <figure>
 
@@ -158,7 +158,7 @@ In our example question, the correct choice is tied to the depreciation method. 
 
 #### Correct Choice 1: Straight-line Depreciation
 
-If the question asks for straight-line depreciation, the correct is based on the formula used to calculate straight-line depreciation:
+If the question asks for straight-line depreciation, the correct answer is based on the formula used to calculate straight-line depreciation:
 
 ![(Purchase Price − Residual Value) ÷ Useful Life](@assets/depreciation-straight-line-1.png)
 
@@ -168,7 +168,7 @@ Which translates to...
 
 #### Correct Choice 2: Double-declining Balance Depreciation
 
-If the question asks for double-declining depreciation, the correct is based on the formula used to calculate double-declining depreciation:
+If the question asks for double-declining depreciation, the correct answer is based on the formula used to calculate double-declining depreciation:
 
 ![2 × (Purchase Price − Accumulated Depreciation) ÷ Useful Life](@assets/depreciation-declining-1.png)
 
@@ -178,7 +178,7 @@ Which translates to...
 
 Notice how both the answer for straight-line depreciation ($362,100) and double-declining balance depreciation ($852,000) show up in the answer choices? This was by design. In order to create good functional distractors, you want to create incorrect answers that are commonly made mistakes.
 
-What other common mistakes do students make in this scenario?  They often forget to subtract the residual value when calculating straight-line depreciation. So we included this as one of the answer choices ($426,000). Another common mistake when calculating double-declining depreciation is to just simply multiply the straight-line depreciation by two. We also included this common mistake in the answer choices ($724,000). Now we have a really great question!
+What other common mistakes do students make in this scenario?  They often forget to subtract the residual value when calculating straight-line depreciation. So we included this as one of the answer choices ($426,000). Another common mistake when calculating double-declining depreciation is to just simply multiply the straight-line depreciation by two. We also included this common mistake in the answer choices ($724,200). Now we have a really great question!
 
 We have now turned an ordinary question into a dynamic question! Now you have nearly unlimited variations of your question!
 
@@ -221,7 +221,7 @@ Once again, plan out which variables to change and name them. Below is a summary
 
 ### Step 3: Specify Rules
 
-Specifiy the rules for each of the variables. Below are the rules for each variable:
+Specify the rules for each of the variables. Below are the rules for each variable:
 
 #### Personalized Technology
 

@@ -31,9 +31,9 @@ All questions tied to an assessment will automatically be added to the new cours
 ## Special Considerations
 
 :::caution
-Questioned copied between courses **remain linked**.
+Questions copied between courses **remain linked**.
 
-Editing questions from assessment **automatically updates the questios from the other**, helping you maintain across multiple sections at scale.
+Editing questions in one assessment **automatically updates the questions in the other**, helping you maintain them across multiple sections at scale.
 
 These updates **do not** affect assessments that have already been submitted.
 :::

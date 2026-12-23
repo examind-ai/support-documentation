@@ -38,7 +38,7 @@ The **create text with** block combines different blocks to create a combined st
 
 ![Set first name to text created from John and Doe, with a space before Doe](@assets/text-02.png)
 
-Notice how the two **basic** text blocks that are being combined are `"John"` and `" Doe"`. You also have the option to add more or less blocks by pressing the "+" or the "-".
+Notice how the two **basic** text blocks that are being combined are `"John"` and `" Doe"`. You also have the option to add more or fewer blocks by pressing the "+" or the "-".
 
 :::note
 Be mindful of spaces in text blocks. There is an intentional space added in the `" Doe"` text to create "John Doe".
@@ -70,7 +70,7 @@ The **random** block selects from pre-populated datasets. For example, this sets
 
 ![Set first name to a random value from the First Name (Female) dataset](@assets/text-06.png)
 
-Datasets can be select by clicking the dropdown menu next to the word "random". The current datasets available are the following:
+Datasets can be selected by clicking the dropdown menu next to the word "random". The current datasets available are the following:
 
 * **City** - 89,500+ fake cities
 * **Company** - 18,000+ fake companies

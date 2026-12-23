@@ -41,7 +41,7 @@ The **change** block broken down into a calculation would look like this:
 
 ![Set age to 18 plus 1](@assets/variables-04.png)
 
-This is the equivalent of saying **set** the variable age to it's previous number (ie. 18) plus the number 1. So think of **change** like a shortcut.
+This is the equivalent of saying **set** the variable age to its previous number (ie. 18) plus the number 1. So think of **change** like a shortcut.
 
 ### Variable: Menu
 

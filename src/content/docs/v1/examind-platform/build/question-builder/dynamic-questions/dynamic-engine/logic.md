@@ -44,7 +44,7 @@ You can easily add more logic to the **if do** block by clicking "+". These new 
 
 The **else if** option allows you to add more logic to the same **if do** block. This follows a principle called "order of operations", which means that the Dynamic Engine will move on if the logic is _false_ until it finds a statement which is _true._
 
-For example, the following **if do** checks to see if the number is "5", and if it is not "5", then the **else if** will check to see if the number is "6". If the number is not "6", then it simple won't do anything to the variable named "statement".
+For example, the following **if do** checks to see if the number is "5", and if it is not "5", then the **else if** will check to see if the number is "6". If the number is not "6", then it simply won't do anything to the variable named "statement".
 
 ![If do block with an else if added, setting one Statement when Random Number equals 5 and another when it equals 6](@assets/logic-02.png)
 
@@ -95,7 +95,7 @@ Here is what the Dynamic Engine would look like:
 
 ![Blocks that set a random Net Income, then assign the correct and incorrect answers by whether it is above, below, or equal to 0](@assets/logic-07.png)
 
-What's happening here is that the logic is now altering the answer choices presented to students. The dynamic engine is checking to see if the random number is less than "0". If it is not, then it's check to see if it is greater than "0". It lastly checks to see if the random number is equal to "0".
+What's happening here is that the logic is now altering the answer choices presented to students. The dynamic engine is checking to see if the random number is less than "0". If it is not, then it checks to see if it is greater than "0". It lastly checks to see if the random number is equal to "0".
 
 Here is what a sample question would look like (values highlighted in blue for convenience):
 

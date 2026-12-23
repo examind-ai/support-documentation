@@ -7,7 +7,7 @@ Share an assessment with another instructor, or copy one into another of your ow
 
 ## Sharing Assessments
 
-1. From the Assessments, click the checkbox next to each assessment you want to share
+1. From the **Assessments** page, click the checkbox next to each assessment you want to share
 2. Click **Bulk Actions** and select **Share**
 3. Input the person's email and click **Share**
 

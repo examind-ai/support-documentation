@@ -46,7 +46,7 @@ Another way to think about the **To Return** function is a custom formula for a 
 To keep things clean, right click a function and select "collapse block". This will give you more space to work.
 :::
 
-To **get** the calculation to work, we simple attached the function to a variable and its values:
+To **get** the calculation to work, we simply attached the function to a variable and its values:
 
 ![Straight-Line Depreciation variable set to the function's result, with Cost, Salvage Value, and Useful Life passed in](@assets/functions-04.png)
 

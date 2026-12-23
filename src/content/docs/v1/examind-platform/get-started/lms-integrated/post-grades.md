@@ -47,7 +47,7 @@ In order to post grades to Canvas, the following conditions must be met:
 
 * Course must have started
 * Course cannot have ended
-* Course must to be published (even if posting grades for `Test Student`)
+* Course must be published (even if posting grades for `Test Student`)
 * If posting grades using the `All submissions` option, each grade post counts as an attempt in Canvas, so ensure sufficient attempts are allowed in the Canvas assignment
 :::
 

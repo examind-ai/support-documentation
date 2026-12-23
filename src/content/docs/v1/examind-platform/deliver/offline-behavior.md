@@ -11,7 +11,7 @@ In the assessment, students will see a subtle indication that they are offline. 
 
 ![Status beside the question number, reading Saving in red while offline and Saved! in blue once back online](@assets/offline-behavior-01.png)
 
-If a student remains offline when they submit their assessment, one of following three things will occur:
+If a student remains offline when they submit their assessment, one of the following three things will occur:
 
 ### Scenario 1
 

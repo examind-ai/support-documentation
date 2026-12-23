@@ -70,7 +70,7 @@ Select the **EXAMIND** tool and give it a name:
 
 ![Deploy Tool page with Enabled on, Auto Migrate Links off, and EXAMIND entered for both Tool and Name](@assets/lms-setup-brightspace-11.png)
 
-Ensure the the following extensions are enabled:
+Ensure the following extensions are enabled:
 
 ![Deployment extensions with grade, deep linking, and names and role services selected, and Platform Notification Service greyed out](@assets/lms-setup-brightspace-12.png)
 

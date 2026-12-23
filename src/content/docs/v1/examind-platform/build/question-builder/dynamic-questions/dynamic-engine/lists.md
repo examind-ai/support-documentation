@@ -39,7 +39,7 @@ The **in list get** block pulls a value out of the list. This is useful when you
 
 ![Set Random Color to a random item from List of Colors, with the dropdowns set to get and random](@assets/lists-03.png)
 
-The way this works is we first want to create a list. In this case, the list is called "List of Colors". Then, we want to create a new variable called "Random Color" that uses the **in list get** block from, and specify that we want a random value from the list.
+The way this works is we first want to create a list. In this case, the list is called "List of Colors". Then, we want to create a new variable called "Random Color" that uses the **in list get** block, and specify that we want a random value from the list.
 
 The options for the **get** dropdown are:
 
@@ -73,7 +73,7 @@ Here is what the Dynamic Engine would look like:
 
 ![Blocks that list three long-term and three current assets, then get one random long-term asset and get and remove two current assets](@assets/lists-06.png)
 
-In this example, we use the **create list with** block to generate a list of values and the **in list get** block to assign a random value to the variable "Long-term-Asset". Then, we use the **get and remove** feature to pull values for "Current Asset 1" and "Current Asset 2" based on the "List of Current Assets".
+In this example, we use the **create list with** block to generate a list of values and the **in list get** block to assign a random value to the variable "Long-term Asset". Then, we use the **get and remove** feature to pull values for "Current Asset 1" and "Current Asset 2" based on the "List of Current Assets".
 
 Here is what the sample question would look like (values highlighted in blue for convenience):
 

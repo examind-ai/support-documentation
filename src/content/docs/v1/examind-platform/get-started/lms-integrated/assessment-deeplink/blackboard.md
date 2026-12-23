@@ -36,7 +36,7 @@ Complete the fields to match your Blackboard settings and click **Create Course.
 ## Special Considerations
 
 :::note
-Students extensions need to be configured in both Blackboard and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
+Student extensions need to be configured in both Blackboard and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
 :::
 
 :::note

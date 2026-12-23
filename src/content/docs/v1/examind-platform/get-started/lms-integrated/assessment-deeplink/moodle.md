@@ -35,7 +35,7 @@ Create a new linked course in EXAMIND or select an existing course that you'd li
 
 ![New Course form with two choices highlighted, the CREATE COURSE button and the link to an existing course](@assets/deeplink-moodle-07.webp)
 
-Select the assessment and click **Link This Assessment** that you'd like to link.
+Find the assessment you'd like to link and click **Link This Assessment**.
 
 ![Assessment list with a LINK THIS ASSESSMENT button beside LTI Assessment, and NEW ASSESSMENT below](@assets/deeplink-moodle-08.webp)
 
@@ -48,7 +48,7 @@ EXAMIND's LTI is now available as an activity in Moodle.
 ## Special Considerations
 
 :::note
-Students extensions needs to be configured in both Moodle and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
+Student extensions need to be configured in both Moodle and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
 :::
 
 :::note

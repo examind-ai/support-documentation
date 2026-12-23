@@ -3,7 +3,7 @@ title: Honorlock Integration
 description: How to set up an EXAMIND assessment that students take with Honorlock proctoring.
 ---
 
-EXAMIND supports Honorlock proctoring via a third-party integration. With this setup, students complete two LTI launches to access a Honorlock-proctored EXAMIND assessment: one into Honorlock, then one into EXAMIND.
+EXAMIND supports Honorlock proctoring via a third-party integration. With this setup, students complete two LTI launches to access an Honorlock-proctored EXAMIND assessment: one into Honorlock, then one into EXAMIND.
 
 A direct integration (single LTI launch) is not currently supported. If your institution is interested in this option, contact us at [**support@examind.io**](mailto:support@examind.io) — we'd like to hear from you.
 

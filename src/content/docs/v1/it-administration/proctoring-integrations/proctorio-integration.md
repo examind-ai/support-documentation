@@ -5,7 +5,7 @@ description: Set up a Proctorio-recorded Canvas quiz that links to an EXAMIND ex
 
 ## Instructor Setup Guide: EXAMIND with Proctorio and Canvas
 
-Prerequisities: Examind is configured as an External Tool in your Canvas instance. Proctorio is installed and enabled at the institutional level. Your exam content is already built in Examind.
+Prerequisites: Examind is configured as an External Tool in your Canvas instance. Proctorio is installed and enabled at the institutional level. Your exam content is already built in Examind.
 
 ### Step 1: Create the Examind Assignment
 

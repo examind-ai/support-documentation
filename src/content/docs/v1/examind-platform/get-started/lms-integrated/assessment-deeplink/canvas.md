@@ -15,7 +15,7 @@ Select the EXAMIND LTI Tool.
 
 ![Configure External Tool dialog with EXAMIND highlighted in the tool list and a Select button](@assets/canvas-assignment-tools-examind.webp)
 
-If this is the first time you're setting up and EXAMIND assignment for this Canvas course, you will be asked to create a matching course in EXAMIND. Check that the information is correct before proceeding. Pay particular attention to start date and end date, as they should match the start and end dates in Canvas.
+If this is the first time you're setting up an EXAMIND assignment for this Canvas course, you will be asked to create a matching course in EXAMIND. Check that the information is correct before proceeding. Pay particular attention to start date and end date, as they should match the start and end dates in Canvas.
 
 ![Link Resource from External Tool dialog with New Course fields for name, code, start date and end date](@assets/canvas-link-resource.webp)
 
@@ -28,7 +28,7 @@ Check **Load This Tool In A New Tab** and leave **Allowed Attempts** as **Unlimi
 ## Special Considerations
 
 :::note
-Students extensions needs to be configured in both Canvas and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
+Student extensions need to be configured in both Canvas and EXAMIND. Refer to the [scheduling page](/v1/examind-platform/deliver/schedule) on how to configure extensions in EXAMIND.
 :::
 
 :::note
