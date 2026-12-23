@@ -1,6 +1,6 @@
 ---
 title: Blackboard
-description: This article shows you how to install EXAMIND using LTI in Blackboard.
+description: Register EXAMIND as an LTI tool in Blackboard, create a placement if needed, and turn on LTI tools for your courses.
 ---
 
 :::note
@@ -15,7 +15,7 @@ Log in with an administrator account and navigate to the Blackboard Administrato
 
 Click on Register LTI 1.3/Advantage Tool.
 
-![](@assets/register-lti-panel.webp)
+![LTI Tool Providers page with the Register LTI 1.3/Advantage Tool button highlighted](@assets/register-lti-panel.webp)
 
 The Client ID will differ depending on whether you're connecting to EXAMIND's Data Center in Canada or the USA. Please contact [**support@examind.io**](mailto:support@examind.io) to request the Client ID.
 
@@ -25,7 +25,7 @@ After submitting, you will see the Modify LTI 1.3 Tool: EXAMIND panel, where mos
 Please save the deployment ID and send it to your EXAMIND representative
 :::
 
-![](@assets/lms-setup-blackboard-01.png)
+![Tool Status settings for EXAMIND with the login, redirect and JWKS URLs filled in, Domains set to lti.examind.io, and Tool Status set to Approved](@assets/lms-setup-blackboard-01.png)
 
 Under Institution Policies, all options should be selected. This includes Role in Course, Name, Email Address, and "Yes" for Allow grade service access and Allow Membership Service Access.
 
@@ -38,7 +38,7 @@ A placement is usually created automatically during registration. Only follow th
 :::
 
 1. In the **LTI Tool Providers** list, click the dropdown arrow next to **EXAMIND** to expand its menu, then select **Manage Placements**.\
-   ![](@assets/lms-setup-blackboard-02.png)
+   ![EXAMIND dropdown menu in the tool list with Manage Placements highlighted](@assets/lms-setup-blackboard-02.png)
 2. Click **Create Placement** and fill in the following fields:
    * **Label**: `EXAMIND` (this is the display name shown to instructors in the course)
    * **Handle**: a unique identifier with no spaces (e.g. `examind-lti`)
@@ -57,11 +57,11 @@ A placement is usually created automatically during registration. Only follow th
 
 To enable LTI tools in Blackboard, you can do so by accessing the admin panel, finding the Tools and Utilities card (located on the lower right-hand side of the page), and selecting the tools option.
 
-![](@assets/tools-and-utilities-1.webp)
+![Tools and Utilities card with the Tools link highlighted at the bottom of the list](@assets/tools-and-utilities-1.webp)
 
 Navigate to the LTI section and ensure all options are set to ON.
 
-![](@assets/lti-tools-in-tools-and-utilities.webp)
+![LTI section with Availability set to On for the LTI course tool, LTI organization tool, and LTI Link content type](@assets/lti-tools-in-tools-and-utilities.webp)
 
 Select Submit.
 
@@ -71,11 +71,11 @@ In Blackboard Classic, it is important to make sure that LTI Tools are activated
 
 Navigate to Customization in the left hand menu, and select Tool Availability.
 
-![](@assets/tool-availability-in-course.webp)
+![Course menu with Customization and Tool Availability highlighted, beside the Tool Availability table](@assets/tool-availability-in-course.webp)
 
 Ensure that both LTI and LTI Link are enabled.
 
-![](@assets/lti-course-options.webp)
+![LTI and LTI Link rows of the Tool Availability table, each with its checkbox selected](@assets/lti-course-options.webp)
 
 ---
 

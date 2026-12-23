@@ -1,6 +1,6 @@
 ---
 title: Blackboard
-description: This article helps instructors learn how to deeplink assessments in Blackboard.
+description: Link an EXAMIND assessment to a Blackboard course from the Content Market in Ultra or the Build Content menu in Classic.
 ---
 
 Add an EXAMIND assessment link inside a Blackboard course — on either Blackboard Ultra or Classic.
@@ -9,29 +9,29 @@ Add an EXAMIND assessment link inside a Blackboard course — on either Blackboa
 
 From the Course Content section, click the **+** icon to add content and select Content Market.
 
-![](@assets/ultra-course-view.webp)
+![Course Content page with the plus menu open and Content Market highlighted](@assets/ultra-course-view.webp)
 
 Locate Institutional Tools and click the **Assessment** card to launch the EXAMIND LTI Tool.
 
-![](@assets/content-market.webp)
+![Assessment card with a rocket icon under Institution Tools](@assets/content-market.webp)
 
 Complete the fields to match your Blackboard settings and click **Create Course.**
 
-![](@assets/create-course-1.webp)
+![New Course form in EXAMIND with Course Name, Course Code, Start and End fields and a CREATE COURSE button](@assets/create-course-1.webp)
 
 ## Blackboard Classic
 
 From the Course page, click **Content** in the left hand tab.
 
-![](@assets/course-content.webp)
+![Blackboard course menu with Content highlighted below Home Page and Information](@assets/course-content.webp)
 
 Select **Build Content** > **Assessment** to launch EXAMIND LTI tool.
 
-![](@assets/build-content.webp)
+![Build Content menu open on the Content page, with Assessment highlighted at the bottom of the Create list](@assets/build-content.webp)
 
 Complete the fields to match your Blackboard settings and click **Create Course.**
 
-![](@assets/create-course-1.webp)
+![Create a matching course in EXAMIND form, filled in with a sample course name, code and dates](@assets/create-course-1.webp)
 
 ## Special Considerations
 

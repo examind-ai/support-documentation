@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: This article explains how to install the EXAMIND Add-in for Microsoft Excel.
+description: Check that your version of Excel is supported, then find and add the EXAMIND Add-in from the Home tab.
 ---
 
 :::note

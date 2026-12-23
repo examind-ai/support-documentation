@@ -1,6 +1,6 @@
 ---
 title: Results
-description: This article shows you how to review assessment results.
+description: View results by score distribution, student, instructor, or question, and download them as a CSV file.
 ---
 
 Review student performance after an assessment, and export the data for further analysis.

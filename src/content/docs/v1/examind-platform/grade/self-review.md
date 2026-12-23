@@ -1,6 +1,6 @@
 ---
 title: Self Review
-description: This article shows you how to let students review a submitted assessment, and what they see when they do.
+description: Set review windows, choose whether to show the answer key and explanations, and see how students get to their review.
 ---
 
 Let students revisit a submitted attempt. You decide when the review is open; what students see inside it depends on the assessment type.

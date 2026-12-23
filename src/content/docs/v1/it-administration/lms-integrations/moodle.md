@@ -1,6 +1,6 @@
 ---
 title: Moodle
-description: This article shows you how to install EXAMIND using LTI in Moodle.
+description: Register EXAMIND as an LTI tool in Moodle, activate it, and set its launch window, privacy, and grade options.
 ---
 
 :::note
@@ -21,20 +21,20 @@ Information can be emailed to [**support@examind.io**](mailto:support@examind.io
 
 From the Moodle **Site administration** / **Plugins** page, click the **External Tool** / **Manage tools** link:
 
-![](@assets/lms-setup-moodle-01.webp)
+![Plugins tab of Site administration with Manage tools highlighted under External tool](@assets/lms-setup-moodle-01.webp)
 
 In the **Tool URL...**, enter the following:
 
 * For US data center users: https://lti.examind.io/register
 *   For Canadian data center users: https://lti-ca.examind.io/register
 
-    ![](@assets/lms-setup-moodle-02.webp)
+    ![Manage tools page with the EXAMIND registration URL highlighted, next to the Add LTI Advantage button](@assets/lms-setup-moodle-02.webp)
 
 Click **Add LTI Advantage**
 
 You will see a new tool with the name EXAMIND appear in your list. Click **Activate**:
 
-![](@assets/lms-setup-moodle-03.webp)
+![EXAMIND tool card marked Pending, with the Activate button highlighted](@assets/lms-setup-moodle-03.webp)
 
 ---
 
@@ -42,15 +42,15 @@ You will see a new tool with the name EXAMIND appear in your list. Click **Activ
 
 Click the gear icon next to the EXAMIND tool:
 
-![](@assets/lms-setup-moodle-04.webp)
+![EXAMIND tool card marked Active, with the gear icon highlighted](@assets/lms-setup-moodle-04.webp)
 
 Set the **Default launch container** to **New Window**, otherwise your students may encounter a 3rd party cookie error:
 
-![](@assets/lms-setup-moodle-05.webp)
+![Default launch container set to New window](@assets/lms-setup-moodle-05.webp)
 
 In **Privacy**, ensure **Share launcher's name with tool**, **Share launcher's email with tool**, and **Accept grades from the tool** are all **Always**.
 
-![](@assets/lms-setup-moodle-06.webp)
+![Privacy settings with name sharing, email sharing, and accepting grades all set to Always](@assets/lms-setup-moodle-06.webp)
 
 Click **Save changes**:
 

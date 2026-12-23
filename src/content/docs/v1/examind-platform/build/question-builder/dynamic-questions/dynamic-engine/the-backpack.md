@@ -1,6 +1,6 @@
 ---
 title: The Backpack
-description: This article explains the Backpack in our Dynamic Engine.
+description: Drag Dynamic Engine blocks into the Backpack, take them out when you need them again, and remove the ones you don't.
 ---
 
 ## What Is the Backpack
@@ -9,7 +9,7 @@ The **Backpack** allows you to store and transfer blocks across different questi
 
 The backpack is an icon in the top right of the Dynamic Engine. It looks like this:
 
-![](@assets/the-backpack-01.png)
+![Backpack icon, a solid gray backpack with a top handle and a white zipper line](@assets/the-backpack-01.png)
 
 ## How It Works
 

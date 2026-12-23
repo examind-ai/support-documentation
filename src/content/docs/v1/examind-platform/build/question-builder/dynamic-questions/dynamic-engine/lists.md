@@ -1,6 +1,6 @@
 ---
 title: Lists
-description: This article shows you how to use the List blocks in our Dynamic Engine.
+description: Create a list of values block by block or from text, then draw random items from it, with or without removing them.
 ---
 
 ## The List Blocks
@@ -17,7 +17,7 @@ The **create list with** block assigns a list of values to your variable. This a
 
 For example, this sets the value of the variable named "List of Colors" to "Red,Blue,Green,Yellow".  The colors are separated by a comma when stored in the Dynamic Engine.
 
-![](@assets/lists-01.png)
+![Set List of Colors with a create list with block holding four text blocks, Red, Blue, Green, and Yellow](@assets/lists-01.png)
 
 ### List: Make List From Text
 
@@ -25,7 +25,7 @@ The **make list from text** block does the same thing as the **create list with*
 
 For example, this sets the value of the variable named "List of Colors" to "Red,Blue,Green,Yellow" (same as above).
 
-![](@assets/lists-02.png)
+![Set List of Colors by making a list from one text block, Red, Blue, Green, Yellow, with a comma as the delimiter](@assets/lists-02.png)
 
 The colors are separated by a comma when stored in the Dynamic Engine. The most common delimiter that people use with computers is a comma. We blew our intern's mind when we showed them that .csv files from excel stands for **C**omma **S**eparated **V**alues. 🤯
 
@@ -37,7 +37,7 @@ There are no spaces when using the delimiter, unless you specify the delimiter t
 
 The **in list get** block pulls a value out of the list. This is useful when you want to pull a random value from a list. For example, this sets the value of the variable named "Random Color" to either "Red", "Blue", "Green", or "Yellow".
 
-![](@assets/lists-03.png)
+![Set Random Color to a random item from List of Colors, with the dropdowns set to get and random](@assets/lists-03.png)
 
 The way this works is we first want to create a list. In this case, the list is called "List of Colors". Then, we want to create a new variable called "Random Color" that uses the **in list get** block from, and specify that we want a random value from the list.
 
@@ -49,7 +49,7 @@ The options for the **get** dropdown are:
 
 For example, the following blocks could result in the variable "Random Color" being "Green" and the list becoming "Red,Blue,Yellow".
 
-![](@assets/lists-04.png)
+![Set Random Color with the first dropdown changed to get and remove, which takes a random item out of List of Colors](@assets/lists-04.png)
 
 The options for the **#** dropdown are:
 
@@ -65,16 +65,16 @@ The options for the **#** dropdown are:
 
 Consider the following multiple-choice question.
 
-![](@assets/lists-05.png)
+![Multiple Choice question in the editor with Long-term Asset as the correct choice and Current Asset 1 and 2 as incorrect choices](@assets/lists-05.png)
 
 The goal of this question is to add a custom list of long-term assets and current assets.
 
 Here is what the Dynamic Engine would look like:
 
-![](@assets/lists-06.png)
+![Blocks that list three long-term and three current assets, then get one random long-term asset and get and remove two current assets](@assets/lists-06.png)
 
 In this example, we use the **create list with** block to generate a list of values and the **in list get** block to assign a random value to the variable "Long-term-Asset". Then, we use the **get and remove** feature to pull values for "Current Asset 1" and "Current Asset 2" based on the "List of Current Assets".
 
 Here is what the sample question would look like (values highlighted in blue for convenience):
 
-![](@assets/lists-07.png)
+![Generated question with the choices Cash, Building, and Inventory, and an arrow marking Building as correct](@assets/lists-07.png)

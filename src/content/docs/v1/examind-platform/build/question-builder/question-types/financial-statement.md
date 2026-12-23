@@ -1,6 +1,6 @@
 ---
 title: Financial Statement
-description: This article shows you how to build a financial statement question.
+description: Assess how students prepare full statements, with error carry-forward autograding and partial credit (closed beta).
 ---
 
 ## Overview

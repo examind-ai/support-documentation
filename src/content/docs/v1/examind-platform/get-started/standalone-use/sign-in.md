@@ -1,6 +1,6 @@
 ---
 title: Sign-in
-description: This article shows you how to sign-in to EXAMIND as a standalone product.
+description: Find the instructor and student sites for the USA and Canada, and sign in with a magic link, Google, or Microsoft.
 ---
 
 Sign in to EXAMIND when you're using it as a standalone product — including where to log in and what to do if your sign-in link doesn't arrive.

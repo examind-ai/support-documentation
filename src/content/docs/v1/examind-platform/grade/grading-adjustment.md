@@ -1,6 +1,6 @@
 ---
 title: Grading Adjustment
-description: This article shows you how to make grading adjustments to an assessment.
+description: Use Override Score to correct one student's points, or Bulk Adjust to change how a question counts for everyone.
 ---
 
 Change scores after an assessment is submitted — override a student's points, omit a question, or award full credit.

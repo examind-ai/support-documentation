@@ -1,6 +1,6 @@
 ---
 title: Excel Integration (Archive)
-description: This page explains how to allow an institution's students to install and use EXAMIND's Excel Add-in as part of their assessments.
+description: Give the right student groups access to Microsoft AppSource so they can use the EXAMIND Excel add-in.
 ---
 
 ### Terminology

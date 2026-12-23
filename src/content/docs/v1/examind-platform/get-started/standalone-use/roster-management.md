@@ -1,6 +1,6 @@
 ---
 title: Roster Management
-description: This article shows you how to manage your student roster in EXAMIND as a standalone product.
+description: Enter students one at a time, paste a list, or upload a Canvas gradebook CSV, then set up sections and time extensions.
 ---
 
 Add students and instructors to your course in standalone EXAMIND.

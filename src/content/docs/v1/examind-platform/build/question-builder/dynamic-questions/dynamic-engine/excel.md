@@ -1,6 +1,6 @@
 ---
 title: Excel Functions
-description: This article shows you how to use the Excel blocks in our Dynamic Engine.
+description: Calculate depreciation, loan payments, correlation, and more in a question with the Financial Function and Statistical Function blocks.
 ---
 
 :::note
@@ -24,7 +24,7 @@ There are two kinds of _excel_ blocks you can use in the Dynamic Engine:
 
 The **financial function** block supports the following financial functions:
 
-![](@assets/excel-01.webp)
+![Financial Function block with its dropdown open, listing 11 functions from DB to RATE, with DB selected](@assets/excel-01.webp)
 
 * **DB**: Returns the depreciation of an asset for a specified period using the fixed-declining balance method.
 * **DDB**: Returns the depreciation of an asset for a specified period using the double-declining balance method.
@@ -46,7 +46,7 @@ For specific rules and syntax of financial functions, refer to [Microsoft's Supp
 
 The **statistical function** block supports the following statistical functions:
 
-![](@assets/excel-02.webp)
+![Statistical Function block with its dropdown open, listing nine functions from CORREL to SLOPE, with CORREL selected](@assets/excel-02.webp)
 
 * **CORREL**: Returns the correlation coefficient of two cell ranges. Use the correlation coefficient to determine the relationship between two properties. For example, you can examine the relationship between a location's average temperature and the use of air conditioners.
 * **COVARIANCE.P**: Returns population covariance, the average of the products of deviations for each data point pair in two data sets. Use covariance to determine the relationship between two data sets. For example, you can examine whether greater income accompanies greater levels of education.
@@ -67,13 +67,13 @@ For specific rules and syntax of statistical functions, refer to [Microsoft's Su
 
 Consider the following multiple-choice question.
 
-![](@assets/excel-03.png)
+![Multiple Choice question in the editor asking for declining balance depreciation, with variables for the cost, useful life, and all three choices](@assets/excel-03.png)
 
 This question will allow us to use the Declining Balance function Excel Block.
 
 Here is what the Dynamic Engine would look like:
 
-![](@assets/excel-04.png)
+![Blocks that randomize the asset data, then set the correct answer with DB, a wrong answer with DB and salvage 1, and another with straight-line](@assets/excel-04.png)
 
 :::note
 EXAMIND mirrors the idiosyncratic behavior that comes with functions in Excel, such as a requirement for a value that is not "0" in the salvage value in the DB example above. You can thank Microsoft for that.
@@ -81,4 +81,4 @@ EXAMIND mirrors the idiosyncratic behavior that comes with functions in Excel, s
 
 Here is what the sample question would look like (values highlighted in blue for convenience):
 
-![](@assets/excel-05.png)
+![Generated question with a $330,000 cost, 10-year life, and $66,000 resale value, and an arrow marking $30,303 as correct](@assets/excel-05.png)

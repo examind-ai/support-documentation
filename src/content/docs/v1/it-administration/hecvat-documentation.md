@@ -1,6 +1,6 @@
 ---
 title: HECVAT Documentation
-description: This article shows you how to obtain a copy of EXAMIND's latest HECVAT
+description: Request EXAMIND's current security and accessibility documents, the HECVAT and the VPAT.
 ---
 
 ## HECVAT/VPAT Request

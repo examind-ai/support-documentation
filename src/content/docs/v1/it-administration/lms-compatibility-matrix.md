@@ -1,6 +1,6 @@
 ---
 title: LMS Compatibility Matrix
-description: This article explains the features supported by EXAMIND as an LTI tool.
+description: Compare deep linking, roster sync, grade sync, and registration options across Blackboard, Brightspace, Canvas, and Moodle.
 ---
 
 ## LTI Version
@@ -11,7 +11,7 @@ EXAMIND uses LTI 1.3 for all LMS integrations.
 
 The matrix below summarizes which features are supported when EXAMIND is installed as an LTI tool into Blackboard, Brightspace, Canvas, and Moodle. [Feedback Machines](/v1/it-administration/lms-integrations/feedback-machines-canvas-setup) is a separate product with its own LTI integration into Canvas only.
 
-| | Blackboard | Brightspace | Canvas | Moodle |
+| Feature | Blackboard | Brightspace | Canvas | Moodle |
 | --- | :---: | :---: | :---: | :---: |
 | LTI Launch | Yes | Yes | Yes | Yes |
 | Assessment Deep Link | Yes | Yes | Yes | Yes |

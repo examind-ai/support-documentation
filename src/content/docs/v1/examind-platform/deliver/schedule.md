@@ -1,6 +1,6 @@
 ---
 title: Schedule
-description: This article shows you how to schedule an assessment.
+description: Choose release and due dates for everyone, a section, or one student, and give specific students more attempts or time.
 ---
 
 Set when an assessment is available to students, along with its time limit, attempts, and extensions.

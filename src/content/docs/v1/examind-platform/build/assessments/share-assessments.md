@@ -1,6 +1,6 @@
 ---
 title: Share Assessments
-description: This article explains how to share assessments with another instructor at your institution or between your own courses.
+description: Share assessments by entering a person's email, and accept the ones shared with you into a course.
 ---
 
 Share an assessment with another instructor, or copy one into another of your own courses.

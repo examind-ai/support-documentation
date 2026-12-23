@@ -1,6 +1,6 @@
 ---
 title: Functions
-description: This article will teach you about the Function blocks in our Dynamic Engine.
+description: Group blocks you use often, such as a random name or a depreciation formula, into a function you can call by name.
 ---
 
 ## What is a Function?
@@ -24,11 +24,11 @@ You first have to **set** the function, and then you'll **get** the function to 
 
 For example, let's say you like to randomize names in most of your questions. Sometimes you want to use a first name, sometimes a last name, and sometimes a full name. Instead of building this for every question, you can simply create a to function. Here is an example:
 
-![](@assets/functions-01.png)
+![Function named Random Name that sets a random First Name and Last Name, then joins them with a space as Name](@assets/functions-01.png)
 
 Anything that you can do inside of the Dynamic Engine, you can put inside of a function. To call the function, all you have to do is use the **get** component of the function block:
 
-![](@assets/functions-02.png)
+![Random Name function called with a single block, placed below a block that sets City to a random city](@assets/functions-02.png)
 
 :::note
 Put your functions inside of [The Backpack](/v1/examind-platform/build/question-builder/dynamic-questions/dynamic-engine/the-backpack) for easy retrieval across questions.
@@ -40,7 +40,7 @@ The **To Return** function in the Dynamic Engine allows you to create reusable b
 
 Another way to think about the **To Return** function is a custom formula for a specific variable. For example, if we are always calculating straight-line depreciation, it is easier to have a function we can call up and just send the values.
 
-![](@assets/functions-03.png)
+![Function named Calculate Straight-Line Depreciation that returns Cost minus Salvage Value, divided by Useful Life](@assets/functions-03.png)
 
 :::note
 To keep things clean, right click a function and select "collapse block". This will give you more space to work.
@@ -48,7 +48,7 @@ To keep things clean, right click a function and select "collapse block". This w
 
 To **get** the calculation to work, we simple attached the function to a variable and its values:
 
-![](@assets/functions-04.png)
+![Straight-Line Depreciation variable set to the function's result, with Cost, Salvage Value, and Useful Life passed in](@assets/functions-04.png)
 
 ---
 
@@ -56,15 +56,15 @@ To **get** the calculation to work, we simple attached the function to a variabl
 
 Consider the following Fill-in-the-blank question in EXAMIND:
 
-![](@assets/functions-05.png)
+![Fill In The Blank question in the editor asking for annual straight-line amortization, with variables for the name, city, and asset data](@assets/functions-05.png)
 
 Here is what the Dynamic Engine would look like:
 
-![](@assets/functions-06.png)
+![Blocks that call Random Name and Asset Purchase Data, calculate Straight-Line Depreciation, and set a random City](@assets/functions-06.png)
 
 The **Random Name** and **Asset Purchase Data** functions would look like this:
 
-![](@assets/functions-07.png)
+![Random Name function above Asset Purchase Data, which sets a random Cost, a Salvage Value of 20% of Cost, and a Useful Life of 5 to 15](@assets/functions-07.png)
 
 :::note
 Both the **set** and **get** part of a function needs to be in the Dynamic Engine to work properly
@@ -72,4 +72,4 @@ Both the **set** and **get** part of a function needs to be in the Dynamic Engin
 
 Here is what a sample question would look like (values highlighted in blue for convenience):
 
-![](@assets/functions-08.png)
+![Generated question with a $330,000 cost, 15-year life, and $66,000 residual value, and the answer 17,600 marked correct](@assets/functions-08.png)

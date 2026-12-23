@@ -1,6 +1,6 @@
 ---
 title: IT Support
-description: This article shows you how to contact EXAMIND IT Support.
+description: Find EXAMIND's support hours, the address to email, and how soon to expect a reply.
 ---
 
 ## Support Time

@@ -1,6 +1,6 @@
 ---
 title: Share Questions
-description: This article explains how to share questions with another instructor at your institution or between your own courses.
+description: Share selected questions by entering a person's email, and accept the ones shared with you into a course.
 ---
 
 Share questions from your bank with another instructor, or copy them into another of your own courses.

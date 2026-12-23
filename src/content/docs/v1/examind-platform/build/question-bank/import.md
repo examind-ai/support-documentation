@@ -1,6 +1,6 @@
 ---
 title: Import
-description: This article explains how to import questions.
+description: Upload a question file, then review and edit each question before adding it to your Question Bank.
 ---
 
 Bring existing questions into your question bank from a file — such as a QTI, Word, XML, or Common Cartridge export.

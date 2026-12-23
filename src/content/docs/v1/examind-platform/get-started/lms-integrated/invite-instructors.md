@@ -1,6 +1,6 @@
 ---
 title: Invite Instructors
-description: This article shows you how to invite additional instructors to your course.
+description: Invite an instructor by email from the Roster page, and see which invitations haven't been accepted yet.
 ---
 
 Give a co-instructor or teaching assistant access to your course.

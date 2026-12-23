@@ -1,6 +1,6 @@
 ---
 title: Try an Assessment
-description: This article shows you how to take an assessment yourself, as your students will.
+description: Open any assessment from your LMS or the student site, even before its release date, and find your own results afterward.
 ---
 
 Take an assessment yourself to see exactly what your students will see. Anyone on the course roster as an instructor can take any assessment in the course at any time until the course ends, as many times as they like. The [schedule](/v1/examind-platform/deliver/schedule) and attempt limits are for students, so you can try an assessment before it opens. The time limit applies to you as it does to them.

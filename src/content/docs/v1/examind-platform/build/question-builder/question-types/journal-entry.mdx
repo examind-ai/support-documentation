@@ -1,6 +1,6 @@
 ---
 title: Journal Entry
-description: This article shows you how to build a journal entry question.
+description: Set the correct accounts, debits, and credits for a transaction, add distractor accounts, and see how partial credit works.
 ---
 
 import { Steps } from '@astrojs/starlight/components';
@@ -33,25 +33,25 @@ EXAMIND provides full autograding with partial credit on journal entry questions
 
 1. #### Write Your Question Stem
 
-   ![](@assets/journal-entry-01.png)
+   ![Question stem in the editor asking which journal entry records buying equipment for $10,000 cash](@assets/journal-entry-01.png)
 
 2. #### Add Matching Block
 
-   ![](@assets/journal-entry-02.gif)
+   ![Clicking the + icon below the stem and choosing Journal Entry, which adds rows for Account, Debit, and Credit](@assets/journal-entry-02.gif)
 
 3. #### Add Accounts, Debits, and Credits
 
-   ![](@assets/journal-entry-03.png)
+   ![Journal Entry block with Equipment debited 10,000, Cash credited 10,000, and No Entry Required as an incorrect choice](@assets/journal-entry-03.png)
 
 4. #### Add Line Items
 
    Click **Add Line** to add a correct line item, and remove one with its trash icon.
 
-   ![](@assets/journal-entry-04.png)
+   ![Third, empty line item below Equipment and Cash, with the + icons that add a line and the x icon that removes one highlighted](@assets/journal-entry-04.png)
 
 5. #### Add Distractors
 
-   ![](@assets/journal-entry-05.png)
+   ![Accounts Payable added as a second Incorrect Choice below No Entry Required](@assets/journal-entry-05.png)
 
    :::note
    The list of accounts is presented alphabetically in a dropdown menu to students.
@@ -61,7 +61,7 @@ EXAMIND provides full autograding with partial credit on journal entry questions
 
    Open the block's [settings](/v1/examind-platform/build/question-builder/builder-overview#block-settings).
 
-   ![](@assets/journal-entry-06.png)
+   ![Journal Entry settings with 6 points, 0.1% error tolerance, and both No Entry Required checkboxes unchecked](@assets/journal-entry-06.png)
 
    **Points:** The total point value for this question in an assessment.
 
@@ -75,7 +75,7 @@ EXAMIND provides full autograding with partial credit on journal entry questions
 
    The review tab provides a real-time autograder to help you see how points are awarded.
 
-   ![](@assets/journal-entry-07.png)
+   ![Review tab with the account dropdown open and both line items scored 3/3 above the correct entry](@assets/journal-entry-07.png)
 
    :::note
    We encourage you to review how points and error tolerance are treated with the autograder.

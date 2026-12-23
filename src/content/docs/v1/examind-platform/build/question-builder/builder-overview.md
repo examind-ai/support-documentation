@@ -1,6 +1,6 @@
 ---
 title: Builder Overview
-description: This article describes the framework of the Question Builder.
+description: Add blocks and change their settings, edit tables, use keyboard shortcuts, and write answer explanations.
 ---
 
 ## Block-based Editor

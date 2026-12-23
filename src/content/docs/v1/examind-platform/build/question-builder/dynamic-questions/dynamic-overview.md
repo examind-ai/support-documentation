@@ -1,6 +1,6 @@
 ---
 title: Dynamic Overview
-description: This article introduces the concept of dynamic questions and explains their importance to academic integrity.
+description: See how randomized variables and answer choices deter cheating, and plan a dynamic question in four steps using accounting and finance examples.
 ---
 
 ## Dynamic Questions
@@ -29,7 +29,7 @@ Dynamic questions are not that complicated. Below is a question based on an intr
 
 <figure>
 
-![](@assets/dynamic-example-original.webp)
+![Depreciation question for Boardwalk Pharmaceutical with four dollar amounts as choices and D, $362,100, marked correct](@assets/dynamic-example-original.webp)
 
 <figcaption>Example of a multiple-choice question</figcaption>
 </figure>
@@ -38,7 +38,7 @@ Above is the original question with no dynamic variables. It doesn’t look much
 
 <figure>
 
-![](@assets/dynamic-example-highlighted.webp)
+![Depreciation question with the company, equipment type, cost, useful life, residual value, method, and all four answers highlighted](@assets/dynamic-example-highlighted.webp)
 
 <figcaption>Example of a dynamic multiple-choice question</figcaption>
 </figure>
@@ -105,7 +105,7 @@ Identify and name variables that can be either dependent or independent variable
 
 <figure>
 
-![](@assets/dynamic-overview-01.webp)
+![Six variables from the depreciation question, each with a Variable ID Name and a rule, such as Company Name with Pick Random Company](@assets/dynamic-overview-01.webp)
 
 <figcaption>Table of variables and thought process</figcaption>
 </figure>
@@ -149,7 +149,7 @@ Similar to what we did in Step 3 for the variables in our question stem, now spe
 
 <figure>
 
-![](@assets/dynamic-example-highlighted.webp)
+![Highlighted answer choices of $426,000, $724,200, $852,000, and the correct $362,100 below the depreciation question](@assets/dynamic-example-highlighted.webp)
 
 <figcaption>Example of a dynamic multiple-choice question</figcaption>
 </figure>
@@ -190,7 +190,7 @@ Here is a question we designed for a finance course:
 
 <figure>
 
-![](@assets/dynamic-overview-02.png)
+![Question asking which ratio is higher under FIFO than LIFO in an inflationary cost environment, with Gross Margin marked correct](@assets/dynamic-overview-02.png)
 
 <figcaption>Example of a multiple-choice question for finance</figcaption>
 </figure>
@@ -199,7 +199,7 @@ Now, here is the same question with the dynamic variables highlighted:
 
 <figure>
 
-![](@assets/dynamic-overview-03.png)
+![FIFO and LIFO question with the company, both methods, higher, an inflationary, and all three ratio choices highlighted](@assets/dynamic-overview-03.png)
 
 <figcaption>Example of a dynamic multiple-choice question for finance</figcaption>
 </figure>
@@ -214,7 +214,7 @@ Once again, plan out which variables to change and name them. Below is a summary
 
 <figure>
 
-![](@assets/dynamic-overview-04.png)
+![Rules for Company Name, Accounting Method, Ratio Direction, and Cost Environment, such as Pick Either LIFO or FIFO](@assets/dynamic-overview-04.png)
 
 <figcaption>Table of variables and thought process</figcaption>
 </figure>
@@ -262,7 +262,7 @@ Let’s consider when the question asks us to use FIFO, when the direction of th
 
 <figure>
 
-![](@assets/dynamic-overview-05.png)
+![Correct: Acid Test Ratio, Asset Turnover, Inventory Turnover. Incorrect: Current Ratio, Days of Inventory on Hand, Gross Margin](@assets/dynamic-overview-05.png)
 
 <figcaption>Table of variables and thought process</figcaption>
 </figure>

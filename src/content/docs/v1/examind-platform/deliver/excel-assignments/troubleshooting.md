@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-description: This article helps to solve common troubleshooting issues with Excel installation.
+description: Find the Office Add-ins Marketplace, check which account Excel is signed in with, and fix the Excel on the web message.
 ---
 
 ## I can't find the Office Add-ins Marketplace
@@ -26,7 +26,7 @@ The most common issue with installation is when users are not signed-in to Micro
 
 You will find your account next to the words _"Belongs to:"_
 
-![](@assets/troubleshooting-01.jpg)
+![About Excel window on a Mac with the account next to Belongs to highlighted](@assets/troubleshooting-01.jpg)
 
 #### Using a PC
 
@@ -34,7 +34,7 @@ You will find your account next to the words _"Belongs to:"_
 
 You will find the account email address below the name
 
-![](@assets/troubleshooting-02.jpg)
+![Excel on Windows with the account menu open at the top right and the email address highlighted below the name](@assets/troubleshooting-02.jpg)
 
 ### How to sign in with a new account
 

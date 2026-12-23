@@ -1,6 +1,6 @@
 ---
 title: Question Types
-description: This section helps instructors learn more about question types in EXAMIND.
+description: Compare question types by what students do, from choosing one correct answer to completing a task in Excel.
 ---
 
 EXAMIND supports eight question types — from auto-graded objective questions to specialized accounting and spreadsheet formats:

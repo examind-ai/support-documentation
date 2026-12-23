@@ -1,6 +1,6 @@
 ---
 title: Canvas
-description: This article shows you how to install EXAMIND using LTI in Canvas.
+description: Register EXAMIND as an LTI tool in Canvas, add it as an external app, and send EXAMIND your Client ID for activation.
 ---
 
 :::note
@@ -13,18 +13,18 @@ Setup takes about 15 minutes of work, but total elapsed time may span a day or t
 
 From the Canvas **Admin** / **Developer Keys** page, click the **+ Developer Key** button, then select **+ LTI Registration**:
 
-![](@assets/canvas-dr-add-lti-registration.png)
+![Path from Admin to Developer Keys to the + Developer Key button, with + LTI Registration highlighted in its menu](@assets/canvas-dr-add-lti-registration.png)
 
 Enter the **Dynamic Registration URL** for your data center, then click **Continue**:
 
 * **US data center —** `https://lti.examind.io/register`
 * **Canadian data center —** `https://lti-ca.examind.io/register`
 
-![](@assets/canvas-dr-registration-url.png)
+![Register App dialog with the US address entered for Dynamic Registration Url, and the Continue button](@assets/canvas-dr-registration-url.png)
 
 Canvas and EXAMIND exchange the configuration automatically. Review the permissions, user data, and placement, then click **Enable & Close**:
 
-![](@assets/canvas-dr-permissions-enable.png)
+![EXAMIND Settings with all six permissions selected, All user data shared, and the Assignment Selection placement on](@assets/canvas-dr-permissions-enable.png)
 
 The developer key is created and enabled — there's no separate step to turn it on.
 
@@ -34,7 +34,7 @@ The developer key is created and enabled — there's no separate step to turn it
 
 On the **Developer Keys** page, find the **EXAMIND** key (named **EXAMIND CA** if you registered on the Canadian data center) and copy its **Client ID** (the number shown in the **Details** column):
 
-![](@assets/canvas-developer-key-client-id.png)
+![EXAMIND row on the Developer Keys page with the Client ID highlighted in the Details column](@assets/canvas-developer-key-client-id.png)
 
 ---
 
@@ -42,23 +42,23 @@ On the **Developer Keys** page, find the **EXAMIND** key (named **EXAMIND CA** i
 
 From the **Settings** / **Apps** page, click **View App Configurations**:
 
-![](@assets/canvas-apps-view-configurations.png)
+![Path from Settings to the Apps tab to the View App Configurations button, each highlighted](@assets/canvas-apps-view-configurations.png)
 
 Click the **+ App** button:
 
-![](@assets/canvas-apps-add-app.png)
+![External Apps list with the + App button highlighted beside View App Center](@assets/canvas-apps-add-app.png)
 
 For **Configuration Type**, select **By Client ID**, paste your **Client ID**, then click **Submit**:
 
-![](@assets/canvas-add-app-by-client-id.png)
+![Add App dialog with Configuration Type set to By Client ID and the Client ID field filled in](@assets/canvas-add-app-by-client-id.png)
 
 When asked to confirm, click **Install**:
 
-![](@assets/canvas-add-app-install.png)
+![Add App confirmation that EXAMIND was found for the client ID, with Cancel and Install buttons](@assets/canvas-add-app-install.png)
 
 EXAMIND now appears in your list of external apps:
 
-![](@assets/canvas-external-apps-examind-installed.png)
+![EXAMIND highlighted as an installed app in the External Apps list](@assets/canvas-external-apps-examind-installed.png)
 
 ---
 

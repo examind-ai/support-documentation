@@ -1,6 +1,6 @@
 ---
 title: Excel Integration
-description: This page explains how to deploy EXAMIND's Excel Add-in to students using Microsoft 365 Centralized Deployment for seamless assessment integration.
+description: Push the EXAMIND Excel add-in to student groups from the Microsoft 365 admin center, with nothing for students to install.
 ---
 
 ## Deployment Strategy Overview

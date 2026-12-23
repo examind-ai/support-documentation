@@ -11,13 +11,13 @@ A direct integration (single LTI launch) is not currently supported. If your ins
 
 Open the Honorlock widget (typically launched via the Honorlock LTI tool in your LMS) and choose `Register Third Party Assessment`:
 
-![](@assets/honorlock-integration-01.png)
+![Honorlock widget with its menu open and Register Third Party Assessment highlighted](@assets/honorlock-integration-01.png)
 
 In `Admin Settings`, select the following:
 
 Assessment Platform: `Use Another Platform`
 
-![](@assets/honorlock-integration-02.png)
+![Assessment Platform list open in Admin Settings, with Use Another Platform highlighted at the bottom](@assets/honorlock-integration-02.png)
 
 Enter the following:
 
@@ -27,7 +27,7 @@ Direct URL: `(leave empty)`
 
 Password: Enter the access code used to secure EXAMIND's assessment
 
-![](@assets/honorlock-integration-03.png)
+![Admin Settings with Platform Name set to EXAMIND, Direct URL empty, and the password filled in](@assets/honorlock-integration-03.png)
 
 Save changes.
 

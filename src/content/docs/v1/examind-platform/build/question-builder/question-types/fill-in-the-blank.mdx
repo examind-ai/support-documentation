@@ -1,6 +1,6 @@
 ---
 title: Fill-in-the-blank
-description: This article shows you how to build a fill-in-the-blank question.
+description: Turn words in a sentence or table into text, number, or dropdown blanks, with tolerance for spelling and rounding errors.
 ---
 
 import { Steps } from '@astrojs/starlight/components';
@@ -33,19 +33,19 @@ EXAMIND is currently developing a new editor which will greatly enhance the capa
 
 1. #### Add Fill-in-the-blank Block
 
-   ![](@assets/fill-in-the-blank-01.gif)
+   ![Clicking the + icon beside an empty line and choosing Fill In The Blank, which adds a block with a Statement box](@assets/fill-in-the-blank-01.gif)
 
 2. #### Write your Question Stem
 
-   ![](@assets/fill-in-the-blank-02.png)
+   ![Fill In The Blank block with the sentence Roses are red, violets are blue typed in the Statement box](@assets/fill-in-the-blank-02.png)
 
 3. #### Select Text and Insert Blank
 
-   ![](@assets/fill-in-the-blank-03.gif)
+   ![Selecting the word red, then blue, and turning each into a blank with the Insert Blank Space button in the toolbar](@assets/fill-in-the-blank-03.gif)
 
 4. #### Configure Settings
 
-   ![](@assets/fill-in-the-blank-04.png)
+   ![Settings for a Text blank with blue as the acceptable answer, Case Sensitive unchecked, and 0 character errors allowed](@assets/fill-in-the-blank-04.png)
 
    **Acceptable Answers (1 per line):** Add correct answers here with each correct answer on a new line.
 
@@ -75,7 +75,7 @@ EXAMIND is currently developing a new editor which will greatly enhance the capa
 
 5. #### Review and Test Autograder
 
-   ![](@assets/fill-in-the-blank-05.gif)
+   ![Trying answers on the Review tab, where blue and the misspelling bleu get a green check and green gets a red X](@assets/fill-in-the-blank-05.gif)
 
    The review tab provides a real-time autograder to help you see how points are awarded.
 
@@ -97,7 +97,7 @@ EXAMIND is currently developing a new editor which will greatly enhance the capa
 
 It's common to ask students to acknowledge an integrity statement by entering their name and student ID. You may even want to award points when a student completes the acknowledgment. To configure the fill-in-the-blank grader to accept any value entered into the textbox, select the `Use Regex` option and enter `.+` in the `Acceptable Answers` box:
 
-![](@assets/fill-in-the-blank-06.png)
+![Integrity statement with Full Name and Student ID blanks, and Space Settings with Use Regex checked and .+ as the answer](@assets/fill-in-the-blank-06.png)
 
 ### Common Issues
 

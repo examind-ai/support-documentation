@@ -1,6 +1,6 @@
 ---
 title: Proctorio Integration
-description: This page provides step by step instructions for instructors to set up EXAMIND with Proctorio in Canvas. At the end there is a draft of student instructions that you could provide students.
+description: Set up a Proctorio-recorded Canvas quiz that links to an EXAMIND exam, and copy ready-to-use instructions for students.
 ---
 
 ## Instructor Setup Guide: EXAMIND with Proctorio and Canvas

@@ -1,6 +1,6 @@
 ---
 title: Course Management
-description: This article shows you how to create and manage a new course in EXAMIND as a standalone product.
+description: Add a course, switch between active courses, and find the ones that have ended under Past Courses.
 ---
 
 Create and manage your courses in standalone EXAMIND — names, codes, and dates.

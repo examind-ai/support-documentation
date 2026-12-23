@@ -1,6 +1,6 @@
 ---
 title: Tactical Deterrents
-description: This article describes some of the academic integrity measures that can be turned on/off.
+description: What EXAMIND does when a student shows signs of misconduct, and why it shares few details about its deterrents publicly.
 ---
 
 ## Overview

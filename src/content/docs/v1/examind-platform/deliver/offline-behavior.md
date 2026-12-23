@@ -1,6 +1,6 @@
 ---
 title: Offline Behavior
-description: This article describes the student's experience when their computer goes offline during an assessment.
+description: What students see when they lose their connection, and what happens to their work if they submit or run out of time offline.
 ---
 
 ## Overview
@@ -9,7 +9,7 @@ When a student disconnects from the internet during an assessment, the student c
 
 In the assessment, students will see a subtle indication that they are offline. This design optimizes focus so that students are not distracted if they lose internet connection.
 
-![](@assets/offline-behavior-01.png)
+![Status beside the question number, reading Saving in red while offline and Saved! in blue once back online](@assets/offline-behavior-01.png)
 
 If a student remains offline when they submit their assessment, one of following three things will occur:
 
@@ -39,11 +39,11 @@ It is important that students do not close the browser until their progress has 
 
 The User Interface (UI) will adapt for students who are offline. If there are any unsaved changes while the student went offline, we will display the following on screen.
 
-![](@assets/offline-behavior-02.png)
+![Hang tight message saying the work is still submitting and nothing will be lost if the student stays](@assets/offline-behavior-02.png)
 
 After 10 seconds of attempting to connect, the screen will update.
 
-![](@assets/offline-behavior-03.png)
+![Warning that EXAMIND is trying to stabilize the internet, with advice to contact support after a couple of minutes](@assets/offline-behavior-03.png)
 
 At any time during this waiting period, if the student attempts to close their browser, the browser-system warning will appear.
 
@@ -51,11 +51,11 @@ At any time during this waiting period, if the student attempts to close their b
 
 If the student runs out of time while offline and there are unsaved changes, the "time ran out" message will update accordingly.
 
-![](@assets/offline-behavior-04.png)
+![YOUR TIME HAS RUN OUT message asking the offline student to keep the browser open until back online](@assets/offline-behavior-04.png)
 
 At any time during this waiting period, if the student tries to close their browser, they will see the same browser-system warning.
 
-![](@assets/offline-behavior-05.png)
+![Browser prompt over the time ran out message, asking Leave site? and warning that changes may not be saved](@assets/offline-behavior-05.png)
 
 ## Computer Shutdown
 

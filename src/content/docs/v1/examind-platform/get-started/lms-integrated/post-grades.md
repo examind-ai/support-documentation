@@ -1,6 +1,6 @@
 ---
 title: Post Grades
-description: This article shows you how to post grades to your LMS.
+description: Post grades for new submissions or all of them, check what Canvas requires first, or turn on automatic posting.
 ---
 
 Send assessment grades from EXAMIND back to the linked assignment in your LMS gradebook.

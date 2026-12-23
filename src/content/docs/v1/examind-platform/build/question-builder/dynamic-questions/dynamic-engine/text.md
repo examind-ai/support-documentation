@@ -1,6 +1,6 @@
 ---
 title: Text
-description: This article shows you how to use the Text blocks in our Dynamic Engine.
+description: Combine, append, and change the case of text in the Dynamic Engine, or pick random names, companies, and cities.
 ---
 
 ## The Text Blocks
@@ -17,7 +17,7 @@ There are twelve kinds of _text_ blocks you can use in the Dynamic Engine. This 
 
 The **basic** block assigns a text value to a variable of your choosing. For example, this sets the value of the variable named "first name" to the text "John".
 
-![](@assets/text-01.png)
+![Set first name to the text John](@assets/text-01.png)
 
 Examples of pieces of text are:
 
@@ -36,7 +36,7 @@ Note that nothing between two quotation marks represents empty text, and looks l
 
 The **create text with** block combines different blocks to create a combined string of text. For example, this sets the value of the variable named "full name" to the text "John Doe".
 
-![](@assets/text-02.png)
+![Set first name to text created from John and Doe, with a space before Doe](@assets/text-02.png)
 
 Notice how the two **basic** text blocks that are being combined are `"John"` and `" Doe"`. You also have the option to add more or less blocks by pressing the "+" or the "-".
 
@@ -44,19 +44,19 @@ Notice how the two **basic** text blocks that are being combined are `"John"` an
 Be mindful of spaces in text blocks. There is an intentional space added in the `" Doe"` text to create "John Doe".
 :::
 
-![](@assets/text-03.png)
+![Create text with block holding John and Doe, with an empty third slot for another block](@assets/text-03.png)
 
 ### Text: Append Text
 
 The **append text** block adds values to the end of a variable. For example, this sets the value of the variable named "first name" to "John" and then adds the text "Doe" to the end. The end result is that the variable named "first name" will now show "John Doe".
 
-![](@assets/text-04.png)
+![Append the text Doe, with a leading space, to first name](@assets/text-04.png)
 
 ### Text: Letter Case
 
 The **set letter case** block formats your values. For example, this sets the value of the variable named "full name" to "John Doe".
 
-![](@assets/text-05.png)
+![Set full name to the lowercase text john doe converted to Title Case](@assets/text-05.png)
 
 There are 3 options when you select the dropdown:
 
@@ -68,7 +68,7 @@ There are 3 options when you select the dropdown:
 
 The **random** block selects from pre-populated datasets. For example, this sets the value of the variable named "first name" to a random female first name, such as "Anna".
 
-![](@assets/text-06.png)
+![Set first name to a random value from the First Name (Female) dataset](@assets/text-06.png)
 
 Datasets can be select by clicking the dropdown menu next to the word "random". The current datasets available are the following:
 
@@ -89,14 +89,14 @@ Datasets can be select by clicking the dropdown menu next to the word "random". 
 
 Consider the following multiple-choice question.
 
-![](@assets/text-07.png)
+![Question editor with variables for the person, company, city, vehicle counts, and the number in each answer choice](@assets/text-07.png)
 
 The goal of this question is to create independent variables that don't affect the answer outcome. These variables enable EXAMIND to identify the source of leaked content (if this question appears online). This works because each student is served a unique permutation of the question.
 
 Here is what the Dynamic Engine would look like:
 
-![](@assets/text-08.png)
+![Blocks that set random vehicle counts, calculate the three answers, then set a random First Name, Company, and City](@assets/text-08.png)
 
 Here is what a sample question would look like (values highlighted in blue for convenience):
 
-![](@assets/text-09.png)
+![Generated question about Reid at Erdman Inc in New Weldon with 6 cars, 8 trucks, and 14 bicycles, and 14 vehicles marked correct](@assets/text-09.png)
