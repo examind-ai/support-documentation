@@ -203,19 +203,19 @@
   background: var(--sl-color-text-accent);
   mask: var(--section-icon) center / contain no-repeat;
 }
-.sidebar-content .top-level > li:has(> a[href='/v1']) {
+.sidebar-content .top-level > li:has(> a[href='/']) {
   --section-icon: url('../icons/home.svg');
 }
-.sidebar-content .top-level > li:has(a[href='/v1/examind-platform/examind-platform']) {
+.sidebar-content .top-level > li:has(a[href='/examind-platform/examind-platform']) {
   --section-icon: url('../icons/assignment.svg');
 }
-.sidebar-content .top-level > li:has(a[href='/v1/feedback-machines/get-started']) {
+.sidebar-content .top-level > li:has(a[href='/feedback-machines/get-started']) {
   --section-icon: url('../icons/smart-toy.svg');
 }
-.sidebar-content .top-level > li:has(a[href='/v1/our-approach/our-approach']) {
+.sidebar-content .top-level > li:has(a[href='/our-approach/our-approach']) {
   --section-icon: url('../icons/lightbulb.svg');
 }
-.sidebar-content .top-level > li:has(a[href='/v1/it-administration/it-administration']) {
+.sidebar-content .top-level > li:has(a[href='/it-administration/it-administration']) {
   --section-icon: url('../icons/settings.svg');
 }
 

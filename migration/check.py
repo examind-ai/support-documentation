@@ -60,8 +60,6 @@ def source_words(name):
 
 
 for path, page in pages.items():
-    if path == '/':
-        continue
     content = page.select_one('.sl-markdown-content')
     counts['asides'] += len(content.select('.starlight-aside'))
     counts['step lists'] += len(content.select('ol.sl-steps'))
@@ -94,8 +92,8 @@ SITE = 'https://instructor-help.examind.io'
 paths = {row['path'] for row in rows}
 sitemap = re.findall(r'<loc>(.*?)</loc>', (DIST / 'sitemap-0.xml').read_text(encoding='utf-8'))
 problems += [('sitemap differs', url) for url in {SITE + path for path in paths} ^ set(sitemap)]
-exports = {'/v1/readme.md' if path == '/v1' else f'{path}.md': path for path in paths}
-index = re.findall(r'\]\((.*?)\)', (DIST / 'v1/llms.txt').read_text(encoding='utf-8'))
+exports = {'/readme.md' if path == '/' else f'{path}.md': path for path in paths}
+index = re.findall(r'\]\((.*?)\)', (DIST / 'llms.txt').read_text(encoding='utf-8'))
 if sorted(index) != sorted(SITE + url for url in exports):
     problems.append(('llms.txt differs from the routes', len(index)))
 for url, path in exports.items():
@@ -112,7 +110,7 @@ for url, path in exports.items():
             problems.append(('broken Markdown anchor', url, link))
 counts['Markdown pages'] = len(exports)
 
-print(f'{len(rows)} routes, {len(pages) - 1} pages', dict(counts), sep='\n')
+print(f'{len(rows)} routes, {len(pages)} pages', dict(counts), sep='\n')
 
 print('\nWording that differs from the baseline:')
 for row in rows:

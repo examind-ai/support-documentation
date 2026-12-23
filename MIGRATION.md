@@ -24,7 +24,7 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 - Set up a static Starlight project, pin dependencies with a lockfile and document the Node version, install, dev, build and local preview commands. Keep the output portable. No runtime server or database.
 - Use src/content/docs, index pages, native sidebar configuration and local assets. Preserve navigation order, landing pages and hierarchy. Default to .md for prose, screenshots, tables, code and asides. Use .mdx only for components such as Steps, Tabs, LinkCard and CardGrid. Test literal braces and angle brackets in Dynamic Engine examples.
 - Convert once. Replace GitBook tags, card HTML and relative .md links. Remove obsolete inputs from the final site tree after verification. No permanent converter, SUMMARY.md parser or dual authoring workflow. Keep the original revision accessible in Git for reconciliation.
-- Preserve /v1 and every path in the CSV, including nested paths that differ from disk layout. Use explicit slugs where needed. Serve / or redirect it locally to /v1. Check trailing slashes and heading fragments. Keep internal links on the current preview host.
+- Serve the homepage at / and preserve every proposed path in the CSV, including nested paths that differ from disk layout. Use explicit slugs where needed. Check trailing slashes and heading fragments. Keep internal links on the current preview host.
 - Validate media types, migrate screenshots and GIFs locally, preserve animation, alt text and captions. Keep external video embeds functional. Exclude STYLE.md, migration notes, CSV and .docs-sync-state.json from publication and search.
 - Update STYLE.md with native examples. Preserve release-only rules and .docs-sync-state.json. Locate any external sync instructions that assume GitBook paths, document required changes and test a sample update without advancing sync cursors.
 
@@ -43,7 +43,7 @@ At main `51ddf6f`, all 106 entries in SUMMARY.md matched the titles and order in
 Repository and local verification only. Hosting is Session 4.
 
 - Rewrite the generic page descriptions, describe the screenshots, and let keyboard users scroll wide tables.
-- Generate the sitemap, llms.txt and a Markdown copy of every page at build time, with production URLs. Preserve /v1/llms.txt and /v1/readme.md.
+- Generate the sitemap, llms.txt and a Markdown copy of every page at build time, with production URLs. Serve /llms.txt and /readme.md.
 - Review security advisories. Check every route, link, anchor and image, search, and Chromium, Firefox and WebKit.
 - List what the docs automation needs to change, and give Session 4 its build settings.
 
@@ -65,7 +65,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 1. Coordinate a short editing pause. Confirm GitBook sync is current, snapshot main and the existing redirect/DNS settings, reconcile outstanding edits and rerun the complete checks. Verify the previous site can stay accessible during rollback.
 2. Check options for old gitbook.io bookmarks with GitBook. Cloudflare cannot redirect a hostname EXAMIND does not control. Record residual risk and communicate the new canonical address.
 3. Disable GitBook sync before merging native content. Enable production builds from main, merge the reviewed PR and verify the successful deployment on the temporary host before changing live traffic.
-4. Attach instructor-help.examind.io, remove the conflicting GitBook redirect and verify TLS, /, /v1, deep links, images, search and Markdown exports. Check for cached 301s. Update direct GitBook links in related repositories and support materials through their normal review processes.
+4. Attach instructor-help.examind.io, remove the conflicting GitBook redirect and verify TLS, /, deep links, images, search and Markdown exports. Check for cached 301s. Update direct GitBook links in related repositories and support materials through their normal review processes.
 5. Resume docs automation. Confirm a normal subsequent docs merge deploys automatically. Monitor broken links and support reports. Keep GitBook available until stability is confirmed and retirement is explicitly authorized.
 
 **Rollback** — If publication fails before routing changes, keep traffic on GitBook. After switching, restore the saved redirect and routing while the old site remains available. For later regressions deploy the last known good static version. Pause automatic deployments during recovery and reconcile main before resuming. Never reconnect GitBook sync to native content.
@@ -138,7 +138,7 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 
 **Shape.** Two small additions and no new dependency. Starlight 0.43 has a sitemap but no llms.txt or Markdown export, so those are plain Astro endpoints rather than another plugin.
 
-- `src/markdown.ts` turns a page's source into plain Markdown: steps, tabs, cards, figures and asides become lists, bold labels and quotes, and links and images become full production URLs. `src/pages/[...page].md.ts` serves each page at its URL plus `.md` (the homepage at `/v1/readme.md`, as on GitBook), and `src/pages/v1/llms.txt.ts` lists them in sidebar order, with pages left out of the sidebar under Optional. The build fails if a page uses a component `src/markdown.ts` has no rule for.
+- `src/markdown.ts` turns a page's source into plain Markdown: steps, tabs, cards, figures and asides become lists, bold labels and quotes, and links and images become full production URLs. `src/pages/[...page].md.ts` serves each page at its URL plus `.md` (the homepage at `/readme.md`), and `src/pages/llms.txt.ts` lists them in sidebar order, with pages left out of the sidebar under Optional. The build fails if a page uses a component `src/markdown.ts` has no rule for.
 - `src/components/ScrollableTables.astro` makes a table a tab stop only while it is wider than its space, so the fix covers every table. Don't override Starlight's `MarkdownContent` for this or anything else: the zoom plugin needs that slot, and zoom silently stops working. `migration/check.py` now catches that.
 - The sitemap is Starlight's own. It lists the 106 pages.
 
@@ -171,8 +171,8 @@ Handled separately from Session 3. Start from "Build settings for Cloudflare" be
 
 The output is static files only, with no Worker script. The build needs no Python and no browser. If the host already runs `npm ci`, the build command is `npm run build`. The lockfile includes the Linux binaries. Nothing for Cloudflare is in the repository yet. It needs:
 
-- **Trailing slashes.** URLs have none. Set `html_handling` to `drop-trailing-slash` so `/v1/` redirects to `/v1`; `astro preview` returns 404 for it.
-- **Root.** `/` is an HTML page that redirects to `/v1`. Replace it with a real redirect.
+- **Trailing slashes.** URLs have none. Set `html_handling` to `drop-trailing-slash` for nested pages.
+- **Root.** Serve the homepage directly at `/`. No redirect is needed.
 - **404.** Serve `dist/404.html` with a 404 status (`not_found_handling` set to `404-page`).
 - **Markdown headers.** Send `charset=utf-8` with `.md` and `.txt`. Without it, browsers garble the quotes and dashes, as `astro preview` shows. GitBook sends `X-Robots-Tag: noindex` on `.md` pages, so search engines don't list each page twice. Do the same.
 - **Staging.** Keep it out of search indexes. Canonicals, the sitemap and llms.txt always name `https://instructor-help.examind.io`, also on a preview.
@@ -188,27 +188,27 @@ The scheduled docs sync writes to this repository through the `exa-support-docs-
 
 - `SKILL.md`: drop GitBook from the description (line 5) and the hosting note (22), and add the build to the workflow (52). Lines 34 and `workflow.md:11` describe a copy of the skill in this repository that was not found.
 - `references/conventions.md:89`: navigation is `src/sidebar.ts`, not `SUMMARY.md`. A new page needs an entry there.
-- `references/workflow.md`: the homepage is `src/content/docs/v1/index.mdx`, not `README.md` (26). `npm ci && npm run build` replaces the link sweep, which would miss `.mdx` files and `@assets/` images (32). The Workers preview link replaces GitBook's (37, 39).
+- `references/workflow.md`: the homepage is `src/content/docs/index.mdx`, not `README.md` (26). `npm ci && npm run build` replaces the link sweep, which would miss `.mdx` files and `@assets/` images (32). The Workers preview link replaces GitBook's (37, 39).
 - `references/catch-up-flow.md:36`: a run with no doc changes pushes `.docs-sync-state.json` straight to main, which will trigger a production build. Accept that or exclude the file from builds.
 - New rules to state, or to leave to STYLE.md: a page's path is its URL, `.mdx` is only for pages with components, and every image gets alt text.
 
 **Readers of the published site.** Change these at cutover, not before: today every `instructor-help.examind.io` path redirects to GitBook's homepage.
 
-- `exa-internal-docs-manager/SKILL.md` (16, 29, 30, 36, 55, 68): read `https://instructor-help.examind.io/v1/llms.txt` and fetch the URLs it lists, which already end in `.md`. A local checkout is searched at `src/content/docs/v1/`.
-- `exa-tech-support/references/investigation.md:374-376`, the same text in `examind-web` `.claude/skills/examind-troubleshooting/SKILL.md:320-322`, and `claude-workspace` `.claude/skills/support-replies/SKILL.md:68`: new host, with the index at `/v1/llms.txt`.
+- `exa-internal-docs-manager/SKILL.md` (16, 29, 30, 36, 55, 68): read `https://instructor-help.examind.io/llms.txt` and fetch the URLs it lists, which already end in `.md`. A local checkout is searched at `src/content/docs/`.
+- `exa-tech-support/references/investigation.md:374-376`, the same text in `examind-web` `.claude/skills/examind-troubleshooting/SKILL.md:320-322`, and `claude-workspace` `.claude/skills/support-replies/SKILL.md:68`: new host, with the index at `/llms.txt`.
 - Notion's Internal Support Docs root page and its "Excel add-in support" page name GitBook. Only search excerpts were read.
 
 **Product and routing**
 
 - `examind-io` `src/config.ts:4` and `wrangler.toml:4` hold the redirect to remove at cutover. It is a 301, so browsers may have it cached.
-- `feedback-machines` `frontend/src/utils/excludedImageNotice.js:14` links straight to GitBook: change the host, keep the path.
-- `examind-web`, `examind-v2` and `examind-www` link to the root of `instructor-help.examind.io`, which will redirect to `/v1`. No change needed.
+- `feedback-machines` `frontend/src/utils/excludedImageNotice.js:14` links straight to GitBook: change the host and remove the leading /v1.
+- `examind-web`, `examind-v2` and `examind-www` link to the root of `instructor-help.examind.io`. No change needed.
 
 ### Still to do
 
 **Before cutover**
 
-- PR #48 (docs sync through 2026-12-21) is open against main in the GitBook layout, and the next sync builds on it. Once it is merged, port it to `src/content/docs/v1/examind-platform/build/assessments/assessment-types/essay-assessments.mdx`: "AI system message" becomes "AI system prompt" in two places, "Hide Chat" becomes the "Turn off AI Assistant" switch, and the mention of choosing the AI model goes. Take its `.docs-sync-state.json` as it is.
+- PR #48 (docs sync through 2026-12-21) is open against main in the GitBook layout, and the next sync builds on it. Once it is merged, port it to `src/content/docs/examind-platform/build/assessments/assessment-types/essay-assessments.mdx`: "AI system message" becomes "AI system prompt" in two places, "Hide Chat" becomes the "Turn off AI Assistant" switch, and the mention of choosing the AI model goes. Take its `.docs-sync-state.json` as it is.
 - Review `migration/screenshots/`, which is from Session 2.
 
 **Content for an editor**, all inherited from GitBook

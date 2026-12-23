@@ -5,13 +5,13 @@ import Default from '@astrojs/starlight/components/PageTitle.astro';
 import Mark from '../assets/brand/mark.svg';
 import { breadcrumbs } from '../navigation';
 
-const { entry, id, sidebar } = Astro.locals.starlightRoute;
+const { entry, sidebar } = Astro.locals.starlightRoute;
 const { description } = entry.data;
 const trail = breadcrumbs(sidebar);
 ---
 
 {
-  id === 'v1' ? (
+  Astro.url.pathname === '/' ? (
     <div class="welcome">
       <Mark class="mark" aria-hidden="true" />
       <Default />

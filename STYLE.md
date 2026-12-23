@@ -54,7 +54,7 @@ A page's path under `src/content/docs/` is its URL. Published URLs are permanent
 
 - **Add a page** at the path its URL should have, then add it to `src/sidebar.ts` where the reader would look for it. A page with children is that folder's `index.md`.
 - **Name it** with `title` and `description` in the frontmatter. The description appears under the title, as well as in search results and link previews, so write it for the reader: one sentence that says what the page helps them do, in specifics that set it apart from its siblings, without "This article" or a repeat of the first paragraph. Add `sidebar.label` when the navigation needs a shorter name.
-- **Link** with the full path and no extension: `[Schedule](/v1/examind-platform/deliver/schedule#attempts)`. The build fails on a broken link or anchor.
+- **Link** with the full path and no extension: `[Schedule](/examind-platform/deliver/schedule#attempts)`. The build fails on a broken link or anchor.
 
 ## 7. Markdown and components
 
@@ -131,7 +131,7 @@ import { CardGrid, LinkCard } from '@astrojs/starlight/components';
   <LinkCard
     title="Installation"
     description="Set up the EXAMIND Excel add-in."
-    href="/v1/examind-platform/deliver/excel-assignments/installation"
+    href="/examind-platform/deliver/excel-assignments/installation"
   />
 </CardGrid>
 ```
@@ -145,6 +145,6 @@ import PictureCard from '@components/PictureCard.astro';
   logo="canvas"
   title="Canvas"
   description="Set up the LTI integration for Canvas."
-  href="/v1/it-administration/lms-integrations/canvas"
+  href="/it-administration/lms-integrations/canvas"
 />
 ```

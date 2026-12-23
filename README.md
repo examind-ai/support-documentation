@@ -8,7 +8,7 @@ Requires Node.js 24 (see `.nvmrc`).
 
 ```bash
 npm ci            # install the locked dependencies
-npm run dev       # edit with live reload at http://localhost:4321/v1
+npm run dev       # edit with live reload at http://localhost:4321/
 npm run build     # build to dist/ and check internal links and anchors
 npm run preview   # serve the built site, including search
 ```
@@ -17,13 +17,13 @@ Search works only in the built site, so use `preview` to try it.
 
 ## Where things live
 
-- `src/content/docs/v1/`: the pages. A file's path is its URL, so moving or renaming one breaks existing links.
+- `src/content/docs/`: the pages. A file's path is its URL, so moving or renaming one breaks existing links.
 - `src/sidebar.ts`: navigation order and grouping.
 - `src/assets/`: images, referenced as `@assets/<file>`.
 - `src/styles/examind.css`: colors, type and component styling, taken from the product's theme.
 - `src/components/`: the few pieces Starlight doesn't provide (page descriptions and breadcrumbs, the support line, cards with logos, keyboard scrolling for wide tables).
 - `src/routeData.ts`: labels for previous/next links and the table of contents.
-- `src/markdown.ts` and `src/pages/`: `/v1/llms.txt` and the Markdown copy of each page, at its URL plus `.md`. Both are for AI tools and update with the pages.
+- `src/markdown.ts` and `src/pages/`: `/llms.txt` and the Markdown copy of each page, at its URL plus `.md` (homepage at `/readme.md`). Both are for AI tools and update with the pages.
 - `astro.config.ts`: site configuration.
 - `.docs-sync-state.json`: the last product commits the docs were synced to.
 

@@ -7,7 +7,7 @@ const assets = import.meta.glob<{ default: ImageMetadata }>('./assets/*', { eage
 const absolute = (path: string) => new URL(path, import.meta.env.SITE).href;
 
 /** A page's Markdown path, without the extension. The homepage keeps the name GitBook gave it. */
-export const markdownPath = (id: string) => (id === 'v1' ? 'v1/readme' : id);
+export const markdownPath = (id: string) => (id === 'index' || id === '' ? 'readme' : id);
 
 export const markdownUrl = (id: string) => absolute(`/${markdownPath(id)}.md`);
 
@@ -30,7 +30,7 @@ function plain(text: string) {
       const lines = [`**${type[0].toUpperCase()}${type.slice(1)}**`, '', ...content.split('\n')];
       return lines.map((line) => `${indent}> ${line.replace(indent, '')}`.trimEnd()).join('\n');
     })
-    .replace(/\]\((\/v1[^)#]*)/g, (_, path) => `](${markdownUrl(path.slice(1))}`);
+    .replace(/\]\((\/[^)#]*)/g, (_, path) => `](${markdownUrl(path.slice(1))}`);
 }
 
 function readAttributes(source: string): Record<string, string> {
@@ -56,7 +56,7 @@ export async function toMarkdown({ id, body = '', data }: CollectionEntry<'docs'
   if (leftover) throw new Error(`${id}: src/markdown.ts has no plain Markdown for ${leftover}`);
 
   return [
-    `> Every page is listed in [llms.txt](${absolute('/v1/llms.txt')}).`,
+    `> Every page is listed in [llms.txt](${absolute('/llms.txt')}).`,
     `# ${data.title}`,
     data.description,
     content.replace(/\n{3,}/g, '\n\n').trim(),
