@@ -53,21 +53,21 @@ When a capability surfaces in two places (e.g., Feedback Machines is also the en
 A page's path under `src/content/docs/` is its URL. Published URLs are permanent: the product, the marketing site and customers link to them.
 
 - **Add a page** at the path its URL should have, then add it to `src/sidebar.ts` where the reader would look for it. A page with children is that folder's `index.md`.
-- **Name it** with `title` and `description` in the frontmatter. The description appears under the title, as well as in search results and link previews, so write it for the reader: one sentence that says what the page helps them do, without repeating the first paragraph. Add `sidebar.label` when the navigation needs a shorter name.
+- **Name it** with `title` and `description` in the frontmatter. The description appears under the title, as well as in search results and link previews, so write it for the reader: one sentence that says what the page helps them do, in specifics that set it apart from its siblings, without "This article" or a repeat of the first paragraph. Add `sidebar.label` when the navigation needs a shorter name.
 - **Link** with the full path and no extension: `[Schedule](/v1/examind-platform/deliver/schedule#attempts)`. The build fails on a broken link or anchor.
 
 ## 7. Markdown and components
 
-Write pages in Markdown (`.md`): prose, lists, tables, code, images and asides all work there. Use MDX (`.mdx`) only for a page that needs one of the components below.
+Write pages in Markdown (`.md`): prose, lists, tables, code, images and asides all work there. Use MDX (`.mdx`) only for a page that needs one of the components below. A component not listed here also needs a rule in `src/markdown.ts`, which writes the plain Markdown copy of each page; the build fails without one.
 
-**Images** live in `src/assets/`, named for the page they illustrate. Readers can click one to enlarge it, so keep screenshots at full resolution. Describe what the image shows in its alt text. Wrap an image in a figure only when it needs a visible caption.
+**Images** live in `src/assets/`, named for the page they illustrate. Readers can click one to enlarge it, so keep screenshots at full resolution. Every screenshot needs alt text: a short phrase for what it shows that matters at that point, with labels as they appear on screen and no personal data. Wrap an image in a figure only when it needs a visible caption.
 
 ```md
 ![Schedule with the Time Extensions table open](@assets/schedule-01.png)
 
 <figure>
 
-![](@assets/short-answer-05.png)
+![Your Answer box outlined in red, with 105/100 words in red below the text](@assets/short-answer-05.png)
 
 <figcaption>Example of a student response going over the word limit</figcaption>
 </figure>

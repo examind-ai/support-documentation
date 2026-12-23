@@ -84,6 +84,8 @@ for path, page in pages.items():
         url = element.get('src') or element['href']
         if url.startswith('http') or not (DIST / urllib.parse.unquote(url).lstrip('/')).exists():
             problems.append(('missing or remote asset', path, url))
+    if content.select_one('starlight-image-zoom-zoomable') and not page.select_one('starlight-image-zoom'):
+        problems.append(('screenshot zoom is missing', path))
     text = content.get_text().replace(MASKED_SCORE, '')
     problems += [('leftover markup', path, mark) for mark in LEFTOVERS if mark in text]
 

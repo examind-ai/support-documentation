@@ -1,6 +1,7 @@
 ---
 // Adds a way to reach a person below Starlight's previous/next links.
 import Default from '@astrojs/starlight/components/Footer.astro';
+import ScrollableTables from './ScrollableTables.astro';
 ---
 
 <Default />
@@ -8,6 +9,7 @@ import Default from '@astrojs/starlight/components/Footer.astro';
   <strong>Still need help?</strong>{' '}
   Email <a href="mailto:support@examind.io">support@examind.io</a> or see <a href="/v1/it-administration/it-support">support hours</a>.
 </p>
+<ScrollableTables />
 
 <style>
   .support {

@@ -1,9 +1,7 @@
 ---
-// Lets keyboard users scroll tables that are wider than the screen.
-import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+// Lets keyboard users scroll tables that are wider than their space. Rendered by the footer:
+// overriding Starlight's MarkdownContent instead would remove the zoom plugin's override of it.
 ---
-
-<Default><slot /></Default>
 
 <script>
   const observer = new ResizeObserver((entries) => {

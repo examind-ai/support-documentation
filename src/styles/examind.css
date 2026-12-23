@@ -315,9 +315,6 @@
   .starlight-image-zoom-opened .starlight-image-zoom-image {
     opacity: 1;
   }
-  .starlight-image-zoom-dialog figcaption {
-    position: fixed;
-  }
 }
 
 /* Steps */

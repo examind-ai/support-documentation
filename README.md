@@ -21,8 +21,9 @@ Search works only in the built site, so use `preview` to try it.
 - `src/sidebar.ts`: navigation order and grouping.
 - `src/assets/`: images, referenced as `@assets/<file>`.
 - `src/styles/examind.css`: colors, type and component styling, taken from the product's theme.
-- `src/components/`: the few pieces Starlight doesn't provide (page descriptions and breadcrumbs, the support line, cards with logos).
+- `src/components/`: the few pieces Starlight doesn't provide (page descriptions and breadcrumbs, the support line, cards with logos, keyboard scrolling for wide tables).
 - `src/routeData.ts`: labels for previous/next links and the table of contents.
+- `src/markdown.ts` and `src/pages/`: `/v1/llms.txt` and the Markdown copy of each page, at its URL plus `.md`. Both are for AI tools and update with the pages.
 - `astro.config.ts`: site configuration.
 - `.docs-sync-state.json`: the last product commits the docs were synced to.
 
