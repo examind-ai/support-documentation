@@ -39,7 +39,7 @@ The score posted to the LMS is determined by the **Score to Keep** setting in th
 :::
 
 :::note
-**An assessment graded by a Feedback Machine has a grade to post only once the machine's score has reached EXAMIND.** On a machine set to send grades when approved, that happens when you approve the submission in Feedback Machines — see [Send grades to EXAMIND](/feedback-machines/use/what-students-see#send-grades-to-examind).
+**An assessment graded by a Feedback Machine has a grade to post only once the machine's score has reached EXAMIND.** On a machine set to send grades when you approve, that happens when you approve the submission in Feedback Machines — see [Grades sent to EXAMIND](/feedback-machines/use/what-students-see#grades-sent-to-examind).
 :::
 
 :::note
