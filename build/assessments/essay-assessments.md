@@ -20,8 +20,8 @@ The essay room is a straightforward writing editor with the basics:
 
 Alongside the editor, students can chat with an **AI assistant** as they work — to think through ideas, get unstuck, or ask questions about the task. It supports the *process* of writing; **it does not grade the work**. It's on by default, and you stay in control of it:
 
-* **Shape its role** with an **AI system message** — for example, a brainstorming partner, a Socratic tutor that asks questions instead of giving answers, or a subject-matter expert.
-* **Turn it off** with **Hide Chat** if you'd rather students work without it.
+* **Shape its role** with an **AI system prompt** — for example, a brainstorming partner, a Socratic tutor that asks questions instead of giving answers, or a subject-matter expert.
+* **Turn it off** with the **Turn off AI Assistant** switch if you'd rather students work without it.
 * **Review the conversations** — a student's chats are saved with their submission, so you can see how they used the assistant when you grade.
 
 ## Create an essay assessment
@@ -44,7 +44,7 @@ Enter the **instructions** shown to the student in the essay room.
 {% step %}
 ### AI assistant (optional)
 
-Leave the assistant on and shape it with an **AI system message** (and choose the **AI model**), or turn it off with **Hide Chat**.
+Leave the assistant on and shape it with an **AI system prompt**, or remove it from the essay room with the **Turn off AI Assistant** switch.
 {% endstep %}
 
 {% step %}
