@@ -208,7 +208,7 @@ The scheduled docs sync writes to this repository through the `exa-support-docs-
 
 **Before cutover**
 
-- Pause the scheduled docs sync until the skill changes above land with the merge. Main is reconciled through `b8cc77b` (PR #48, ported in `7e6be25`).
+- Pause the scheduled docs sync until the skill changes above land with the merge. Main is reconciled through `b8cc77b` (PR #48, ported in `ca5d5b4`).
 - Review `migration/screenshots/`, which is from Session 2.
 
 **Content for an editor**, all inherited from GitBook
