@@ -208,7 +208,7 @@ The scheduled docs sync writes to this repository through the `exa-support-docs-
 
 **Before cutover**
 
-- PR #48 (docs sync through 2026-12-21) is open against main in the GitBook layout, and the next sync builds on it. Once it is merged, port it to `src/content/docs/examind-platform/build/assessments/assessment-types/essay-assessments.mdx`: "AI system message" becomes "AI system prompt" in two places, "Hide Chat" becomes the "Turn off AI Assistant" switch, and the mention of choosing the AI model goes. Take its `.docs-sync-state.json` as it is.
+- Pause the scheduled docs sync until the skill changes above land with the merge. Main is reconciled through `b8cc77b` (PR #48, ported in `7e6be25`).
 - Review `migration/screenshots/`, which is from Session 2.
 
 **Content for an editor**, all inherited from GitBook
