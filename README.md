@@ -28,3 +28,7 @@ Search works only in the built site, so use `preview` to try it.
 - `.docs-sync-state.json`: the last product commits the docs were synced to.
 
 `npm run build` writes a self-contained static site to `dist/`, which any static host can serve.
+
+## Publishing
+
+Cloudflare Workers Builds deploys every push to `main` to [instructor-help.examind.io](https://instructor-help.examind.io), running `npm ci && npm run build` and then `npx wrangler deploy --assets=./dist`. A failed build leaves the last good version live. `wrangler.jsonc` drops trailing slashes and serves `404.html` for missing pages. `public/_headers` serves the Markdown copies as UTF-8 and keeps them, and the `workers.dev` host, out of search engines. To roll back, redeploy an earlier version from the Worker's Deployments tab in Cloudflare.
