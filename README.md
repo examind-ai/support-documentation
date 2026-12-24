@@ -1,34 +1,30 @@
----
-icon: hand-wave
-cover: .gitbook/assets/brooke-cagle-uWVWQ8gF8PE-unsplash.jpg
-coverY: 0
----
+# EXAMIND support documentation
 
-# Welcome to EXAMIND
+The source of EXAMIND's public help center: a static [Astro Starlight](https://starlight.astro.build) site. Read [STYLE.md](STYLE.md) before writing or restructuring pages.
 
-EXAMIND helps higher-education instructors **build, deliver, and auto-grade assessments** — both quantitative work (calculations, journal entries, Excel models) and qualitative work (essays, memos, case studies) — with academic integrity built in. This documentation covers everything you need to set up, run, and grade with EXAMIND.
+## Run it locally
 
-{% hint style="info" %}
-**Works with your LMS.** EXAMIND integrates with **any LMS that supports LTI** — including Canvas, Blackboard, Brightspace, and Moodle — for single sign-on, roster sync, deep-linking assessments, and posting grades back.
-{% endhint %}
+Requires Node.js 24 (see `.nvmrc`).
 
-## What EXAMIND can do
+```bash
+npm ci            # install the locked dependencies
+npm run dev       # edit with live reload at http://localhost:4321/
+npm run build     # build to dist/ and check internal links and anchors
+npm run preview   # serve the built site, including search
+```
 
-EXAMIND has two complementary products.
+Search works only in the built site, so use `preview` to try it.
 
-### Examind Platform
+## Where things live
 
-The core web platform for building, delivering, and auto-grading assessments:
+- `src/content/docs/`: the pages. A file's path is its URL, so moving or renaming one breaks existing links.
+- `src/sidebar.ts`: navigation order and grouping.
+- `src/assets/`: images, referenced as `@assets/<file>`.
+- `src/styles/examind.css`: colors, type and component styling, taken from the product's theme.
+- `src/components/`: the few pieces Starlight doesn't provide (page descriptions and breadcrumbs, the support line, cards with logos, keyboard scrolling for wide tables).
+- `src/routeData.ts`: labels for previous/next links and the table of contents.
+- `src/markdown.ts` and `src/pages/`: `/llms.txt` and the Markdown copy of each page, at its URL plus `.md` (homepage at `/readme.md`). Both are for AI tools and update with the pages.
+- `astro.config.ts`: site configuration.
+- `.docs-sync-state.json`: the last product commits the docs were synced to.
 
-* **Build** — a [question builder](build/question-builder/README.md) with eight question types, a [dynamic question engine](build/question-builder/dynamic-questions/README.md) that gives every student a unique variant for integrity, a reusable [question bank](build/question-bank/README.md), and an [assessment builder](build/assessments/README.md).
-* **Deliver** — [schedule](deliver/schedule.md) assessments with time limits and availability windows, monitor attempts live with [Live View](deliver/live-view.md), discourage misconduct with [Tactical Deterrents](deliver/tactical-deterrents.md), and equip the assessment room with [Student Tools](deliver/student-tools.md). Includes [Excel Assignments](deliver/excel-assignments/README.md) via the Excel add-in.
-* **Grade** — auto-graded [results](grade/results.md) with analytics, [grading adjustments](grade/grading-adjustment.md), and configurable [self review](grade/self-review.md).
-* **Connect** — [works with any LMS that supports LTI](it-administration/lms-integrations/README.md) (Canvas, Blackboard, Brightspace, Moodle, and more) for roster sync, deep-linking, and grade posting.
-
-### Feedback Machines
-
-A [system that harnesses leading AI models](feedback-machines/get-started.md) to auto-grade and provide detailed, criteria-aligned feedback on qualitative student work — essays, memos, case studies, presentations, EXAMIND Simulations and more. Use it for **iterative draft feedback**, for **[bulk grading](feedback-machines/bulk-grading-assist.md)** of a whole class, or both — then **[review, adjust and approve](feedback-machines/review-adjust-and-approve.md)** the grades your students see.
-
-## Where to start
-
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Get Started</strong></td><td>Set up EXAMIND on its own or connected to your LMS.</td><td><a href="get-started/lms-integrated/README.md">get-started/lms-integrated/README.md</a></td></tr><tr><td><strong>Feedback Machines</strong></td><td>Auto-grade and give feedback on qualitative student work.</td><td><a href="feedback-machines/get-started.md">feedback-machines/get-started.md</a></td></tr><tr><td><strong>Our Approach</strong></td><td>Why EXAMIND assesses the way it does.</td><td><a href="our-approach/README.md">our-approach/README.md</a></td></tr></tbody></table>
+`npm run build` writes a self-contained static site to `dist/`, which any static host can serve.

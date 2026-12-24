@@ -1,0 +1,47 @@
+---
+title: Assessment Builder
+description: Create an assessment and choose its type.
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+The Assessment Builder is where you create an assessment and choose its type.
+
+## Create an assessment
+
+1. Click **Assessments** in the left menu.
+2. Click **+ Add Assessment**.
+3. Enter the details and click **Create Assessment**.
+
+The **Release Date** and **Due Date** are optional. An assessment created without them stays unavailable to students until you set its dates on [Schedule](/examind-platform/deliver/schedule).
+
+## Assessment types
+
+EXAMIND supports six assessment types. Exams, quizzes, and practice are built the same way — from your question bank — while essays, simulations, and file uploads are each a single, specialized question.
+
+<CardGrid>
+  <LinkCard
+    title="Exams, Quizzes & Practice"
+    description="Built from questions in your question bank."
+    href="/examind-platform/build/assessments/assessment-types/exams-quizzes-practice"
+  />
+  <LinkCard
+    title="Essay"
+    description="A single open-response question, written in the essay room."
+    href="/examind-platform/build/assessments/assessment-types/essay-assessments"
+  />
+  <LinkCard
+    title="Simulation"
+    description="An AI-powered conversational scenario."
+    href="/examind-platform/build/assessments/assessment-types/simulation-assessments"
+  />
+  <LinkCard
+    title="File Upload"
+    description="Students upload completed work as PDF or Word files, or an audio or video recording."
+    href="/examind-platform/build/assessments/assessment-types/file-upload-assessments"
+  />
+</CardGrid>
+
+:::note
+**Looking to assess work done in Microsoft Excel?** That isn't a separate assessment type — students work in the Excel app through the EXAMIND plugin. It's in closed beta and set up by EXAMIND. See [Excel Assessments](/examind-platform/build/assessments/assessment-types/excel-assessments).
+:::

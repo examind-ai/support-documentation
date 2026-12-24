@@ -1,6 +1,6 @@
 # EXAMIND Documentation — Authoring & Structure Guide
 
-> **Internal guide.** This file is intentionally **not** listed in `SUMMARY.md`, so it is not published to the GitBook site. It defines the conventions for authoring and structuring EXAMIND's customer-facing documentation — for both manual edits and automated/continuous updates.
+> **Internal guide.** It sits outside `src/content/docs/`, so it is not published to the help center. It defines the conventions for authoring and structuring EXAMIND's customer-facing documentation — for both manual edits and automated/continuous updates.
 
 ## 1. Document only released capabilities
 
@@ -8,13 +8,13 @@ Only document behavior that is live in the **released** product. Do not document
 
 ## 2. Landing / menu pages
 
-Every section landing page (a `README.md` with child pages) must orient the reader — **never a bare list of links.**
+Every section landing page (an `index.md` or `index.mdx` with child pages) must orient the reader — **never a bare list of links.**
 
 **Structure:**
 
-1. **Title**
+1. **Title** — the `title` in the frontmatter, never a `#` heading in the body
 2. **Orientation** — 1–3 sentences: what this section is and who it's for. For concept-light sections, this doubles as the "what-is."
-3. **Child links, each with a one-line description, kept high and scannable** — as cards for a few items, or a described list when there are many (see §6).
+3. **Child links, each with a one-line description, kept high and scannable** — as cards for a few items, or a described list when there are many (see §7).
 4. **Deeper context (only if needed)** — a short "How it works" block *below* the cards, or a dedicated **Overview** child page (first card) when the concept is substantial.
 
 **Rules:**
@@ -48,20 +48,103 @@ When a capability surfaces in two places (e.g., Feedback Machines is also the en
 - **Not allowed:** license-restricted third-party decorative art (e.g., stock illustrations under a personal-use-only license).
 - Prefer screenshots accurate to the current released UI — they double as automatable artifacts for ongoing updates.
 
-## 6. GitBook card syntax
+## 6. Pages and navigation
 
-Cards are a `data-view="cards"` table. Include a **title** column, a **description** column, and a hidden `data-card-target` (content-ref) column so the whole card is a link. A cover-image column is optional and, per the image policy, used only for real screenshots.
+A page's path under `src/content/docs/` is its URL. Published URLs are permanent: the product, the marketing site and customers link to them.
 
-**Choose the format that's most scannable for the count and content — these are defaults, not rules. Use judgment; don't over-fit a card count.** The test is always the reader's: can they find the right link fast (time) and tell what each one is (clarity)?
+- **Add a page** at the path its URL should have, then add it to `src/sidebar.ts` where the reader would look for it. A page with children is that folder's `index.md`.
+- **Name it** with `title` and `description` in the frontmatter. The description appears under the title, as well as in search results and link previews, so write it for the reader: one sentence that says what the page helps them do, in specifics that set it apart from its siblings, without "This article" or a repeat of the first paragraph. Add `sidebar.label` when the navigation needs a shorter name.
+- **Link** with the full path and no extension: `[Schedule](/examind-platform/deliver/schedule#attempts)`. The build fails on a broken link or anchor.
 
-- **A few items (~2–4) with descriptions → cards**, sized to fill the row: add `data-card-size="large"` to the `<table>` for 2 per row (and a clean 2×2 for 4); the Medium default (3 per row) suits 3.
-- **Many items (~6+) → a described list** — a link plus a one-line description per row, optionally grouped under subheadings — usually beats a large card grid: it stays scannable and doesn't push the rest of the page far down.
-- **In between → whichever reads better** on that specific page.
+## 7. Markdown and components
 
-Example (title + description, no cover):
+Write pages in Markdown (`.md`): prose, lists, tables, code, images and asides all work there. Use MDX (`.mdx`) only for a page that needs one of the components below. A component not listed here also needs a rule in `src/markdown.ts`, which writes the plain Markdown copy of each page; the build fails without one.
 
-```html
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody>
-<tr><td><strong>Installation</strong></td><td>Set up the EXAMIND Excel add-in.</td><td><a href="installation.md">installation.md</a></td></tr>
-</tbody></table>
+**Images** live in `src/assets/`, named for the page they illustrate. Readers can click one to enlarge it, so keep screenshots at full resolution. Every screenshot needs alt text: a short phrase for what it shows that matters at that point, with labels as they appear on screen and no personal data. Wrap an image in a figure only when it needs a visible caption.
+
+```md
+![Schedule with the Time Extensions table open](@assets/schedule-01.png)
+
+<figure>
+
+![Your Answer box outlined in red, with 105/100 words in red below the text](@assets/short-answer-05.png)
+
+<figcaption>Example of a student response going over the word limit</figcaption>
+</figure>
+```
+
+**Asides** are `note` (context), `tip` (a better way), `caution` (a likely mistake) and `danger` (lost work or access).
+
+```md
+:::caution
+Progress is lost if a student closes the browser while offline.
+:::
+```
+
+**Literal braces and angle brackets**, such as Dynamic Engine variables, go in inline code: `` `{{variable name}}` ``. MDX reads bare ones as code and the build fails.
+
+**Steps** are for procedures whose steps carry headings, screenshots or asides. A plain numbered list suits short ones. Indent everything in a step to line up with its text.
+
+```mdx
+import { Steps } from '@astrojs/starlight/components';
+
+<Steps>
+
+1. #### Write your question stem
+
+   ![Question stem in the editor](@assets/short-answer-01.png)
+
+2. #### Add a short answer block
+
+</Steps>
+```
+
+**Tabs** are for alternatives where a reader needs only one.
+
+```mdx
+import { TabItem, Tabs } from '@astrojs/starlight/components';
+
+<Tabs>
+<TabItem label="Canvas">
+
+Open the course in Canvas.
+
+</TabItem>
+<TabItem label="Direct login">
+
+Sign in at feedbackmachines.com.
+
+</TabItem>
+</Tabs>
+```
+
+**Cards** make the links on a landing page scannable. Choose by count and content; these are defaults, not rules. The test is the reader's: can they find the right link fast and tell what each one is?
+
+- **A few items (~2–4) with descriptions → cards.**
+- **Many items (~6+) → a described list** — a link plus a one-line description per row, optionally grouped under subheadings. It stays scannable and doesn't push the rest of the page far down.
+- **In between → whichever reads better** on that page.
+
+```mdx
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+  <LinkCard
+    title="Installation"
+    description="Set up the EXAMIND Excel add-in."
+    href="/examind-platform/deliver/excel-assignments/installation"
+  />
+</CardGrid>
+```
+
+When the cards are integrations a reader knows by sight, show their logos with `PictureCard`. It takes a `logo` (a file in `src/assets/logos/`) or an `icon` (a file in `src/icons/`), and otherwise works like `LinkCard`. Icon cards are for the homepage.
+
+```mdx
+import PictureCard from '@components/PictureCard.astro';
+
+<PictureCard
+  logo="canvas"
+  title="Canvas"
+  description="Set up the LTI integration for Canvas."
+  href="/it-administration/lms-integrations/canvas"
+/>
 ```

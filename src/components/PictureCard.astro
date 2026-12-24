@@ -1,0 +1,82 @@
+---
+// A LinkCard with an integration's logo above it or an icon beside it.
+import { LinkCard } from '@astrojs/starlight/components';
+import type { ComponentProps } from 'astro/types';
+import { Image } from 'astro:assets';
+
+const logos = import.meta.glob<{ default: ImageMetadata }>('../assets/logos/*.webp', { eager: true });
+const icons = import.meta.glob<{ default: typeof import('../icons/home.svg').default }>('../icons/*.svg', { eager: true });
+
+type Props = ComponentProps<typeof LinkCard> & {
+  /** A file in src/assets/logos, without its extension. */
+  logo?: string;
+  /** A file in src/icons, without its extension. */
+  icon?: string;
+};
+
+const { logo, icon, ...card } = Astro.props;
+const image = logo && logos[`../assets/logos/${logo}.webp`]?.default;
+const Icon = icon && icons[`../icons/${icon}.svg`]?.default;
+if (!image && !Icon) throw new Error(`PictureCard "${card.title}": no such logo or icon (${logo ?? icon}).`);
+---
+
+<div class:list={['picture-card', 'not-content', { 'has-icon': Icon }]}>
+  {image && <div class="logo"><Image src={image} alt="" /></div>}
+  {Icon && <Icon class="icon" width="24" height="24" fill="currentColor" aria-hidden="true" />}
+  <LinkCard {...card} />
+</div>
+
+<style>
+  .picture-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+  }
+  .picture-card:hover {
+    border-color: var(--sl-color-text-accent);
+  }
+  /* The whole card is the link, so the focus ring goes around it, not the title. */
+  .picture-card:has(a:focus-visible) {
+    outline: 2px solid var(--sl-color-text-accent);
+    outline-offset: 2px;
+  }
+  .picture-card :global(a:focus-visible) {
+    outline: none;
+  }
+  .has-icon {
+    flex-direction: row;
+  }
+  .icon {
+    flex-shrink: 0;
+    box-sizing: content-box;
+    margin: 1rem 0 0 1rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-text-accent);
+  }
+  /* Partner logos are drawn for a white background, so they keep one in dark mode. */
+  .logo {
+    display: grid;
+    place-items: center;
+    height: 7rem;
+    border-bottom: 1px solid var(--sl-color-gray-5);
+    background: #fff;
+  }
+  .logo img {
+    width: auto;
+    height: auto;
+    max-width: 62%;
+    max-height: 2.75rem;
+  }
+  /* LinkCard's own frame and click area move out to this card. */
+  .picture-card :global(.sl-link-card) {
+    flex: 1;
+    position: static;
+    border: 0;
+    border-radius: 0;
+  }
+</style>

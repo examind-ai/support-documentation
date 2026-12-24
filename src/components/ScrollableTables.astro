@@ -1,0 +1,14 @@
+---
+// Lets keyboard users scroll tables that are wider than their space. Rendered by the footer:
+// overriding Starlight's MarkdownContent instead would remove the zoom plugin's override of it.
+---
+
+<script>
+  const observer = new ResizeObserver((entries) => {
+    for (const { target } of entries) {
+      if (target.scrollWidth > target.clientWidth) target.setAttribute('tabindex', '0');
+      else target.removeAttribute('tabindex');
+    }
+  });
+  for (const table of document.querySelectorAll('.sl-markdown-content table')) observer.observe(table);
+</script>

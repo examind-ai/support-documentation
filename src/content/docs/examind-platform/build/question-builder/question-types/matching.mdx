@@ -1,0 +1,82 @@
+---
+title: Matching
+description: Check whether students can pair terms with definitions or theories with applications, and add distractors to the choices.
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+## Overview
+
+Matching questions ask students to match each item premise (e.g., terms, dates, concepts) with the correct corresponding item from another list (e.g., definitions, events, explanations).
+
+### Why Use It
+
+This question type is effective for checking if students can correctly associate key concepts with their definitions or theories with their applications. It is particularly efficient for reviewing material and ensuring foundational knowledge is solid before moving on to more complex tasks.
+
+* Reinforces connections between concepts and their meanings.
+* Helps students build more robust mental maps of course content.
+* Provides a clear snapshot of which specific associations students understand and which might need further clarification.
+
+### Use Cases
+
+* **Terminology Quizzes:** Check if students can correctly pair academic terms with their definitions.
+* **Conceptual Understanding:** Align theories with their appropriate applications or real-world examples.
+
+## Create and Configure
+
+<Steps>
+
+1. #### Write Your Question Stem
+
+   ![Question stem in the editor telling students to match the definitions with their term](@assets/matching-01.png)
+
+2. #### Add Matching Block
+
+   ![Clicking the + icon below the stem and choosing Matching, which adds pairs of Item Premise and Correct Choice boxes](@assets/matching-02.gif)
+
+3. #### Input Item Premise and Correct Choice
+
+   ![Matching block with two definitions as item premises, paired with the correct choices Accuracy and Acidic](@assets/matching-03.png)
+
+4. #### Add More Matches
+
+   Click **Add Match** to add another pair, and remove one with its trash icon. EXAMIND shows only one correct choice at a time if the item premise is identical.
+
+   ![The + icons that add a match and the x icon that removes one, highlighted beside the correct choices](@assets/matching-04.png)
+
+5. #### Add Distractors
+
+   ![Clicking Add Distractor and typing Alkaline in the new Incorrect Choice box](@assets/matching-05.gif)
+
+6. #### Configure Settings
+
+   Open the block's [settings](/examind-platform/build/question-builder/builder-overview#block-settings).
+
+   ![Matching settings with Points Per Match set to 1](@assets/matching-06.png)
+
+   **Points:** The total point value per match in an assessment.
+
+</Steps>
+
+## Instructor Tips
+
+### Ensuring Academic Integrity
+
+* **Randomization:** Shuffle answer choices for each student attempt.
+* **Dynamic Questions:** Use a combination of independent and dependent variables.
+* **Time Limits:** Set a time limit to reduce the likelihood of external help.
+* **Question Pools:** Draw from a bank of related questions to increase randomization.
+
+:::note
+EXAMIND automatically shuffles answer choices by default to support integrity.
+:::
+
+### Common Issues
+
+* Students may struggle with ambiguous pairings. Ensure each prompt and its correct match have a clear, direct relationship.
+* If many students fail a particular match, review whether that concept was adequately covered in class or course materials.
+
+### Best Practices
+
+* Use a consistent level of detail in item premises and correct choices.
+* Include instructions in the question stem (“Select the best match from the dropdown to the right of each item.”) to ensure students understand the mechanism.

@@ -1,0 +1,31 @@
+---
+// Adds a way to reach a person below Starlight's previous/next links.
+import Default from '@astrojs/starlight/components/Footer.astro';
+import ScrollableTables from './ScrollableTables.astro';
+---
+
+<Default />
+<p class="support" data-pagefind-ignore>
+  <strong>Still need help?</strong>{' '}
+  Email <a href="mailto:support@examind.io">support@examind.io</a> or see <a href="/it-administration/it-support">support hours</a>.
+</p>
+<ScrollableTables />
+
+<style>
+  .support {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--sl-color-gray-5);
+    padding-block: 1.5rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+  .support strong {
+    color: var(--sl-color-white);
+  }
+  .support a {
+    color: var(--sl-color-text-accent);
+  }
+  .support a:hover {
+    color: var(--sl-color-white);
+  }
+</style>

@@ -1,0 +1,141 @@
+---
+title: Live View
+description: See who is online, and pause, extend, force-submit, or reopen student attempts while an assessment is running.
+---
+
+import { TabItem, Tabs } from '@astrojs/starlight/components';
+
+## What Is Live View?
+
+Live View gives instructors visibility into what is happening during an assessment in real-time. Within Live View, you can also force submit a student's assessment, add additional time, or re-open a student's previously submitted exam.
+
+### Accessing Live View
+
+1. Click **Assessments** in the left menu
+2. Click the desired assessment
+3. Click **Live View** in the left menu
+
+### Tab Views
+
+There are three sections in Live View:
+
+<Tabs>
+<TabItem label="NOT STARTED">
+
+This tab displays which students have not started their assessment.
+
+**Status Icons**
+
+| Icon | Meaning |
+| --- | --- |
+| ![Gray person](@assets/live-view-01.png) | The student has not arrived for their assessment |
+| ![Person with a checkmark](@assets/live-view-02.png) | The student has arrived to the waiting room for this assessment |
+
+</TabItem>
+
+<TabItem label="IN PROGRESS">
+
+This tab displays which students have started, but not submitted their assessment.
+
+**Status Icons**
+
+| Icon | Meaning |
+| --- | --- |
+| ![Green connection](@assets/live-view-03.png) | The student is online and in the assessment |
+| ![Red crossed-out connection](@assets/live-view-04.png) | The student is either offline or has left the assessment |
+
+:::note
+Live connection is accurate for ~95-99% of users. The remaining 1-5% may have settings or configurations on their machines that prevent live connection status from being monitored reliably.
+:::
+
+**On Hover**
+
+The following diagnostic information is available while hovering on the status icon:
+
+* Browser
+* Computer Type
+* IP Address
+* Location
+
+:::note
+Instructors can also use this information to identify unusual behavior.
+:::
+
+</TabItem>
+
+<TabItem label="SUBMITTED">
+
+This tab displays which students have submitted their assessment.
+
+**Status Icons**
+
+| Icon | Meaning |
+| --- | --- |
+| ![Double checkmark](@assets/live-view-05.png) | The student submission has been finalized and they no longer have access |
+
+**On Hover**
+
+Diagnostic information from each attempt is saved and available while hovering on the status icon:
+
+* Browser
+* Computer Type
+* IP Address
+* Location
+
+:::note
+Instructors can also use this information to identify unusual behavior
+:::
+
+</TabItem>
+</Tabs>
+
+## Live Control
+
+There are two ways to access Live View controls:
+
+1. Click on the student name
+2. Select multiple students and click **Bulk Actions**
+
+### Pause/Unpause
+
+Pausing an assessment will:
+
+* Conceal the assessment from the student
+* Stop the student's countdown timer
+* Save and lock the student's progress
+
+Unpausing an assessment will:
+
+* Allow a student to continue where they left off
+* Automatically extend the availability window
+
+:::note
+Pausing is very effective during a fire drill. Simply select all students by clicking the checkbox in the table header, select pause and click save.
+:::
+
+### Add Time
+
+Adding time to an assessment will:
+
+* Be recorded as extra time
+* Extend the availability window automatically
+
+### Force Submit
+
+Forcing a submission will:
+
+* End the countdown timer
+* Save and submit the student's progress
+* Notify the student
+
+### Reopen Attempt
+
+After an assessment has been submitted, it can be reopened in the Submitted tab of Live View. You can specify the time limit for the reopened attempt and the due date. The timer will begin when the student enters their assessment.
+
+EXAMIND records each **Take** of an attempt in the Live View. Reopening an attempt creates a subsequent take, as seen below.
+
+![Student dialog with separate time limits for Take 1 and Take 2, above the Reopen Exam switch](@assets/live-view-06.png)
+
+### Bulk Actions
+
+You can perform any of the above actions in bulk by selecting the checkboxes and clicking **Bulk Actions**.
