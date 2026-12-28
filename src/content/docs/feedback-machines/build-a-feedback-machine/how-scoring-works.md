@@ -55,9 +55,9 @@ The **Evaluation Standard** card in the machine's **Configure & Publish** step h
 | Switch | What it does |
 | --- | --- |
 | **Default standard** | Strict or Generous, applied to every submission the machine evaluates. |
-| **Final submissions** | Applies the Generous standard to submissions designated **summative**, leaving drafts on the default. It's unavailable when the default is already Generous, which covers everything. |
+| **Final submissions** | Applies the Generous standard to submissions treated as final work, leaving drafts on the default. It's unavailable when the default is already Generous, which covers everything. |
 
-**Summative** here is the designation a submission carries, not your approval of it: it's what the machine's **Treat EXAMIND submissions as** setting stamps on work arriving from a linked EXAMIND assessment — see [What Students See](/feedback-machines/use/what-students-see#submissions-that-come-from-examind). Approving a submission doesn't change the standard it was evaluated under.
+**Final work** here is how a submission is treated, not your approval of it: it's what the machine's **How to treat submissions from EXAMIND** setting, set to **Final work only**, stamps on work arriving from a linked EXAMIND assessment — see [What Students See](/feedback-machines/use/what-students-see#how-to-treat-submissions-from-examind). Approving a submission doesn't change the standard it was evaluated under.
 
 New machines start on the recommended pairing: **Strict** as the default with **Generous** for final submissions. Drafts get the push to keep improving, while the grade of record resolves a close call in the student's favor. Machines created before the setting existed evaluate everything to the Strict standard until you change them.
 
